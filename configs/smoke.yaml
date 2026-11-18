@@ -1,0 +1,24 @@
+# Mac / Docker CPU smoke test. Overrides grid.yaml. Results go to a separate folder so they never mix with real ones.
+base: grid.yaml
+
+paths:
+  audio: data/audio_smoke
+  data: data/smoke
+  results: results_smoke
+
+noise:
+  dir: data/raw/smoke_noise   # synthetic noise made by src/make_smoke_data.py (MUSAN is downloaded on Vast.ai)
+
+svarah:
+  target_hours: 0.02          # ~70 s of real Svarah; round-robin picks about one utterance per language x gender group
+
+ami:
+  subset: smoke               # 1 meeting, cropped
+  smoke_meeting: EN2002a
+  smoke_crop_sec: 120         # pyannote on CPU runs at about real time; 9 files x 2 min keeps this short
+
+asr:
+  models: [small]
+
+bootstrap:
+  n: 200

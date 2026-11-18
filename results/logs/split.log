@@ -1,0 +1,398 @@
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/core/io.py:48: UserWarning: 
+torchcodec is not installed correctly so built-in audio decoding will fail. Solutions are:
+* use audio preloaded in-memory as a {'waveform': (channel, time) torch.Tensor, 'sample_rate': int} dictionary;
+* fix torchcodec installation. Error message was:
+
+libnvrtc.so.13: cannot open shared object file: No such file or directory
+  warnings.warn(
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/core/io.py:48: UserWarning: 
+torchcodec is not installed correctly so built-in audio decoding will fail. Solutions are:
+* use audio preloaded in-memory as a {'waveform': (channel, time) torch.Tensor, 'sample_rate': int} dictionary;
+* fix torchcodec installation. Error message was:
+
+libnvrtc.so.13: cannot open shared object file: No such file or directory
+  warnings.warn(
+[10:00:14] pipeline on cuda; embedding batch 32, segmentation batch 32
+[10:00:14] pipeline on cuda; embedding batch 32, segmentation batch 32
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/utils/reproducibility.py:74: ReproducibilityWarning: TensorFloat-32 (TF32) has been disabled as it might lead to reproducibility issues and lower accuracy.
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+See https://github.com/pyannote/pyannote-audio/issues/1370 for more details.
+
+  warnings.warn(
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/utils/reproducibility.py:74: ReproducibilityWarning: TensorFloat-32 (TF32) has been disabled as it might lead to reproducibility issues and lower accuracy.
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+See https://github.com/pyannote/pyannote-audio/issues/1370 for more details.
+
+  warnings.warn(
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/models/blocks/pooling.py:103: UserWarning: std(): degrees of freedom is <= 0. Correction should be strictly less than the reduction factor (input numel divided by output numel). (Triggered internally at /pytorch/aten/src/ATen/native/ReduceOps.cpp:1839.)
+  std = sequences.std(dim=-1, correction=1)
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/models/blocks/pooling.py:103: UserWarning: std(): degrees of freedom is <= 0. Correction should be strictly less than the reduction factor (input numel divided by output numel). (Triggered internally at /pytorch/aten/src/ATen/native/ReduceOps.cpp:1839.)
+  std = sequences.std(dim=-1, correction=1)
+[10:01:03] dfn_embonly/clean/EN2002a: 4 speakers
+[10:01:03] nr_embonly/clean/EN2002a: 4 speakers
+[10:01:44] dfn_embonly/clean/EN2002b: 5 speakers
+[10:01:44] nr_embonly/clean/EN2002b: 5 speakers
+[10:02:52] nr_embonly/clean/EN2002c: 4 speakers
+[10:02:52] dfn_embonly/clean/EN2002c: 5 speakers
+[10:03:43] nr_embonly/clean/EN2002d: 3 speakers
+[10:03:44] dfn_embonly/clean/EN2002d: 4 speakers
+[10:04:07] nr_embonly/clean/ES2004a: 4 speakers
+[10:04:07] dfn_embonly/clean/ES2004a: 5 speakers
+[10:04:59] dfn_embonly/clean/ES2004b: 5 speakers
+[10:04:59] nr_embonly/clean/ES2004b: 5 speakers
+[10:05:52] dfn_embonly/clean/ES2004c: 5 speakers
+[10:05:52] nr_embonly/clean/ES2004c: 5 speakers
+[10:06:42] nr_embonly/clean/ES2004d: 3 speakers
+[10:06:42] dfn_embonly/clean/ES2004d: 4 speakers
+[10:07:01] dfn_embonly/clean/IS1009a: 4 speakers
+[10:07:01] nr_embonly/clean/IS1009a: 3 speakers
+[10:07:50] nr_embonly/clean/IS1009b: 5 speakers
+[10:07:50] dfn_embonly/clean/IS1009b: 5 speakers
+[10:08:31] dfn_embonly/clean/IS1009c: 4 speakers
+[10:08:31] nr_embonly/clean/IS1009c: 5 speakers
+[10:09:15] dfn_embonly/clean/IS1009d: 5 speakers
+[10:09:15] nr_embonly/clean/IS1009d: 4 speakers
+[10:09:48] nr_embonly/clean/TS3003a: 2 speakers
+[10:09:48] dfn_embonly/clean/TS3003a: 5 speakers
+[10:10:36] nr_embonly/clean/TS3003b: 2 speakers
+[10:10:36] dfn_embonly/clean/TS3003b: 4 speakers
+[10:11:32] nr_embonly/clean/TS3003c: 2 speakers
+[10:11:33] dfn_embonly/clean/TS3003c: 4 speakers
+[10:12:30] nr_embonly/clean/TS3003d: 3 speakers
+[10:12:30] dfn_embonly/clean/TS3003d: 4 speakers
+[10:13:17] nr_segonly/clean/EN2002a: 4 speakers
+[10:13:18] dfn_segonly/clean/EN2002a: 4 speakers
+[10:13:56] nr_segonly/clean/EN2002b: 4 speakers
+[10:13:57] dfn_segonly/clean/EN2002b: 5 speakers
+[10:15:03] nr_segonly/clean/EN2002c: 3 speakers
+[10:15:04] dfn_segonly/clean/EN2002c: 4 speakers
+[10:15:51] nr_segonly/clean/EN2002d: 4 speakers
+[10:15:53] dfn_segonly/clean/EN2002d: 5 speakers
+[10:16:13] nr_segonly/clean/ES2004a: 4 speakers
+[10:16:15] dfn_segonly/clean/ES2004a: 4 speakers
+[10:17:05] nr_segonly/clean/ES2004b: 5 speakers
+[10:17:06] dfn_segonly/clean/ES2004b: 4 speakers
+[10:17:55] nr_segonly/clean/ES2004c: 5 speakers
+[10:17:56] dfn_segonly/clean/ES2004c: 4 speakers
+[10:18:43] nr_segonly/clean/ES2004d: 5 speakers
+[10:18:45] dfn_segonly/clean/ES2004d: 4 speakers
+[10:19:00] nr_segonly/clean/IS1009a: 5 speakers
+[10:19:02] dfn_segonly/clean/IS1009a: 4 speakers
+[10:19:44] nr_segonly/clean/IS1009b: 4 speakers
+[10:19:46] dfn_segonly/clean/IS1009b: 4 speakers
+[10:20:23] nr_segonly/clean/IS1009c: 4 speakers
+[10:20:25] dfn_segonly/clean/IS1009c: 5 speakers
+[10:21:05] nr_segonly/clean/IS1009d: 5 speakers
+[10:21:07] dfn_segonly/clean/IS1009d: 4 speakers
+[10:21:37] nr_segonly/clean/TS3003a: 4 speakers
+[10:21:38] dfn_segonly/clean/TS3003a: 4 speakers
+[10:22:24] nr_segonly/clean/TS3003b: 4 speakers
+[10:22:26] dfn_segonly/clean/TS3003b: 4 speakers
+[10:23:19] nr_segonly/clean/TS3003c: 4 speakers
+[10:23:21] dfn_segonly/clean/TS3003c: 4 speakers
+[10:24:15] nr_segonly/clean/TS3003d: 4 speakers
+[10:24:17] dfn_segonly/clean/TS3003d: 4 speakers
+[10:25:02] nr_embonly/5db/EN2002a: 4 speakers
+[10:25:04] dfn_embonly/5db/EN2002a: 4 speakers
+[10:25:40] nr_embonly/5db/EN2002b: 4 speakers
+[10:25:42] dfn_embonly/5db/EN2002b: 4 speakers
+[10:26:45] nr_embonly/5db/EN2002c: 3 speakers
+[10:26:48] dfn_embonly/5db/EN2002c: 3 speakers
+[10:27:33] nr_embonly/5db/EN2002d: 3 speakers
+[10:27:36] dfn_embonly/5db/EN2002d: 3 speakers
+[10:27:54] nr_embonly/5db/ES2004a: 2 speakers
+[10:27:57] dfn_embonly/5db/ES2004a: 3 speakers
+[10:28:44] nr_embonly/5db/ES2004b: 4 speakers
+[10:28:47] dfn_embonly/5db/ES2004b: 5 speakers
+[10:29:32] nr_embonly/5db/ES2004c: 3 speakers
+[10:29:37] dfn_embonly/5db/ES2004c: 4 speakers
+[10:30:19] nr_embonly/5db/ES2004d: 4 speakers
+[10:30:25] dfn_embonly/5db/ES2004d: 5 speakers
+[10:30:35] nr_embonly/5db/IS1009a: 2 speakers
+[10:30:41] dfn_embonly/5db/IS1009a: 5 speakers
+[10:31:17] nr_embonly/5db/IS1009b: 4 speakers
+[10:31:23] dfn_embonly/5db/IS1009b: 5 speakers
+[10:31:54] nr_embonly/5db/IS1009c: 4 speakers
+[10:32:00] dfn_embonly/5db/IS1009c: 5 speakers
+[10:32:34] nr_embonly/5db/IS1009d: 2 speakers
+[10:32:41] dfn_embonly/5db/IS1009d: 4 speakers
+[10:33:05] nr_embonly/5db/TS3003a: 2 speakers
+[10:33:11] dfn_embonly/5db/TS3003a: 3 speakers
+[10:33:50] nr_embonly/5db/TS3003b: 2 speakers
+[10:33:56] dfn_embonly/5db/TS3003b: 4 speakers
+[10:34:42] nr_embonly/5db/TS3003c: 2 speakers
+[10:34:49] dfn_embonly/5db/TS3003c: 4 speakers
+[10:35:35] nr_embonly/5db/TS3003d: 2 speakers
+[10:35:44] dfn_embonly/5db/TS3003d: 4 speakers
+[10:36:19] nr_segonly/5db/EN2002a: 4 speakers
+[10:36:28] dfn_segonly/5db/EN2002a: 4 speakers
+[10:36:56] nr_segonly/5db/EN2002b: 5 speakers
+[10:37:05] dfn_segonly/5db/EN2002b: 5 speakers
+[10:37:58] nr_segonly/5db/EN2002c: 3 speakers
+[10:38:06] dfn_segonly/5db/EN2002c: 3 speakers
+[10:38:43] nr_segonly/5db/EN2002d: 3 speakers
+[10:38:54] dfn_segonly/5db/EN2002d: 4 speakers
+[10:39:04] nr_segonly/5db/ES2004a: 3 speakers
+[10:39:15] dfn_segonly/5db/ES2004a: 2 speakers
+[10:39:53] nr_segonly/5db/ES2004b: 5 speakers
+[10:40:02] dfn_segonly/5db/ES2004b: 4 speakers
+[10:40:40] nr_segonly/5db/ES2004c: 4 speakers
+[10:40:50] dfn_segonly/5db/ES2004c: 4 speakers
+[10:41:26] nr_segonly/5db/ES2004d: 5 speakers
+[10:41:37] dfn_segonly/5db/ES2004d: 4 speakers
+[10:41:43] nr_segonly/5db/IS1009a: 4 speakers
+[10:41:53] dfn_segonly/5db/IS1009a: 5 speakers
+[10:42:27] nr_segonly/5db/IS1009b: 5 speakers
+[10:42:35] dfn_segonly/5db/IS1009b: 4 speakers
+[10:43:04] nr_segonly/5db/IS1009c: 4 speakers
+[10:43:12] dfn_segonly/5db/IS1009c: 5 speakers
+[10:43:44] nr_segonly/5db/IS1009d: 4 speakers
+[10:43:53] dfn_segonly/5db/IS1009d: 4 speakers
+[10:44:16] nr_segonly/5db/TS3003a: 2 speakers
+[10:44:24] dfn_segonly/5db/TS3003a: 2 speakers
+[10:45:01] nr_segonly/5db/TS3003b: 4 speakers
+[10:45:08] dfn_segonly/5db/TS3003b: 4 speakers
+[10:45:53] nr_segonly/5db/TS3003c: 5 speakers
+[10:46:01] dfn_segonly/5db/TS3003c: 4 speakers
+[10:46:47] nr_segonly/5db/TS3003d: 4 speakers
+[10:46:54] dfn_segonly/5db/TS3003d: 4 speakers
+[10:47:31] nr_embonly/-5db/EN2002a: 3 speakers
+[10:47:40] dfn_embonly/-5db/EN2002a: 4 speakers
+[10:48:08] nr_embonly/-5db/EN2002b: 2 speakers
+[10:48:15] dfn_embonly/-5db/EN2002b: 4 speakers
+[10:49:09] nr_embonly/-5db/EN2002c: 2 speakers
+[10:49:16] dfn_embonly/-5db/EN2002c: 3 speakers
+[10:49:53] nr_embonly/-5db/EN2002d: 2 speakers
+[10:50:02] dfn_embonly/-5db/EN2002d: 4 speakers
+[10:50:13] nr_embonly/-5db/ES2004a: 2 speakers
+[10:50:21] dfn_embonly/-5db/ES2004a: 3 speakers
+[10:51:01] nr_embonly/-5db/ES2004b: 3 speakers
+[10:51:07] dfn_embonly/-5db/ES2004b: 4 speakers
+[10:51:47] nr_embonly/-5db/ES2004c: 2 speakers
+[10:51:54] dfn_embonly/-5db/ES2004c: 4 speakers
+[10:52:33] nr_embonly/-5db/ES2004d: 5 speakers
+[10:52:41] dfn_embonly/-5db/ES2004d: 5 speakers
+[10:52:50] nr_embonly/-5db/IS1009a: 2 speakers
+[10:52:56] dfn_embonly/-5db/IS1009a: 4 speakers
+[10:53:32] nr_embonly/-5db/IS1009b: 2 speakers
+[10:53:39] dfn_embonly/-5db/IS1009b: 5 speakers
+[10:54:09] nr_embonly/-5db/IS1009c: 3 speakers
+[10:54:14] dfn_embonly/-5db/IS1009c: 4 speakers
+[10:54:47] nr_embonly/-5db/IS1009d: 2 speakers
+[10:54:54] dfn_embonly/-5db/IS1009d: 4 speakers
+[10:55:18] nr_embonly/-5db/TS3003a: 2 speakers
+[10:55:24] dfn_embonly/-5db/TS3003a: 3 speakers
+[10:56:03] nr_embonly/-5db/TS3003b: 2 speakers
+[10:56:08] dfn_embonly/-5db/TS3003b: 4 speakers
+[10:56:54] nr_embonly/-5db/TS3003c: 2 speakers
+[10:57:00] dfn_embonly/-5db/TS3003c: 3 speakers
+[10:57:50] nr_embonly/-5db/TS3003d: 2 speakers
+[10:57:57] dfn_embonly/-5db/TS3003d: 4 speakers
+[10:58:35] nr_segonly/-5db/EN2002a: 4 speakers
+[10:58:41] dfn_segonly/-5db/EN2002a: 4 speakers
+[10:59:12] nr_segonly/-5db/EN2002b: 5 speakers
+[10:59:18] dfn_segonly/-5db/EN2002b: 5 speakers
+[11:00:17] nr_segonly/-5db/EN2002c: 4 speakers
+[11:00:22] dfn_segonly/-5db/EN2002c: 3 speakers
+[11:01:05] nr_segonly/-5db/EN2002d: 2 speakers
+[11:01:08] dfn_segonly/-5db/EN2002d: 3 speakers
+[11:01:27] nr_segonly/-5db/ES2004a: 2 speakers
+[11:01:29] dfn_segonly/-5db/ES2004a: 2 speakers
+[11:02:16] nr_segonly/-5db/ES2004b: 4 speakers
+[11:02:17] dfn_segonly/-5db/ES2004b: 4 speakers
+[11:03:07] nr_segonly/-5db/ES2004c: 3 speakers
+[11:03:07] dfn_segonly/-5db/ES2004c: 3 speakers
+[11:03:57] nr_segonly/-5db/ES2004d: 5 speakers
+[11:03:57] dfn_segonly/-5db/ES2004d: 5 speakers
+[11:04:15] nr_segonly/-5db/IS1009a: 3 speakers
+[11:04:15] dfn_segonly/-5db/IS1009a: 3 speakers
+[11:04:59] nr_segonly/-5db/IS1009b: 5 speakers
+[11:04:59] dfn_segonly/-5db/IS1009b: 4 speakers
+[11:05:39] nr_segonly/-5db/IS1009c: 4 speakers
+[11:05:39] dfn_segonly/-5db/IS1009c: 5 speakers
+[11:06:23] dfn_segonly/-5db/IS1009d: 3 speakers
+[11:06:23] nr_segonly/-5db/IS1009d: 5 speakers
+[11:06:55] dfn_segonly/-5db/TS3003a: 3 speakers
+[11:06:55] nr_segonly/-5db/TS3003a: 2 speakers
+[11:07:44] dfn_segonly/-5db/TS3003b: 4 speakers
+[11:07:44] nr_segonly/-5db/TS3003b: 4 speakers
+[11:08:40] dfn_segonly/-5db/TS3003c: 3 speakers
+[11:08:41] nr_segonly/-5db/TS3003c: 4 speakers
+[11:09:38] dfn_segonly/-5db/TS3003d: 4 speakers
+[11:09:38] nr_segonly/-5db/TS3003d: 4 speakers
+[11:10:27] nr_embonly/sdm/EN2002a: 3 speakers
+[11:10:27] dfn_embonly/sdm/EN2002a: 5 speakers
+[11:11:06] nr_embonly/sdm/EN2002b: 2 speakers
+[11:11:06] dfn_embonly/sdm/EN2002b: 5 speakers
+[11:12:11] nr_embonly/sdm/EN2002c: 3 speakers
+[11:12:12] dfn_embonly/sdm/EN2002c: 4 speakers
+[11:13:00] nr_embonly/sdm/EN2002d: 2 speakers
+[11:13:00] dfn_embonly/sdm/EN2002d: 5 speakers
+[11:13:21] nr_embonly/sdm/ES2004a: 2 speakers
+[11:13:22] dfn_embonly/sdm/ES2004a: 5 speakers
+[11:14:10] nr_embonly/sdm/ES2004b: 2 speakers
+[11:14:12] dfn_embonly/sdm/ES2004b: 6 speakers
+[11:15:00] nr_embonly/sdm/ES2004c: 3 speakers
+[11:15:02] dfn_embonly/sdm/ES2004c: 5 speakers
+[11:15:47] nr_embonly/sdm/ES2004d: 2 speakers
+[11:15:50] dfn_embonly/sdm/ES2004d: 5 speakers
+[11:16:04] nr_embonly/sdm/IS1009a: 3 speakers
+[11:16:06] dfn_embonly/sdm/IS1009a: 5 speakers
+[11:16:45] nr_embonly/sdm/IS1009b: 3 speakers
+[11:16:48] dfn_embonly/sdm/IS1009b: 5 speakers
+[11:17:23] nr_embonly/sdm/IS1009c: 3 speakers
+[11:17:26] dfn_embonly/sdm/IS1009c: 5 speakers
+[11:18:04] nr_embonly/sdm/IS1009d: 3 speakers
+[11:18:06] dfn_embonly/sdm/IS1009d: 4 speakers
+[11:18:34] nr_embonly/sdm/TS3003a: 2 speakers
+[11:18:37] dfn_embonly/sdm/TS3003a: 3 speakers
+[11:19:21] nr_embonly/sdm/TS3003b: 2 speakers
+[11:19:23] dfn_embonly/sdm/TS3003b: 4 speakers
+[11:20:13] nr_embonly/sdm/TS3003c: 2 speakers
+[11:20:16] dfn_embonly/sdm/TS3003c: 4 speakers
+[11:21:08] nr_embonly/sdm/TS3003d: 2 speakers
+[11:21:12] dfn_embonly/sdm/TS3003d: 4 speakers
+[11:21:57] nr_segonly/sdm/EN2002a: 5 speakers
+[11:21:58] dfn_segonly/sdm/EN2002a: 4 speakers
+[11:22:37] nr_segonly/sdm/EN2002b: 5 speakers
+[11:22:38] dfn_segonly/sdm/EN2002b: 5 speakers
+[11:23:42] nr_segonly/sdm/EN2002c: 3 speakers
+[11:23:42] dfn_segonly/sdm/EN2002c: 3 speakers
+[11:24:31] nr_segonly/sdm/EN2002d: 4 speakers
+[11:24:31] dfn_segonly/sdm/EN2002d: 4 speakers
+[11:24:54] nr_segonly/sdm/ES2004a: 4 speakers
+[11:24:54] dfn_segonly/sdm/ES2004a: 4 speakers
+[11:25:46] dfn_segonly/sdm/ES2004b: 5 speakers
+[11:25:46] nr_segonly/sdm/ES2004b: 5 speakers
+[11:26:36] dfn_segonly/sdm/ES2004c: 4 speakers
+[11:26:36] nr_segonly/sdm/ES2004c: 4 speakers
+[11:27:25] dfn_segonly/sdm/ES2004d: 4 speakers
+[11:27:25] nr_segonly/sdm/ES2004d: 5 speakers
+[11:27:42] dfn_segonly/sdm/IS1009a: 4 speakers
+[11:27:42] nr_segonly/sdm/IS1009a: 4 speakers
+[11:28:26] dfn_segonly/sdm/IS1009b: 4 speakers
+[11:28:26] nr_segonly/sdm/IS1009b: 5 speakers
+[11:29:04] dfn_segonly/sdm/IS1009c: 4 speakers
+[11:29:04] nr_segonly/sdm/IS1009c: 4 speakers
+[11:29:46] dfn_segonly/sdm/IS1009d: 4 speakers
+[11:29:46] nr_segonly/sdm/IS1009d: 4 speakers
+[11:30:19] dfn_segonly/sdm/TS3003a: 3 speakers
+[11:30:19] nr_segonly/sdm/TS3003a: 2 speakers
+[11:31:07] dfn_segonly/sdm/TS3003b: 4 speakers
+[11:31:07] nr_segonly/sdm/TS3003b: 4 speakers
+[11:32:03] dfn_segonly/sdm/TS3003c: 4 speakers
+[11:32:03] nr_segonly/sdm/TS3003c: 4 speakers
+[11:33:01] dfn_segonly/sdm/TS3003d: 4 speakers
+[11:33:01] nr_segonly/sdm/TS3003d: 4 speakers
+  condition   snr  collar  n_meetings   der  missed  false_alarm  confusion
+      blend  -5db    0.00          16 30.85   20.00         3.47       7.38
+        dfn  -5db    0.00          16 45.09   38.45         0.94       5.70
+dfn_embonly  -5db    0.00          16 33.04   18.20         4.60      10.24
+dfn_segonly  -5db    0.00          16 43.92   38.45         0.94       4.53
+         nr  -5db    0.00          16 66.65   38.63         2.86      25.15
+ nr_embonly  -5db    0.00          16 55.81   18.20         4.59      33.02
+ nr_segonly  -5db    0.00          16 48.70   38.63         2.86       7.21
+        raw  -5db    0.00          16 31.78   18.20         4.60       8.98
+      blend   0db    0.00          16 24.24   15.86         3.22       5.16
+        dfn   0db    0.00          16 37.31   30.84         1.04       5.44
+         nr   0db    0.00          16 55.20   28.34         3.20      23.67
+        raw   0db    0.00          16 24.14   13.90         4.35       5.90
+      blend  10db    0.00          16 19.72   12.84         2.97       3.91
+     demucs  10db    0.00          16 24.60   17.82         2.28       4.50
+        dfn  10db    0.00          16 31.70   26.56         1.10       4.04
+  dfn_lim12  10db    0.00          16 27.25   22.22         1.70       3.34
+         nr  10db    0.00          16 42.45   19.82         2.98      19.64
+        raw  10db    0.00          16 18.74   10.77         3.75       4.22
+      blend   5db    0.00          16 21.81   13.85         3.00       4.95
+  blend_w25   5db    0.00          16 24.42   17.00         2.34       5.09
+  blend_w75   5db    0.00          16 21.76   12.44         3.54       5.78
+     demucs   5db    0.00          16 26.66   18.61         2.34       5.71
+        dfn   5db    0.00          16 33.52   27.87         1.06       4.58
+dfn_embonly   5db    0.00          16 22.46   11.71         3.96       6.79
+  dfn_lim12   5db    0.00          16 29.28   22.58         1.85       4.84
+dfn_segonly   5db    0.00          16 32.58   27.87         1.06       3.64
+         nr   5db    0.00          16 47.58   22.66         3.18      21.74
+ nr_embonly   5db    0.00          16 41.56   11.71         3.96      25.90
+ nr_segonly   5db    0.00          16 31.85   22.66         3.18       6.01
+        raw   5db    0.00          16 21.71   11.71         3.96       6.05
+      blend clean    0.00          16 18.39   11.39         2.97       4.03
+     demucs clean    0.00          16 21.53   15.55         2.49       3.49
+        dfn clean    0.00          16 28.78   24.28         1.34       3.16
+dfn_embonly clean    0.00          16 18.07    9.49         3.64       4.94
+  dfn_lim12 clean    0.00          16 27.61   22.06         1.71       3.84
+dfn_segonly clean    0.00          16 29.18   24.28         1.34       3.56
+         nr clean    0.00          16 36.20   17.32         2.65      16.23
+ nr_embonly clean    0.00          16 27.60    9.49         3.64      14.47
+ nr_segonly clean    0.00          16 25.04   17.32         2.65       5.08
+        raw clean    0.00          16 17.10    9.49         3.64       3.98
+      blend   sdm    0.00          16 21.27   12.85         3.23       5.19
+  blend_w25   sdm    0.00          16 24.71   17.04         2.43       5.24
+  blend_w75   sdm    0.00          16 20.14   11.68         3.62       4.83
+     demucs   sdm    0.00          16 27.28   19.04         2.52       5.72
+        dfn   sdm    0.00          16 32.70   27.33         1.39       3.99
+dfn_embonly   sdm    0.00          16 23.05   11.12         3.87       8.05
+  dfn_lim12   sdm    0.00          16 28.78   22.86         1.84       4.08
+dfn_segonly   sdm    0.00          16 32.51   27.33         1.39       3.80
+         nr   sdm    0.00          16 54.29   22.82         2.75      28.72
+ nr_embonly   sdm    0.00          16 44.66   11.12         3.87      29.66
+ nr_segonly   sdm    0.00          16 31.19   22.82         2.75       5.63
+        raw   sdm    0.00          16 19.96   11.12         3.87       4.97
+      blend  -5db    0.25          16 23.80   15.49         2.16       6.14
+        dfn  -5db    0.25          16 40.04   34.20         0.60       5.24
+dfn_embonly  -5db    0.25          16 26.16   13.98         3.01       9.17
+dfn_segonly  -5db    0.25          16 38.73   34.20         0.60       3.92
+         nr  -5db    0.25          16 63.83   34.15         2.37      27.32
+ nr_embonly  -5db    0.25          16 52.09   13.98         3.01      35.11
+ nr_segonly  -5db    0.25          16 42.99   34.15         2.37       6.48
+        raw  -5db    0.25          16 24.55   13.98         3.01       7.56
+      blend   0db    0.25          16 17.28   11.74         1.80       3.74
+        dfn   0db    0.25          16 31.89   26.42         0.62       4.84
+         nr   0db    0.25          16 51.27   23.57         2.55      25.16
+        raw   0db    0.25          16 16.84   10.05         2.56       4.23
+      blend  10db    0.25          16 13.19    9.32         1.51       2.36
+     demucs  10db    0.25          16 17.63   13.22         1.32       3.09
+        dfn  10db    0.25          16 26.15   22.62         0.57       2.96
+  dfn_lim12  10db    0.25          16 21.94   18.83         0.96       2.15
+         nr  10db    0.25          16 37.70   15.28         2.10      20.32
+        raw  10db    0.25          16 12.04    7.61         1.94       2.48
+      blend   5db    0.25          16 15.05   10.05         1.57       3.44
+  blend_w25   5db    0.25          16 17.86   12.85         1.27       3.74
+  blend_w75   5db    0.25          16 14.84    8.85         1.88       4.11
+     demucs   5db    0.25          16 19.70   13.79         1.47       4.44
+        dfn   5db    0.25          16 27.89   23.68         0.58       3.64
+dfn_embonly   5db    0.25          16 15.37    8.25         2.12       5.01
+  dfn_lim12   5db    0.25          16 23.60   18.86         1.13       3.60
+dfn_segonly   5db    0.25          16 27.03   23.68         0.58       2.77
+         nr   5db    0.25          16 43.13   17.95         2.40      22.79
+ nr_embonly   5db    0.25          16 36.71    8.25         2.12      26.35
+ nr_segonly   5db    0.25          16 25.26   17.95         2.40       4.91
+        raw   5db    0.25          16 14.68    8.25         2.12       4.32
+      blend clean    0.25          16 12.27    8.38         1.44       2.45
+     demucs clean    0.25          16 14.70   11.29         1.30       2.11
+        dfn clean    0.25          16 23.72   21.14         0.66       1.92
+dfn_embonly clean    0.25          16 11.62    6.75         1.82       3.06
+  dfn_lim12 clean    0.25          16 22.69   19.37         0.92       2.40
+dfn_segonly clean    0.25          16 24.16   21.14         0.66       2.36
+         nr clean    0.25          16 31.00   13.13         1.69      16.18
+ nr_embonly clean    0.25          16 21.36    6.75         1.82      12.80
+ nr_segonly clean    0.25          16 18.75   13.13         1.69       3.93
+        raw clean    0.25          16 10.81    6.75         1.82       2.24
+      blend   sdm    0.25          16 14.73    9.63         1.76       3.34
+  blend_w25   sdm    0.25          16 18.57   13.72         1.36       3.49
+  blend_w75   sdm    0.25          16 13.53    8.64         1.95       2.94
+     demucs   sdm    0.25          16 20.17   14.59         1.55       4.03
+        dfn   sdm    0.25          16 27.16   23.71         0.86       2.59
+dfn_embonly   sdm    0.25          16 15.96    8.20         2.04       5.71
+  dfn_lim12   sdm    0.25          16 23.33   19.73         1.09       2.51
+dfn_segonly   sdm    0.25          16 27.03   23.71         0.86       2.46
+         nr   sdm    0.25          16 51.34   18.94         2.07      30.33
+ nr_embonly   sdm    0.25          16 40.76    8.20         2.04      30.51
+ nr_segonly   sdm    0.25          16 25.16   18.94         2.07       4.16
+        raw   sdm    0.25          16 13.21    8.20         2.04       2.96
+[11:39:33] wrote /root/memoir/results/der.csv and der_meetings.csv

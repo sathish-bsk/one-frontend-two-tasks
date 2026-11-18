@@ -1,0 +1,312 @@
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/core/io.py:48: UserWarning: 
+torchcodec is not installed correctly so built-in audio decoding will fail. Solutions are:
+* use audio preloaded in-memory as a {'waveform': (channel, time) torch.Tensor, 'sample_rate': int} dictionary;
+* fix torchcodec installation. Error message was:
+
+libnvrtc.so.13: cannot open shared object file: No such file or directory
+  warnings.warn(
+[23:44:57] pipeline pyannote/speaker-diarization-community-1 on cuda
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/utils/reproducibility.py:74: ReproducibilityWarning: TensorFloat-32 (TF32) has been disabled as it might lead to reproducibility issues and lower accuracy.
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+See https://github.com/pyannote/pyannote-audio/issues/1370 for more details.
+
+  warnings.warn(
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/models/blocks/pooling.py:103: UserWarning: std(): degrees of freedom is <= 0. Correction should be strictly less than the reduction factor (input numel divided by output numel). (Triggered internally at /pytorch/aten/src/ATen/native/ReduceOps.cpp:1839.)
+  std = sequences.std(dim=-1, correction=1)
+[23:45:31] dfn_lim12/0db/EN2002a: 4 speakers
+[23:45:59] dfn_lim12/0db/EN2002b: 4 speakers
+[23:46:52] dfn_lim12/0db/EN2002c: 3 speakers
+[23:47:36] dfn_lim12/0db/EN2002d: 4 speakers
+[23:47:56] dfn_lim12/0db/ES2004a: 3 speakers
+[23:48:41] dfn_lim12/0db/ES2004b: 5 speakers
+[23:49:25] dfn_lim12/0db/ES2004c: 4 speakers
+[23:50:10] dfn_lim12/0db/ES2004d: 6 speakers
+[23:50:27] dfn_lim12/0db/IS1009a: 4 speakers
+[23:51:06] dfn_lim12/0db/IS1009b: 5 speakers
+[23:51:40] dfn_lim12/0db/IS1009c: 4 speakers
+[23:52:18] dfn_lim12/0db/IS1009d: 4 speakers
+[23:52:46] dfn_lim12/0db/TS3003a: 3 speakers
+[23:53:29] dfn_lim12/0db/TS3003b: 4 speakers
+[23:54:17] dfn_lim12/0db/TS3003c: 4 speakers
+[23:55:08] dfn_lim12/0db/TS3003d: 4 speakers
+[23:55:51] dfn_lim12/-5db/EN2002a: 4 speakers
+[23:56:26] dfn_lim12/-5db/EN2002b: 4 speakers
+[23:57:27] dfn_lim12/-5db/EN2002c: 3 speakers
+[23:58:10] dfn_lim12/-5db/EN2002d: 3 speakers
+[23:58:29] dfn_lim12/-5db/ES2004a: 3 speakers
+[23:59:15] dfn_lim12/-5db/ES2004b: 5 speakers
+[00:00:00] dfn_lim12/-5db/ES2004c: 3 speakers
+[00:00:44] dfn_lim12/-5db/ES2004d: 6 speakers
+[00:01:00] dfn_lim12/-5db/IS1009a: 3 speakers
+[00:01:35] dfn_lim12/-5db/IS1009b: 4 speakers
+[00:02:10] dfn_lim12/-5db/IS1009c: 5 speakers
+[00:02:49] dfn_lim12/-5db/IS1009d: 6 speakers
+[00:03:19] dfn_lim12/-5db/TS3003a: 3 speakers
+[00:03:59] dfn_lim12/-5db/TS3003b: 4 speakers
+[00:04:49] dfn_lim12/-5db/TS3003c: 4 speakers
+[00:05:41] dfn_lim12/-5db/TS3003d: 4 speakers
+[00:06:23] demucs/0db/EN2002a: 4 speakers
+[00:06:59] demucs/0db/EN2002b: 5 speakers
+[00:07:58] demucs/0db/EN2002c: 2 speakers
+[00:08:42] demucs/0db/EN2002d: 3 speakers
+[00:09:00] demucs/0db/ES2004a: 2 speakers
+[00:09:46] demucs/0db/ES2004b: 4 speakers
+[00:10:32] demucs/0db/ES2004c: 4 speakers
+[00:11:15] demucs/0db/ES2004d: 5 speakers
+[00:11:31] demucs/0db/IS1009a: 4 speakers
+[00:12:13] demucs/0db/IS1009b: 5 speakers
+[00:12:48] demucs/0db/IS1009c: 6 speakers
+[00:13:27] demucs/0db/IS1009d: 3 speakers
+[00:13:56] demucs/0db/TS3003a: 4 speakers
+[00:14:38] demucs/0db/TS3003b: 5 speakers
+[00:15:27] demucs/0db/TS3003c: 4 speakers
+[00:16:20] demucs/0db/TS3003d: 4 speakers
+[00:17:05] demucs/-5db/EN2002a: 4 speakers
+[00:17:40] demucs/-5db/EN2002b: 5 speakers
+[00:18:37] demucs/-5db/EN2002c: 2 speakers
+[00:19:20] demucs/-5db/EN2002d: 3 speakers
+[00:19:40] demucs/-5db/ES2004a: 2 speakers
+[00:20:25] demucs/-5db/ES2004b: 4 speakers
+[00:21:11] demucs/-5db/ES2004c: 4 speakers
+[00:21:55] demucs/-5db/ES2004d: 5 speakers
+[00:22:12] demucs/-5db/IS1009a: 3 speakers
+[00:22:50] demucs/-5db/IS1009b: 4 speakers
+[00:23:23] demucs/-5db/IS1009c: 5 speakers
+[00:23:59] demucs/-5db/IS1009d: 2 speakers
+[00:24:28] demucs/-5db/TS3003a: 3 speakers
+[00:25:10] demucs/-5db/TS3003b: 5 speakers
+[00:25:58] demucs/-5db/TS3003c: 2 speakers
+[00:26:47] demucs/-5db/TS3003d: 4 speakers
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/core/io.py:48: UserWarning: 
+torchcodec is not installed correctly so built-in audio decoding will fail. Solutions are:
+* use audio preloaded in-memory as a {'waveform': (channel, time) torch.Tensor, 'sample_rate': int} dictionary;
+* fix torchcodec installation. Error message was:
+
+libnvrtc.so.13: cannot open shared object file: No such file or directory
+  warnings.warn(
+[00:27:01] pipeline pyannote/speaker-diarization-community-1 on cuda
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/utils/reproducibility.py:74: ReproducibilityWarning: TensorFloat-32 (TF32) has been disabled as it might lead to reproducibility issues and lower accuracy.
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+See https://github.com/pyannote/pyannote-audio/issues/1370 for more details.
+
+  warnings.warn(
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/models/blocks/pooling.py:103: UserWarning: std(): degrees of freedom is <= 0. Correction should be strictly less than the reduction factor (input numel divided by output numel). (Triggered internally at /pytorch/aten/src/ATen/native/ReduceOps.cpp:1839.)
+  std = sequences.std(dim=-1, correction=1)
+[00:27:43] blend_w10/5db/EN2002a: 4 speakers
+[00:28:18] blend_w10/5db/EN2002b: 4 speakers
+[00:29:16] blend_w10/5db/EN2002c: 3 speakers
+[00:29:59] blend_w10/5db/EN2002d: 3 speakers
+[00:30:19] blend_w10/5db/ES2004a: 3 speakers
+[00:31:06] blend_w10/5db/ES2004b: 5 speakers
+[00:31:51] blend_w10/5db/ES2004c: 4 speakers
+[00:32:35] blend_w10/5db/ES2004d: 5 speakers
+[00:32:52] blend_w10/5db/IS1009a: 4 speakers
+[00:33:31] blend_w10/5db/IS1009b: 5 speakers
+[00:34:08] blend_w10/5db/IS1009c: 5 speakers
+[00:34:56] blend_w10/5db/IS1009d: 4 speakers
+[00:35:33] blend_w10/5db/TS3003a: 5 speakers
+[00:36:27] blend_w10/5db/TS3003b: 4 speakers
+[00:37:31] blend_w10/5db/TS3003c: 4 speakers
+[00:38:36] blend_w10/5db/TS3003d: 4 speakers
+[00:39:32] blend_w10/0db/EN2002a: 4 speakers
+[00:40:17] blend_w10/0db/EN2002b: 4 speakers
+[00:41:34] blend_w10/0db/EN2002c: 3 speakers
+[00:42:27] blend_w10/0db/EN2002d: 3 speakers
+[00:42:51] blend_w10/0db/ES2004a: 2 speakers
+[00:43:46] blend_w10/0db/ES2004b: 5 speakers
+[00:44:41] blend_w10/0db/ES2004c: 4 speakers
+[00:45:37] blend_w10/0db/ES2004d: 5 speakers
+[00:45:55] blend_w10/0db/IS1009a: 4 speakers
+[00:46:46] blend_w10/0db/IS1009b: 5 speakers
+[00:47:30] blend_w10/0db/IS1009c: 4 speakers
+[00:48:18] blend_w10/0db/IS1009d: 4 speakers
+[00:48:55] blend_w10/0db/TS3003a: 3 speakers
+[00:49:45] blend_w10/0db/TS3003b: 4 speakers
+[00:50:50] blend_w10/0db/TS3003c: 4 speakers
+[00:51:56] blend_w10/0db/TS3003d: 4 speakers
+[00:52:52] blend_w10/sdm/EN2002a: 4 speakers
+[00:53:35] blend_w10/sdm/EN2002b: 4 speakers
+[00:54:50] blend_w10/sdm/EN2002c: 3 speakers
+[00:55:45] blend_w10/sdm/EN2002d: 4 speakers
+[00:56:12] blend_w10/sdm/ES2004a: 4 speakers
+[00:57:10] blend_w10/sdm/ES2004b: 6 speakers
+[00:58:08] blend_w10/sdm/ES2004c: 4 speakers
+[00:59:05] blend_w10/sdm/ES2004d: 4 speakers
+[00:59:24] blend_w10/sdm/IS1009a: 5 speakers
+[01:00:18] blend_w10/sdm/IS1009b: 5 speakers
+[01:01:00] blend_w10/sdm/IS1009c: 4 speakers
+[01:01:47] blend_w10/sdm/IS1009d: 5 speakers
+[01:02:23] blend_w10/sdm/TS3003a: 3 speakers
+[01:03:17] blend_w10/sdm/TS3003b: 4 speakers
+[01:04:21] blend_w10/sdm/TS3003c: 4 speakers
+[01:05:26] blend_w10/sdm/TS3003d: 4 speakers
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/core/io.py:48: UserWarning: 
+torchcodec is not installed correctly so built-in audio decoding will fail. Solutions are:
+* use audio preloaded in-memory as a {'waveform': (channel, time) torch.Tensor, 'sample_rate': int} dictionary;
+* fix torchcodec installation. Error message was:
+
+libnvrtc.so.13: cannot open shared object file: No such file or directory
+  warnings.warn(
+[01:05:39] pipeline pyannote/speaker-diarization-community-1 on cuda
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/utils/reproducibility.py:74: ReproducibilityWarning: TensorFloat-32 (TF32) has been disabled as it might lead to reproducibility issues and lower accuracy.
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+See https://github.com/pyannote/pyannote-audio/issues/1370 for more details.
+
+  warnings.warn(
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/models/blocks/pooling.py:103: UserWarning: std(): degrees of freedom is <= 0. Correction should be strictly less than the reduction factor (input numel divided by output numel). (Triggered internally at /pytorch/aten/src/ATen/native/ReduceOps.cpp:1839.)
+  std = sequences.std(dim=-1, correction=1)
+[01:06:32] blend_w25/0db/EN2002a: 4 speakers
+[01:07:16] blend_w25/0db/EN2002b: 4 speakers
+[01:08:30] blend_w25/0db/EN2002c: 3 speakers
+[01:09:26] blend_w25/0db/EN2002d: 3 speakers
+[01:09:51] blend_w25/0db/ES2004a: 2 speakers
+[01:10:49] blend_w25/0db/ES2004b: 5 speakers
+[01:11:44] blend_w25/0db/ES2004c: 4 speakers
+[01:12:40] blend_w25/0db/ES2004d: 5 speakers
+[01:13:00] blend_w25/0db/IS1009a: 4 speakers
+[01:13:51] blend_w25/0db/IS1009b: 5 speakers
+[01:14:31] blend_w25/0db/IS1009c: 4 speakers
+[01:15:16] blend_w25/0db/IS1009d: 4 speakers
+[01:15:51] blend_w25/0db/TS3003a: 3 speakers
+[01:16:42] blend_w25/0db/TS3003b: 4 speakers
+[01:17:42] blend_w25/0db/TS3003c: 4 speakers
+[01:18:47] blend_w25/0db/TS3003d: 4 speakers
+[01:19:37] blend_w75/0db/EN2002a: 4 speakers
+[01:20:18] blend_w75/0db/EN2002b: 5 speakers
+[01:21:30] blend_w75/0db/EN2002c: 3 speakers
+[01:22:24] blend_w75/0db/EN2002d: 3 speakers
+[01:22:47] blend_w75/0db/ES2004a: 2 speakers
+[01:23:43] blend_w75/0db/ES2004b: 5 speakers
+[01:24:37] blend_w75/0db/ES2004c: 4 speakers
+[01:25:34] blend_w75/0db/ES2004d: 5 speakers
+[01:25:54] blend_w75/0db/IS1009a: 4 speakers
+[01:26:45] blend_w75/0db/IS1009b: 5 speakers
+[01:27:29] blend_w75/0db/IS1009c: 4 speakers
+[01:28:15] blend_w75/0db/IS1009d: 3 speakers
+[01:28:51] blend_w75/0db/TS3003a: 3 speakers
+[01:29:43] blend_w75/0db/TS3003b: 4 speakers
+[01:30:47] blend_w75/0db/TS3003c: 4 speakers
+[01:31:50] blend_w75/0db/TS3003d: 4 speakers
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/core/io.py:48: UserWarning: 
+torchcodec is not installed correctly so built-in audio decoding will fail. Solutions are:
+* use audio preloaded in-memory as a {'waveform': (channel, time) torch.Tensor, 'sample_rate': int} dictionary;
+* fix torchcodec installation. Error message was:
+
+libnvrtc.so.13: cannot open shared object file: No such file or directory
+  warnings.warn(
+[01:32:03] pipeline pyannote/speaker-diarization-community-1 on cuda
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/utils/reproducibility.py:74: ReproducibilityWarning: TensorFloat-32 (TF32) has been disabled as it might lead to reproducibility issues and lower accuracy.
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+See https://github.com/pyannote/pyannote-audio/issues/1370 for more details.
+
+  warnings.warn(
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/models/blocks/pooling.py:103: UserWarning: std(): degrees of freedom is <= 0. Correction should be strictly less than the reduction factor (input numel divided by output numel). (Triggered internally at /pytorch/aten/src/ATen/native/ReduceOps.cpp:1839.)
+  std = sequences.std(dim=-1, correction=1)
+[01:32:52] nrblend/clean/EN2002a: 4 speakers
+[01:33:35] nrblend/clean/EN2002b: 4 speakers
+[01:34:47] nrblend/clean/EN2002c: 3 speakers
+[01:35:38] nrblend/clean/EN2002d: 4 speakers
+[01:36:03] nrblend/clean/ES2004a: 5 speakers
+[01:36:59] nrblend/clean/ES2004b: 5 speakers
+[01:37:57] nrblend/clean/ES2004c: 5 speakers
+[01:38:49] nrblend/clean/ES2004d: 4 speakers
+[01:39:08] nrblend/clean/IS1009a: 4 speakers
+[01:39:59] nrblend/clean/IS1009b: 5 speakers
+[01:40:43] nrblend/clean/IS1009c: 4 speakers
+[01:41:32] nrblend/clean/IS1009d: 4 speakers
+[01:42:08] nrblend/clean/TS3003a: 4 speakers
+[01:43:02] nrblend/clean/TS3003b: 4 speakers
+[01:44:03] nrblend/clean/TS3003c: 4 speakers
+[01:45:05] nrblend/clean/TS3003d: 4 speakers
+[01:45:56] nrblend/10db/EN2002a: 4 speakers
+[01:46:40] nrblend/10db/EN2002b: 4 speakers
+[01:47:51] nrblend/10db/EN2002c: 3 speakers
+[01:48:46] nrblend/10db/EN2002d: 4 speakers
+[01:49:13] nrblend/10db/ES2004a: 3 speakers
+[01:50:09] nrblend/10db/ES2004b: 5 speakers
+[01:51:03] nrblend/10db/ES2004c: 4 speakers
+[01:51:57] nrblend/10db/ES2004d: 5 speakers
+[01:52:18] nrblend/10db/IS1009a: 4 speakers
+[01:53:03] nrblend/10db/IS1009b: 5 speakers
+[01:53:46] nrblend/10db/IS1009c: 4 speakers
+[01:54:35] nrblend/10db/IS1009d: 4 speakers
+[01:55:11] nrblend/10db/TS3003a: 4 speakers
+[01:56:03] nrblend/10db/TS3003b: 4 speakers
+[01:57:04] nrblend/10db/TS3003c: 4 speakers
+[01:58:07] nrblend/10db/TS3003d: 4 speakers
+[01:58:58] nrblend/5db/EN2002a: 4 speakers
+[01:59:40] nrblend/5db/EN2002b: 4 speakers
+[02:00:52] nrblend/5db/EN2002c: 3 speakers
+[02:01:49] nrblend/5db/EN2002d: 3 speakers
+[02:02:14] nrblend/5db/ES2004a: 2 speakers
+[02:03:10] nrblend/5db/ES2004b: 5 speakers
+[02:04:05] nrblend/5db/ES2004c: 4 speakers
+[02:04:58] nrblend/5db/ES2004d: 5 speakers
+[02:05:17] nrblend/5db/IS1009a: 4 speakers
+[02:06:05] nrblend/5db/IS1009b: 5 speakers
+[02:06:46] nrblend/5db/IS1009c: 4 speakers
+[02:07:32] nrblend/5db/IS1009d: 4 speakers
+[02:08:09] nrblend/5db/TS3003a: 2 speakers
+[02:09:00] nrblend/5db/TS3003b: 4 speakers
+[02:10:01] nrblend/5db/TS3003c: 4 speakers
+[02:11:04] nrblend/5db/TS3003d: 4 speakers
+[02:11:57] nrblend/0db/EN2002a: 4 speakers
+[02:12:42] nrblend/0db/EN2002b: 5 speakers
+[02:13:57] nrblend/0db/EN2002c: 3 speakers
+[02:14:54] nrblend/0db/EN2002d: 4 speakers
+[02:15:19] nrblend/0db/ES2004a: 2 speakers
+[02:16:15] nrblend/0db/ES2004b: 5 speakers
+[02:17:12] nrblend/0db/ES2004c: 4 speakers
+[02:18:05] nrblend/0db/ES2004d: 5 speakers
+[02:18:24] nrblend/0db/IS1009a: 4 speakers
+[02:19:13] nrblend/0db/IS1009b: 5 speakers
+[02:19:57] nrblend/0db/IS1009c: 4 speakers
+[02:20:44] nrblend/0db/IS1009d: 3 speakers
+[02:21:21] nrblend/0db/TS3003a: 3 speakers
+[02:22:11] nrblend/0db/TS3003b: 4 speakers
+[02:23:14] nrblend/0db/TS3003c: 4 speakers
+[02:24:15] nrblend/0db/TS3003d: 4 speakers
+[02:25:10] nrblend/-5db/EN2002a: 4 speakers
+[02:25:52] nrblend/-5db/EN2002b: 4 speakers
+[02:27:07] nrblend/-5db/EN2002c: 4 speakers
+[02:28:05] nrblend/-5db/EN2002d: 3 speakers
+[02:28:30] nrblend/-5db/ES2004a: 2 speakers
+[02:29:26] nrblend/-5db/ES2004b: 4 speakers
+[02:30:22] nrblend/-5db/ES2004c: 3 speakers
+[02:31:18] nrblend/-5db/ES2004d: 6 speakers
+[02:31:38] nrblend/-5db/IS1009a: 4 speakers
+[02:32:26] nrblend/-5db/IS1009b: 5 speakers
+[02:33:09] nrblend/-5db/IS1009c: 4 speakers
+[02:33:55] nrblend/-5db/IS1009d: 4 speakers
+[02:34:31] nrblend/-5db/TS3003a: 2 speakers
+[02:35:22] nrblend/-5db/TS3003b: 4 speakers
+[02:36:23] nrblend/-5db/TS3003c: 4 speakers
+[02:37:26] nrblend/-5db/TS3003d: 5 speakers
+[02:38:14] nrblend/sdm/EN2002a: 4 speakers
+[02:38:57] nrblend/sdm/EN2002b: 4 speakers
+[02:40:11] nrblend/sdm/EN2002c: 3 speakers
+[02:41:07] nrblend/sdm/EN2002d: 4 speakers
+[02:41:33] nrblend/sdm/ES2004a: 4 speakers
+[02:42:31] nrblend/sdm/ES2004b: 6 speakers
+[02:43:25] nrblend/sdm/ES2004c: 5 speakers
+[02:44:18] nrblend/sdm/ES2004d: 4 speakers
+[02:44:36] nrblend/sdm/IS1009a: 4 speakers
+[02:45:24] nrblend/sdm/IS1009b: 5 speakers
+[02:46:05] nrblend/sdm/IS1009c: 4 speakers
+[02:46:50] nrblend/sdm/IS1009d: 4 speakers
+[02:47:24] nrblend/sdm/TS3003a: 2 speakers
+[02:48:18] nrblend/sdm/TS3003b: 4 speakers
+[02:49:19] nrblend/sdm/TS3003c: 4 speakers
+[02:50:22] nrblend/sdm/TS3003d: 4 speakers

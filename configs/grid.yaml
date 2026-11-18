@@ -1,0 +1,63 @@
+# Full experiment grid. Every script reads this file (or an overlay that sets `base: grid.yaml`).
+seed: 1234
+sample_rate: 16000          # all audio on disk is 16 kHz mono FLAC
+
+paths:
+  raw: data/raw             # downloads (gitignored)
+  audio: data/audio         # mixed / enhanced audio (gitignored)
+  data: data                # small CSV lists (in git)
+  results: results          # CSVs, RTTMs, figures (in git)
+
+# Loudness: every file a model receives is set to the same level (ITU-R BS.1770 integrated loudness).
+#   inputs : clean recordings, the far-field recording and every noisy mixture, on disk, before enhancement
+#   backend: every file (raw or enhanced) in memory, just before Whisper / pyannote
+level:
+  target_lufs: -26
+  normalize_inputs: true
+  normalize_backend: true
+
+noise:
+  dir: data/raw/musan/noise # MUSAN noise only (OpenSLR 17)
+
+# SNR labels: "clean" = no added noise; numbers are dB.
+svarah:
+  hf_name: ai4bharat/Svarah
+  split: test
+  target_hours: 2.5
+  min_utts_per_group: 1     # every (native language x gender) cell appears at least this often
+  snrs: [clean, 20, 10, 5, 0]
+  conditions: [raw, dfn, re, blend]   # C0..C3
+  optional_conditions: [dfn_lim12, demucs]    # C4 (make full creates it); demucs = extra enhancer (scripts/run_demucs.sh)
+
+ami:
+  setup_dir: data/raw/AMI-diarization-setup
+  audio_dir: data/raw/amicorpus
+  subset: test              # 16 meetings; "mini" uses the first 3
+  snrs: [clean, 10, 5, sdm]   # sdm = far-field single table mic (Array1-01), real room noise, nothing added
+  conditions: [raw, dfn, blend]
+  optional_conditions: [dfn_lim12, demucs, nr]    # as for svarah; nr = noisereduce (scripts/run_lowsnr.sh)
+  collars: [0.0, 0.25]
+
+enhance:
+  dfn_atten_lim_db: 12      # for dfn_lim12
+  blend_weight_raw: 0.5     # blend = w*raw + (1-w)*dfn
+
+asr:
+  models: [large-v3, large-v3-turbo, small]
+  device: auto              # auto -> cuda if available else cpu
+  compute_type:
+    cuda: float16
+    cpu: int8
+  decode:
+    language: en
+    beam_size: 5
+    temperature: 0.0
+    condition_on_previous_text: false
+    vad_filter: false
+
+diarization:
+  pipeline: pyannote/speaker-diarization-community-1
+
+bootstrap:
+  n: 1000
+  ci: 0.95

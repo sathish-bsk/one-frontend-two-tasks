@@ -1,0 +1,21 @@
+\begin{table}[H]
+  \caption{\CAPTION{tab:frontends}}
+  \label{tab:frontends}
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{@{}lll>{\raggedright\arraybackslash}p{3.3cm}@{}}
+    \toprule
+    Front-end & Type & Tasks & Setting \\
+    \midrule
+    Raw & -- & both & levelled input only (baseline) \\
+    DFN3~\cite{schroeter2023deepfilternet} & neural, spectral & both & DeepFilterNet3, default \\
+    DFN3-12dB & neural, spectral & both & attenuation limit 12\,dB \\
+    RE~\cite{resemble-enhance} & neural, spectral & ASR & Resemble-Enhance denoiser \\
+    Demucs~\cite{defossez2020demucs} & neural, waveform & both & DNS64 checkpoint \\
+    SG~\cite{sainburg2024noisereduce} & non-neural & SD & spectral gating (noisereduce) \\
+    Blend & mixture & both & $w\,\mathrm{raw}+(1{-}w)\,\mathrm{DFN3}$, $w{=}0.5$ (sweep 0.1--0.75) \\
+    SG blend & mixture & SD & $0.5\,\mathrm{raw}+0.5\,\mathrm{SG}$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}

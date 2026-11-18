@@ -1,0 +1,59 @@
+% !TEX root = ../main.tex
+\section{Experimental setup}
+\label{sec:setup}
+
+\subsection{Data}
+\textbf{ASR.} We used a fixed subset of the Svarah test set~\cite{javed2023svarah}
+(2.50\,h, 1,701 utterances from 19 native languages), balanced by language and gender.
+As Svarah provides no speaker IDs, we used a tuple of its metadata fields as a speaker
+proxy (115 of 117 speakers identified) to compute speaker-level confidence intervals.
+
+\textbf{Diarization.} We used the 16-meeting AMI test set~\cite{carletta2006ami} with the
+official lists, word-aligned reference annotations and UEMs~\cite{landini2022vbx}. The
+headset mix is the clean source, and the far-field Array1-01 channel (sdm) provides
+real room noise.
+
+\textbf{Noise.} MUSAN noise~\cite{snyder2015musan} was added at 20, 10, 5 and 0\,dB signal-to-noise ratio (SNR)
+for Svarah, and at 10, 5, 0 and $-5$\,dB for AMI. For each item, the same seeded noise
+segment was used at every SNR, so only the noise level changes between conditions.
+
+\textbf{Normalisation.} All signals were normalised to $-26$\,LUFS~\cite{itu2023bs1770}
+before enhancement and again before every back-end, and stored as 32-bit floating point
+so that peaks are not clipped. In pilot runs, DeepFilterNet's output depended strongly on
+the input level; normalisation is therefore needed for a fair comparison.
+
+\subsection{Front-ends}
+\input{tables/tab_frontends}
+We compare the raw audio with four neural enhancers (DFN3, its gentler 12\,dB
+variant, Resemble-Enhance and Demucs), one non-neural method (spectral gating),
+and blends of raw and DFN3 audio (and of raw and SG audio for diarization); Table~\ref{tab:frontends} lists each
+front-end with its settings. Raw, DFN3, DFN3-12dB, Demucs and the blend are
+evaluated on both tasks; RE is evaluated for ASR only, and SG for diarization only,
+since it has been tested before diarization in noisy classrooms~\cite{khan2025classroom}.
+DFN3 serves as the main enhancer because it is a
+widely used open-source real-time enhancer and is the type of front-end used in
+production meeting-transcription systems.
+
+\subsection{Back-ends}
+\input{tables/tab_backends}
+We chose two ASR systems (encoder--decoder vs transducer) and two diarization
+systems (modular vs end-to-end) of different architectures, so that the results
+are not tied to one architecture; Table~\ref{tab:backends} gives their settings.
+Each system used the same settings for every front-end. All enhancement, ASR and
+diarization runs used a single NVIDIA RTX 4080 GPU (the added experiments: RTX 4080 SUPER; Section~\ref{sec:discussion}).
+
+\subsection{Metrics and statistics}
+\label{sec:metrics}
+WER is computed after normalising both the references and the system outputs
+with the Whisper text normaliser, for both ASR models. Diarization error rate (DER) is computed with
+pyannote.metrics~\cite{bredin2017metrics}, with overlapping speech scored and
+no collar (0\,s), and is split into missed speech, false alarm and speaker
+confusion. To describe the audio itself, we also report SI-SDR~\cite{leroux2019sisdr},
+SAR~\cite{vincent2006bsseval,iwamoto2022artifacts}, STOI~\cite{taal2011stoi}, PESQ~\cite{rix2001pesq}
+and DNSMOS~\cite{reddy2022dnsmos}. For SAR, each enhanced signal $\hat{s}$ is split by
+orthogonal projection onto the clean speech and the added noise (without time delays) into
+$\hat{s}=s_\mathrm{t}+e_\mathrm{n}+e_\mathrm{a}$ (target speech, residual noise, artefacts), and
+$\mathrm{SAR}=10\log_{10}\left(\lVert s_\mathrm{t}+e_\mathrm{n}\rVert^2/\lVert e_\mathrm{a}\rVert^2\right)$. 95\% confidence intervals and paired tests
+against raw use 1,000 bootstrap resamples~\cite{bisani2004bootstrap} over
+utterances (WER) or meetings (DER); in the tables, \sigW\ and \sigB\ mark results
+significantly worse or better than raw.

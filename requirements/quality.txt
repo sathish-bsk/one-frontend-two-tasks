@@ -1,0 +1,13 @@
+# .venv-quality (CPU only): signal-quality metrics for src/quality.py
+numpy
+scipy
+soundfile
+soxr
+pyyaml
+pandas
+pyloudnorm
+pystoi
+onnxruntime-gpu==1.22.0   # CUDA 12 build (1.23+ needs CUDA 13); also runs on CPU
+cython          # pesq builds from source with --no-build-isolation: needs cython, setuptools, numpy first
+setuptools
+pesq

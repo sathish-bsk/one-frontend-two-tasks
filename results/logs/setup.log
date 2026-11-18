@@ -1,0 +1,57 @@
+downloading uv 0.13.8 x86_64-unknown-linux-gnu
+installing to /root/.local/bin
+  uv
+  uvx
+everything's installed!
+Using CPython 3.11.18
+Creating virtual environment at: .venv-main
+Activate with: source .venv-main/bin/activate
+Using Python 3.11.18 environment at: .venv-main
+Checked 2 packages in 2ms
+Using Python 3.11.18 environment at: .venv-main
+Checked 16 packages in 67ms
+Using CPython 3.11.18
+Creating virtual environment at: .venv-dfn
+Activate with: source .venv-dfn/bin/activate
+Using Python 3.11.18 environment at: .venv-dfn
+Checked 2 packages in 9ms
+Using Python 3.11.18 environment at: .venv-dfn
+Checked 7 packages in 9ms
+Using CPython 3.11.18
+Creating virtual environment at: .venv-re
+Activate with: source .venv-re/bin/activate
+Using Python 3.11.18 environment at: .venv-re
+Checked 3 packages in 3ms
+Using Python 3.11.18 environment at: .venv-re
+Checked 16 packages in 22ms
+Using Python 3.11.18 environment at: .venv-re
+Checked 6 packages in 2ms
+Using Python 3.11.18 environment at: .venv-re
+Resolved 24 packages in 2.87s
+   Building deepspeed==0.12.4
+Downloading pydantic-core (2.1MiB)
+ Downloaded pydantic-core
+      Built deepspeed==0.12.4
+Prepared 8 packages in 2.92s
+Installed 8 packages in 91ms
+ + annotated-types==0.8.0
+ + deepspeed==0.12.4
+ + hjson==3.1.0
+ + nvidia-ml-py==13.615.71
+ + pydantic==2.14.3
+ + pydantic-core==2.50.4
+ + pynvml==13.0.1
+ + typing-inspection==0.4.5
+Using Python 3.11.18 environment at: .venv-re
+Resolved 1 package in 76ms
+Prepared 1 package in 59ms
+Installed 1 package in 7ms
+ + resemble-enhance==0.0.1
+Clearing cache at: /root/.cache/uv
+Removed 56565 files (11.9GiB)
+main 2.8.0+cu128 cuda True
+dfn 2.8.0+cu128 cuda True
+/root/memoir/.venv-re/lib/python3.11/site-packages/torch/cuda/__init__.py:51: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+re 2.1.1+cu121 cuda True
+EXIT=0

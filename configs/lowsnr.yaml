@@ -1,0 +1,8 @@
+# Extra AMI noise levels (0 and -5 dB) for the low-SNR diarization test (scripts/run_lowsnr.sh).
+# Same meetings, same noise segment per meeting (seeded by meeting id) as the 10 / 5 dB mixes.
+# The mix log goes to data/lowsnr/ so the main data/mix_log_ami.csv is untouched.
+base: grid.yaml
+paths:
+  data: data/lowsnr
+ami:
+  snrs: [0, -5]

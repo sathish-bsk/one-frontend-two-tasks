@@ -1,0 +1,9 @@
+# .venv-nemo: NVIDIA Streaming Sortformer (src/diarize_sortformer.py). torch/torchaudio 2.8.0 (cu128) first.
+Cython
+packaging
+nemo_toolkit[asr]==3.0.0
+soundfile
+soxr
+pyyaml
+pandas
+pyloudnorm

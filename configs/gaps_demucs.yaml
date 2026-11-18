@@ -1,0 +1,5 @@
+# Gap-filling run (scripts/run_gaps.sh): Demucs on AMI at 0 / -5 dB (DER) and far-field (AMI WER).
+# Everything else as grid.yaml; audio goes to the same tree.
+base: grid.yaml
+ami:
+  snrs: [0, -5, sdm]

@@ -1,0 +1,255 @@
+[23:44:51] loading large-v3-turbo on cuda (float16)
+[23:46:17] large-v3-turbo demucs/clean: 1701 files (0 already done)
+[23:59:11]   done in 774 s, RTF 0.086
+[23:59:11] large-v3-turbo demucs/20db: 1701 files (0 already done)
+[00:11:58]   done in 767 s, RTF 0.085
+[00:11:58] large-v3-turbo demucs/10db: 1701 files (0 already done)
+[00:24:38]   done in 760 s, RTF 0.084
+[00:24:38] large-v3-turbo demucs/5db: 1701 files (0 already done)
+[00:40:58]   done in 980 s, RTF 0.109
+[00:40:58] large-v3-turbo demucs/0db: 1701 files (0 already done)
+[01:13:45]   done in 1967 s, RTF 0.218
+[01:13:50] loading small on cuda (float16)
+[01:14:10] small demucs/clean: 1701 files (0 already done)
+[01:45:35]   done in 1885 s, RTF 0.209
+[01:45:35] small demucs/20db: 1701 files (0 already done)
+[02:17:01]   done in 1886 s, RTF 0.209
+[02:17:01] small demucs/10db: 1701 files (0 already done)
+[02:49:12]   done in 1930 s, RTF 0.214
+[02:49:12] small demucs/5db: 1701 files (0 already done)
+[03:07:57]   done in 1126 s, RTF 0.125
+[03:07:57] small demucs/0db: 1701 files (0 already done)
+[03:34:05]   done in 1568 s, RTF 0.174
+OneLogger: Setting error_handling_strategy to DISABLE_QUIETLY_AND_REPORT_METRIC_ERROR for rank (rank=0) with OneLogger disabled. To override: explicitly set error_handling_strategy parameter.
+No exporters were provided. This means that no telemetry data will be collected.
+[NeMo I 2026-11-18 03:34:21 mixins:194] Tokenizer SentencePieceTokenizer initialized with 1024 tokens
+[NeMo W 2026-11-18 03:34:21 modelPT:175] If you intend to do training or fine-tuning, please call the ModelPT.setup_training_data() method and provide a valid configuration file to setup the train data loader.
+    Train config : 
+    use_lhotse: true
+    skip_missing_manifest_entries: true
+    input_cfg: null
+    tarred_audio_filepaths: null
+    manifest_filepath: null
+    sample_rate: 16000
+    shuffle: true
+    num_workers: 2
+    pin_memory: true
+    max_duration: 40.0
+    min_duration: 0.1
+    text_field: answer
+    batch_duration: null
+    use_bucketing: true
+    bucket_duration_bins: null
+    bucket_batch_size: null
+    num_buckets: 30
+    bucket_buffer_size: 20000
+    shuffle_buffer_size: 10000
+    
+[NeMo W 2026-11-18 03:34:21 modelPT:182] If you intend to do validation, please call the ModelPT.setup_validation_data() or ModelPT.setup_multiple_validation_data() method and provide a valid configuration file to setup the validation data loader(s). 
+    Validation config : 
+    use_lhotse: true
+    manifest_filepath: null
+    sample_rate: 16000
+    batch_size: 16
+    shuffle: false
+    max_duration: 40.0
+    min_duration: 0.1
+    num_workers: 2
+    pin_memory: true
+    text_field: answer
+    
+[NeMo I 2026-11-18 03:34:26 rnnt_models:226] Using RNNT Loss : tdt
+    Loss tdt_kwargs: {'fastemit_lambda': 0.0, 'clamp': -1.0, 'durations': [0, 1, 2, 3, 4], 'sigma': 0.02, 'omega': 0.1}
+[NeMo I 2026-11-18 03:34:26 rnnt_models:226] Using RNNT Loss : tdt
+    Loss tdt_kwargs: {'fastemit_lambda': 0.0, 'clamp': -1.0, 'durations': [0, 1, 2, 3, 4], 'sigma': 0.02, 'omega': 0.1}
+[NeMo I 2026-11-18 03:34:26 rnnt_models:226] Using RNNT Loss : tdt
+    Loss tdt_kwargs: {'fastemit_lambda': 0.0, 'clamp': -1.0, 'durations': [0, 1, 2, 3, 4], 'sigma': 0.02, 'omega': 0.1}
+[NeMo I 2026-11-18 03:34:31 save_restore_connector:287] Model EncDecRNNTBPEModel was successfully restored from /root/.cache/huggingface/hub/models--nvidia--parakeet-tdt-0.6b-v2/snapshots/ae9ad07059c7c739ffaf932226a8fe64ae2620b0/parakeet-tdt-0.6b-v2.nemo.
+[NeMo I 2026-11-18 03:34:32 rnnt_models:226] Using RNNT Loss : tdt
+    Loss tdt_kwargs: {'fastemit_lambda': 0.0, 'clamp': -1.0, 'durations': [0, 1, 2, 3, 4], 'sigma': 0.02, 'omega': 0.1}
+[NeMo I 2026-11-18 03:34:32 rnnt_bpe_models:436] Changed decoding strategy to 
+    model_type: tdt
+    strategy: greedy_batch
+    compute_hypothesis_token_set: false
+    preserve_alignments: null
+    tdt_include_token_duration: null
+    confidence_cfg:
+      preserve_frame_confidence: false
+      preserve_token_confidence: false
+      preserve_word_confidence: false
+      exclude_blank: true
+      aggregation: min
+      tdt_include_duration: false
+      method_cfg:
+        name: entropy
+        entropy_type: tsallis
+        alpha: 0.33
+        entropy_norm: exp
+        temperature: DEPRECATED
+    fused_batch_size: null
+    compute_timestamps: null
+    compute_langs: false
+    word_seperator: ' '
+    segment_seperators:
+    - .
+    - '!'
+    - '?'
+    segment_gap_threshold: null
+    rnnt_timestamp_type: all
+    greedy:
+      max_symbols_per_step: 10
+      preserve_alignments: false
+      preserve_frame_confidence: false
+      tdt_include_token_duration: false
+      tdt_include_duration_confidence: false
+      confidence_method_cfg:
+        name: entropy
+        entropy_type: tsallis
+        alpha: 0.33
+        entropy_norm: exp
+        temperature: DEPRECATED
+      loop_labels: true
+      use_cuda_graph_decoder: false
+      ngram_lm_model: null
+      ngram_lm_alpha: 0.0
+      boosting_tree:
+        model_path: null
+        key_phrases_file: null
+        key_phrases_list: null
+        key_phrase_items_list: null
+        context_score: 1.0
+        depth_scaling: 2.0
+        unk_score: 0.0
+        final_eos_score: 1.0
+        score_per_phrase: 0.0
+        source_lang: en
+        use_triton: true
+        uniform_weights: false
+        use_bpe_dropout: false
+        num_of_transcriptions: 5
+        bpe_alpha: 0.3
+      boosting_tree_alpha: 0.0
+      enable_per_stream_biasing: false
+      max_symbols: 10
+    beam:
+      beam_size: 2
+      search_type: default
+      score_norm: true
+      return_best_hypothesis: false
+      tsd_max_sym_exp_per_step: 50
+      alsd_max_target_len: 2.0
+      nsc_max_timesteps_expansion: 1
+      nsc_prefix_alpha: 1
+      maes_num_steps: 2
+      maes_prefix_alpha: 1
+      maes_expansion_gamma: 2.3
+      maes_expansion_beta: 2
+      language_model: null
+      softmax_temperature: 1.0
+      preserve_alignments: false
+      ngram_lm_model: null
+      ngram_lm_alpha: 0.0
+      boosting_tree:
+        model_path: null
+        key_phrases_file: null
+        key_phrases_list: null
+        key_phrase_items_list: null
+        context_score: 1.0
+        depth_scaling: 2.0
+        unk_score: 0.0
+        final_eos_score: 1.0
+        score_per_phrase: 0.0
+        source_lang: en
+        use_triton: true
+        uniform_weights: false
+        use_bpe_dropout: false
+        num_of_transcriptions: 5
+        bpe_alpha: 0.3
+      boosting_tree_alpha: 0.0
+      hat_subtract_ilm: false
+      hat_ilm_weight: 0.0
+      max_symbols_per_step: 10
+      blank_lm_score_mode: LM_WEIGHTED_FULL
+      pruning_mode: LATE
+      allow_cuda_graphs: true
+      tsd_max_sym_exp: 50
+    temperature: 1.0
+    durations:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    big_blank_durations: []
+    strip_lang_tags: false
+    lang_tag_pattern: null
+    
+[03:34:32] nvidia/parakeet-tdt-0.6b-v2 loaded on cuda (greedy TDT, CUDA graphs off)
+[03:34:32] parakeet-tdt-0.6b-v2 demucs/sdm: 7490 segments (0 already done)
+[03:35:30]   EN2002a done
+[03:36:17]   EN2002b done
+[03:37:39]   EN2002c done
+[03:38:39]   EN2002d done
+[03:39:03]   ES2004a done
+[03:39:54]   ES2004b done
+[03:40:45]   ES2004c done
+[03:41:33]   ES2004d done
+[03:41:48]   IS1009a done
+[03:42:34]   IS1009b done
+[03:43:02]   IS1009c done
+[03:43:33]   IS1009d done
+[03:43:54]   TS3003a done
+[03:44:26]   TS3003b done
+[03:44:53]   TS3003c done
+[03:45:22]   TS3003d done
+[03:45:22] parakeet-tdt-0.6b-v2 blend_w10/sdm: 7490 segments (0 already done)
+[03:46:05]   EN2002a done
+[03:46:41]   EN2002b done
+[03:47:45]   EN2002c done
+[03:48:30]   EN2002d done
+[03:48:48]   ES2004a done
+[03:49:28]   ES2004b done
+[03:50:06]   ES2004c done
+[03:50:42]   ES2004d done
+[03:50:52]   IS1009a done
+[03:51:27]   IS1009b done
+[03:51:52]   IS1009c done
+[03:52:18]   IS1009d done
+[03:52:34]   TS3003a done
+[03:52:58]   TS3003b done
+[03:53:22]   TS3003c done
+[03:53:51]   TS3003d done
+[03:53:51] parakeet-tdt-0.6b-v2 blend_w25/sdm: 7490 segments (0 already done)
+[03:54:37]   EN2002a done
+[03:55:14]   EN2002b done
+[03:56:20]   EN2002c done
+[03:57:07]   EN2002d done
+[03:57:25]   ES2004a done
+[03:58:07]   ES2004b done
+[03:58:49]   ES2004c done
+[03:59:27]   ES2004d done
+[03:59:38]   IS1009a done
+[04:00:12]   IS1009b done
+[04:00:35]   IS1009c done
+[04:00:59]   IS1009d done
+[04:01:14]   TS3003a done
+[04:01:36]   TS3003b done
+[04:01:58]   TS3003c done
+[04:02:25]   TS3003d done
+[04:02:25] parakeet-tdt-0.6b-v2 blend_w75/sdm: 7490 segments (0 already done)
+[04:03:07]   EN2002a done
+[04:03:41]   EN2002b done
+[04:04:42]   EN2002c done
+[04:05:25]   EN2002d done
+[04:05:43]   ES2004a done
+[04:06:21]   ES2004b done
+[04:06:57]   ES2004c done
+[04:07:31]   ES2004d done
+[04:07:42]   IS1009a done
+[04:08:15]   IS1009b done
+[04:08:38]   IS1009c done
+[04:09:01]   IS1009d done
+[04:09:17]   TS3003a done
+[04:09:39]   TS3003b done
+[04:10:02]   TS3003c done
+[04:10:29]   TS3003d done

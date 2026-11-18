@@ -1,0 +1,337 @@
+[04:32:31] demucs: 8490 files to enhance
+[04:32:42] 200/8490 done
+[04:32:51] 400/8490 done
+[04:32:59] 600/8490 done
+[04:33:07] 800/8490 done
+[04:33:15] 1000/8490 done
+[04:33:21] 1200/8490 done
+[04:33:28] 1400/8490 done
+[04:33:34] 1600/8490 done
+[04:33:41] 1800/8490 done
+[04:33:49] 2000/8490 done
+[04:33:57] 2200/8490 done
+[04:34:05] 2400/8490 done
+[04:34:11] 2600/8490 done
+[04:34:18] 2800/8490 done
+[04:34:24] 3000/8490 done
+[04:34:31] 3200/8490 done
+[04:34:39] 3400/8490 done
+[04:34:47] 3600/8490 done
+[04:34:55] 3800/8490 done
+[04:35:03] 4000/8490 done
+[04:35:10] 4200/8490 done
+[04:35:18] 4400/8490 done
+[04:35:25] 4600/8490 done
+[04:35:32] 4800/8490 done
+[04:35:40] 5000/8490 done
+[04:35:53] 5200/8490 done
+[04:36:07] 5400/8490 done
+[04:36:23] 5600/8490 done
+[04:36:39] 5800/8490 done
+[04:36:48] 6000/8490 done
+[04:36:56] 6200/8490 done
+[04:37:03] 6400/8490 done
+[04:37:11] 6600/8490 done
+[04:37:25] 6800/8490 done
+[04:37:42] 7000/8490 done
+[04:37:57] 7200/8490 done
+[04:38:13] 7400/8490 done
+[04:38:22] 7600/8490 done
+[04:38:30] 7800/8490 done
+[04:38:37] 8000/8490 done
+[04:38:45] 8200/8490 done
+[04:38:52] 8400/8490 done
+[04:38:55] 8490/8490 done
+[04:38:57] demucs: 64 files to enhance
+[04:46:19] 64/64 done
+[04:46:21] loading large-v3 on cuda (float16)
+[04:46:29] large-v3 demucs/clean: 1701 files (0 already done)
+[05:04:51]   done in 1103 s, RTF 0.122
+[05:04:52] large-v3 demucs/20db: 1701 files (0 already done)
+[05:19:12]   done in 861 s, RTF 0.095
+[05:19:12] large-v3 demucs/10db: 1701 files (0 already done)
+[05:32:40]   done in 808 s, RTF 0.090
+[05:32:40] large-v3 demucs/5db: 1701 files (0 already done)
+[05:40:32]   done in 472 s, RTF 0.052
+[05:40:32] large-v3 demucs/0db: 1701 files (0 already done)
+[05:47:26]   done in 414 s, RTF 0.046
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/core/io.py:48: UserWarning: 
+torchcodec is not installed correctly so built-in audio decoding will fail. Solutions are:
+* use audio preloaded in-memory as a {'waveform': (channel, time) torch.Tensor, 'sample_rate': int} dictionary;
+* fix torchcodec installation. Error message was:
+
+libnvrtc.so.13: cannot open shared object file: No such file or directory
+  warnings.warn(
+[05:47:32] pipeline pyannote/speaker-diarization-community-1 on cuda
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/utils/reproducibility.py:74: ReproducibilityWarning: TensorFloat-32 (TF32) has been disabled as it might lead to reproducibility issues and lower accuracy.
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+See https://github.com/pyannote/pyannote-audio/issues/1370 for more details.
+
+  warnings.warn(
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/models/blocks/pooling.py:103: UserWarning: std(): degrees of freedom is <= 0. Correction should be strictly less than the reduction factor (input numel divided by output numel). (Triggered internally at /pytorch/aten/src/ATen/native/ReduceOps.cpp:1839.)
+  std = sequences.std(dim=-1, correction=1)
+[05:47:58] demucs/clean/EN2002a: 4 speakers
+[05:48:19] demucs/clean/EN2002b: 5 speakers
+[05:48:54] demucs/clean/EN2002c: 3 speakers
+[05:49:20] demucs/clean/EN2002d: 4 speakers
+[05:49:32] demucs/clean/ES2004a: 5 speakers
+[05:50:00] demucs/clean/ES2004b: 5 speakers
+[05:50:27] demucs/clean/ES2004c: 5 speakers
+[05:50:53] demucs/clean/ES2004d: 4 speakers
+[05:51:02] demucs/clean/IS1009a: 5 speakers
+[05:51:26] demucs/clean/IS1009b: 5 speakers
+[05:51:47] demucs/clean/IS1009c: 5 speakers
+[05:52:10] demucs/clean/IS1009d: 5 speakers
+[05:52:27] demucs/clean/TS3003a: 4 speakers
+[05:52:52] demucs/clean/TS3003b: 4 speakers
+[05:53:23] demucs/clean/TS3003c: 6 speakers
+[05:53:53] demucs/clean/TS3003d: 4 speakers
+[05:54:19] demucs/10db/EN2002a: 4 speakers
+[05:54:40] demucs/10db/EN2002b: 5 speakers
+[05:55:15] demucs/10db/EN2002c: 3 speakers
+[05:55:41] demucs/10db/EN2002d: 4 speakers
+[05:55:53] demucs/10db/ES2004a: 3 speakers
+[05:56:21] demucs/10db/ES2004b: 5 speakers
+[05:56:48] demucs/10db/ES2004c: 4 speakers
+[05:57:14] demucs/10db/ES2004d: 5 speakers
+[05:57:23] demucs/10db/IS1009a: 6 speakers
+[05:57:47] demucs/10db/IS1009b: 5 speakers
+[05:58:08] demucs/10db/IS1009c: 6 speakers
+[05:58:31] demucs/10db/IS1009d: 4 speakers
+[05:58:48] demucs/10db/TS3003a: 4 speakers
+[05:59:13] demucs/10db/TS3003b: 5 speakers
+[05:59:44] demucs/10db/TS3003c: 5 speakers
+[06:00:14] demucs/10db/TS3003d: 4 speakers
+[06:00:39] demucs/5db/EN2002a: 4 speakers
+[06:01:00] demucs/5db/EN2002b: 5 speakers
+[06:01:36] demucs/5db/EN2002c: 3 speakers
+[06:02:02] demucs/5db/EN2002d: 3 speakers
+[06:02:13] demucs/5db/ES2004a: 2 speakers
+[06:02:41] demucs/5db/ES2004b: 4 speakers
+[06:03:08] demucs/5db/ES2004c: 4 speakers
+[06:03:34] demucs/5db/ES2004d: 5 speakers
+[06:03:43] demucs/5db/IS1009a: 6 speakers
+[06:04:07] demucs/5db/IS1009b: 5 speakers
+[06:04:28] demucs/5db/IS1009c: 6 speakers
+[06:04:51] demucs/5db/IS1009d: 3 speakers
+[06:05:08] demucs/5db/TS3003a: 3 speakers
+[06:05:33] demucs/5db/TS3003b: 4 speakers
+[06:06:03] demucs/5db/TS3003c: 5 speakers
+[06:06:34] demucs/5db/TS3003d: 4 speakers
+[06:06:59] demucs/sdm/EN2002a: 4 speakers
+[06:07:20] demucs/sdm/EN2002b: 4 speakers
+[06:07:55] demucs/sdm/EN2002c: 3 speakers
+[06:08:21] demucs/sdm/EN2002d: 4 speakers
+[06:08:33] demucs/sdm/ES2004a: 5 speakers
+[06:09:01] demucs/sdm/ES2004b: 6 speakers
+[06:09:28] demucs/sdm/ES2004c: 4 speakers
+[06:09:54] demucs/sdm/ES2004d: 4 speakers
+[06:10:04] demucs/sdm/IS1009a: 5 speakers
+[06:10:27] demucs/sdm/IS1009b: 5 speakers
+[06:10:48] demucs/sdm/IS1009c: 5 speakers
+[06:11:11] demucs/sdm/IS1009d: 4 speakers
+[06:11:28] demucs/sdm/TS3003a: 3 speakers
+[06:11:54] demucs/sdm/TS3003b: 4 speakers
+[06:12:24] demucs/sdm/TS3003c: 5 speakers
+[06:12:55] demucs/sdm/TS3003d: 5 speakers
+[06:12:57] svarah: 8505 files, conditions ['demucs']
+[06:14:05]   5120/8505
+[06:14:49] wrote /root/memoir/results/quality/dnsmos_svarah_demucs_items.csv
+[06:14:50] svarah: 1701 jobs, conditions ['demucs'], 10 workers
+[06:15:25]   200/1701 done
+[06:15:57]   400/1701 done
+[06:16:32]   600/1701 done
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+[06:17:01]   800/1701 done
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+[06:17:27]   1000/1701 done
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+[06:17:46]   1200/1701 done
+[06:18:08]   1400/1701 done
+[06:18:30]   1600/1701 done
+[06:18:39]   1701/1701 done
+[06:18:39] merged DNSMOS from /root/memoir/results/quality/dnsmos_svarah_demucs_items.csv
+[06:18:40] wrote /root/memoir/results/quality/quality_svarah_demucs_items.csv and /root/memoir/results/quality_svarah_demucs.csv
+[06:18:41] ami: 64 files, conditions ['demucs']
+[06:19:16]   40/64
+[06:19:37] wrote /root/memoir/results/quality/dnsmos_ami_demucs_items.csv
+[06:19:38] ami: 64 jobs, conditions ['demucs'], 10 workers
+[06:23:00]   64/64 done
+[06:23:00] merged DNSMOS from /root/memoir/results/quality/dnsmos_ami_demucs_items.csv
+[06:23:00] wrote /root/memoir/results/quality/quality_ami_demucs_items.csv and /root/memoir/results/quality_ami_demucs.csv
+         model condition   snr  n_utts   wer  wer_lo  wer_hi   cer
+      large-v3     blend   0db    1701 14.51   13.47   15.52  8.67
+      large-v3 blend_w10   0db    1701 17.55   16.33   18.72 10.51
+      large-v3 blend_w25   0db    1701 15.44   14.38   16.54  9.24
+      large-v3 blend_w75   0db    1701 14.49   13.47   15.61  8.66
+      large-v3    demucs   0db    1701 21.45   19.91   23.10 13.24
+      large-v3       dfn   0db    1701 24.49   22.31   27.04 15.51
+      large-v3 dfn_lim12   0db    1701 15.62   14.54   16.71  9.30
+      large-v3       raw   0db    1701 14.56   13.48   15.64  8.73
+      large-v3        re   0db    1701 19.02   17.01   21.49 11.54
+      large-v3     blend  10db    1701  9.08    8.34    9.87  4.59
+      large-v3    demucs  10db    1701 10.90   10.05   11.75  5.96
+      large-v3       dfn  10db    1701 11.28   10.45   12.10  6.24
+      large-v3 dfn_lim12  10db    1701  9.39    8.48   10.41  5.00
+      large-v3       raw  10db    1701  9.01    8.24    9.87  4.61
+      large-v3        re  10db    1701  9.44    8.70   10.23  4.93
+      large-v3     blend  20db    1701  7.72    7.03    8.46  3.73
+      large-v3    demucs  20db    1701  8.54    7.82    9.34  4.17
+      large-v3       dfn  20db    1701  8.49    7.78    9.26  4.33
+      large-v3 dfn_lim12  20db    1701  8.03    7.31    8.83  3.93
+      large-v3       raw  20db    1701  7.77    7.08    8.49  3.77
+      large-v3        re  20db    1701  8.08    7.37    8.79  4.01
+      large-v3     blend   5db    1701 10.73    9.93   11.63  5.78
+      large-v3 blend_w10   5db    1701 11.94   11.07   12.80  6.67
+      large-v3 blend_w25   5db    1701 11.22   10.40   12.10  6.18
+      large-v3 blend_w75   5db    1701 10.45    9.66   11.28  5.70
+      large-v3    demucs   5db    1701 14.13   13.08   15.19  7.87
+      large-v3       dfn   5db    1701 16.05   14.25   18.44  9.54
+      large-v3 dfn_lim12   5db    1701 11.26   10.39   12.12  6.18
+      large-v3       raw   5db    1701 10.55    9.71   11.42  5.80
+      large-v3        re   5db    1701 11.93   11.08   12.76  6.56
+      large-v3     blend clean    1701  7.37    6.68    8.12  3.56
+      large-v3    demucs clean    1701  7.63    6.95    8.40  3.66
+      large-v3       dfn clean    1701  7.62    6.95    8.38  3.72
+      large-v3 dfn_lim12 clean    1701  7.37    6.67    8.14  3.51
+      large-v3       raw clean    1701  7.20    6.54    7.89  3.42
+      large-v3        re clean    1701  7.33    6.69    8.05  3.61
+large-v3-turbo     blend   0db    1701 19.37   16.97   22.53 11.57
+large-v3-turbo       dfn   0db    1701 30.73   27.19   35.70 18.74
+large-v3-turbo dfn_lim12   0db    1701 19.28   17.14   22.09 11.32
+large-v3-turbo       raw   0db    1701 19.23   17.10   21.74 11.13
+large-v3-turbo        re   0db    1701 21.03   19.50   22.66 12.99
+large-v3-turbo     blend  10db    1701 11.43    9.61   14.23  5.64
+large-v3-turbo       dfn  10db    1701 14.10   12.41   16.03  7.17
+large-v3-turbo dfn_lim12  10db    1701 11.55    9.67   14.28  5.73
+large-v3-turbo       raw  10db    1701 10.57    9.61   11.53  5.30
+large-v3-turbo        re  10db    1701 10.91   10.06   11.74  5.44
+large-v3-turbo     blend  20db    1701  9.10    8.20   10.06  4.16
+large-v3-turbo       dfn  20db    1701  9.89    9.04   10.81  4.68
+large-v3-turbo dfn_lim12  20db    1701 10.32    8.50   13.11  5.08
+large-v3-turbo       raw  20db    1701  9.46    8.45   10.55  4.43
+large-v3-turbo        re  20db    1701 10.12    8.27   13.10  5.04
+large-v3-turbo     blend   5db    1701 12.02   11.11   12.97  6.28
+large-v3-turbo       dfn   5db    1701 18.56   16.83   20.58 10.42
+large-v3-turbo dfn_lim12   5db    1701 13.05   12.08   14.10  6.81
+large-v3-turbo       raw   5db    1701 12.52   11.58   13.48  6.50
+large-v3-turbo        re   5db    1701 13.78   12.76   14.78  7.39
+large-v3-turbo     blend clean    1701  8.55    7.73    9.41  3.80
+large-v3-turbo       dfn clean    1701  8.82    8.05    9.61  4.02
+large-v3-turbo dfn_lim12 clean    1701  9.55    7.75   12.28  4.58
+large-v3-turbo       raw clean    1701  8.61    7.78    9.49  3.90
+large-v3-turbo        re clean    1701  9.36    7.98   10.96  4.01
+         small     blend   0db    1701 26.86   23.33   30.90 16.17
+         small       dfn   0db    1701 40.89   36.80   46.09 27.37
+         small dfn_lim12   0db    1701 27.35   24.25   30.94 15.80
+         small       raw   0db    1701 26.12   23.20   29.87 16.74
+         small        re   0db    1701 29.10   26.41   32.23 18.20
+         small     blend  10db    1701 13.57   12.24   15.23  6.81
+         small       dfn  10db    1701 20.13   17.48   23.52 11.06
+         small dfn_lim12  10db    1701 14.95   13.06   17.16  8.25
+         small       raw  10db    1701 14.54   12.78   16.45  7.84
+         small        re  10db    1701 15.52   13.71   17.51  8.26
+         small     blend  20db    1701 11.59   10.24   13.29  5.53
+         small       dfn  20db    1701 12.02   11.08   13.01  5.75
+         small dfn_lim12  20db    1701 11.04   10.17   11.95  5.09
+         small       raw  20db    1701 11.60   10.29   13.23  5.35
+         small        re  20db    1701 12.22   10.76   14.01  5.98
+         small     blend   5db    1701 18.17   15.88   21.03  9.64
+         small       dfn   5db    1701 25.37   22.60   28.83 15.13
+         small dfn_lim12   5db    1701 18.04   16.14   20.43  9.51
+         small       raw   5db    1701 18.67   15.97   22.16 10.96
+         small        re   5db    1701 21.86   18.68   26.09 11.94
+         small     blend clean    1701 11.24    9.63   13.22  4.92
+         small       dfn clean    1701 11.72   10.12   13.68  5.28
+         small dfn_lim12 clean    1701 11.29    9.64   13.31  4.95
+         small       raw clean    1701 11.40    9.75   13.38  5.04
+         small        re clean    1701 10.89    9.65   12.46  4.93
+[06:23:50] wrote /root/memoir/results/wer.csv, wer_by_accent.csv, wer_utts.csv, top_changes.csv
+condition   snr  collar  n_meetings   der  missed  false_alarm  confusion
+    blend  10db    0.00          16 19.72   12.84         2.97       3.91
+   demucs  10db    0.00          16 24.60   17.82         2.28       4.50
+      dfn  10db    0.00          16 31.70   26.56         1.10       4.04
+dfn_lim12  10db    0.00          16 27.25   22.22         1.70       3.34
+      raw  10db    0.00          16 18.74   10.77         3.75       4.22
+    blend   5db    0.00          16 21.81   13.85         3.00       4.95
+blend_w25   5db    0.00          16 24.42   17.00         2.34       5.09
+blend_w75   5db    0.00          16 21.76   12.44         3.54       5.78
+   demucs   5db    0.00          16 26.66   18.61         2.34       5.71
+      dfn   5db    0.00          16 33.52   27.87         1.06       4.58
+dfn_lim12   5db    0.00          16 29.28   22.58         1.85       4.84
+      raw   5db    0.00          16 21.71   11.71         3.96       6.05
+    blend clean    0.00          16 18.39   11.39         2.97       4.03
+   demucs clean    0.00          16 21.53   15.55         2.49       3.49
+      dfn clean    0.00          16 28.78   24.28         1.34       3.16
+dfn_lim12 clean    0.00          16 27.61   22.06         1.71       3.84
+      raw clean    0.00          16 17.10    9.49         3.64       3.98
+    blend   sdm    0.00          16 21.27   12.85         3.23       5.19
+blend_w25   sdm    0.00          16 24.71   17.04         2.43       5.24
+blend_w75   sdm    0.00          16 20.14   11.68         3.62       4.83
+   demucs   sdm    0.00          16 27.28   19.04         2.52       5.72
+      dfn   sdm    0.00          16 32.70   27.33         1.39       3.99
+dfn_lim12   sdm    0.00          16 28.78   22.86         1.84       4.08
+      raw   sdm    0.00          16 19.96   11.12         3.87       4.97
+    blend  10db    0.25          16 13.19    9.32         1.51       2.36
+   demucs  10db    0.25          16 17.63   13.22         1.32       3.09
+      dfn  10db    0.25          16 26.15   22.62         0.57       2.96
+dfn_lim12  10db    0.25          16 21.94   18.83         0.96       2.15
+      raw  10db    0.25          16 12.04    7.61         1.94       2.48
+    blend   5db    0.25          16 15.05   10.05         1.57       3.44
+blend_w25   5db    0.25          16 17.86   12.85         1.27       3.74
+blend_w75   5db    0.25          16 14.84    8.85         1.88       4.11
+   demucs   5db    0.25          16 19.70   13.79         1.47       4.44
+      dfn   5db    0.25          16 27.89   23.68         0.58       3.64
+dfn_lim12   5db    0.25          16 23.60   18.86         1.13       3.60
+      raw   5db    0.25          16 14.68    8.25         2.12       4.32
+    blend clean    0.25          16 12.27    8.38         1.44       2.45
+   demucs clean    0.25          16 14.70   11.29         1.30       2.11
+      dfn clean    0.25          16 23.72   21.14         0.66       1.92
+dfn_lim12 clean    0.25          16 22.69   19.37         0.92       2.40
+      raw clean    0.25          16 10.81    6.75         1.82       2.24
+    blend   sdm    0.25          16 14.73    9.63         1.76       3.34
+blend_w25   sdm    0.25          16 18.57   13.72         1.36       3.49
+blend_w75   sdm    0.25          16 13.53    8.64         1.95       2.94
+   demucs   sdm    0.25          16 20.17   14.59         1.55       4.03
+      dfn   sdm    0.25          16 27.16   23.71         0.86       2.59
+dfn_lim12   sdm    0.25          16 23.33   19.73         1.09       2.51
+      raw   sdm    0.25          16 13.21    8.20         2.04       2.96
+[06:27:42] wrote /root/memoir/results/der.csv and der_meetings.csv
+[06:27:43] wrote /root/memoir/results/tables/table1_wer.tex
+[06:27:43] wrote /root/memoir/results/figures/fig1_wer_vs_snr.pdf/.png
+[06:27:43] wrote /root/memoir/results/tables/table2_der.tex
+                          files   audio_h  wall_h  rtf_median  rtf_p95  rtf_max  rtf_total
+step                                                                                      
+asr_large-v3              51030   75.1166  6.5042      0.0922   0.5264  44.0199     0.0866
+asr_large-v3-turbo        42525   62.5972  4.6523      0.0778   0.5000  13.6490     0.0743
+asr_small                 42525   62.5972  2.0520      0.0313   0.1874  15.8634     0.0328
+diarize                     320  181.2443  3.6717      0.0195   0.0274   0.0288     0.0203
+diarize_sortformer          320  181.2443  0.7487      0.0041   0.0048   0.0058     0.0041
+enhance_demucs_ami           64   36.2489  0.1156      0.0032   0.0036   0.0037     0.0032
+enhance_demucs_svarah      8505   12.5194  0.0713      0.0061   0.0410   0.3583     0.0057
+enhance_dfn_ami              64   36.2489  0.7159      0.0196   0.0206   0.0211     0.0198
+enhance_dfn_lim12_ami        64   36.2489  0.7833      0.0215   0.0224   0.0231     0.0216
+enhance_dfn_lim12_svarah   8505   12.5194  0.3716      0.0310   0.0887   0.3071     0.0297
+enhance_dfn_svarah         8505   12.5194  0.2853      0.0233   0.0664   0.2937     0.0228
+enhance_re_svarah          8505   12.5194  0.2527      0.0197   0.1699   1.4032     0.0202
+[06:27:43] wrote /root/memoir/results/tables/rtf.csv

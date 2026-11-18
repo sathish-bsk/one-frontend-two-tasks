@@ -1,0 +1,27 @@
+\begin{table}[H]
+  \caption{\CAPTION{tab:wer}}
+  \label{tab:wer}
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{3.5pt}
+  \begin{tabular}{llrrrrr}
+    \toprule
+    & & \multicolumn{5}{c}{SNR (dB)} \\ \cmidrule(lr){3-7}
+    Model & Front-end & Clean & 20 & 10 & 5 & 0 \\
+    \midrule
+    Whisper & Raw & 7.2 & 7.8 & 9.0 & 10.6 & 14.6 \\
+     & DFN3 & 7.6\sigW & 8.5\sigW & 11.3\sigW & 16.0\sigW & 24.5\sigW \\
+     & DFN3-12dB & 7.4 & 8.0\sigW & 9.4 & 11.3\sigW & 15.6\sigW \\
+     & RE & 7.3 & 8.1 & 9.4 & 11.9\sigW & 19.0\sigW \\
+     & Demucs & 7.6\sigW & 8.5\sigW & 10.9\sigW & 14.1\sigW & 21.4\sigW \\
+     & Blend 50\% & 7.4 & 7.7 & 9.1 & 10.7 & 14.5 \\
+    \midrule
+    Parakeet & Raw & 9.1 & 9.7 & 10.9 & 12.8 & 16.9 \\
+     & DFN3 & 9.6\sigW & 10.7\sigW & 13.8\sigW & 18.0\sigW & 26.2\sigW \\
+     & DFN3-12dB & 9.2 & 9.7 & 11.3\sigW & 13.4\sigW & 17.8\sigW \\
+     & RE & 9.1 & 9.8 & 11.6\sigW & 14.3\sigW & 20.3\sigW \\
+     & Demucs & 9.3\sigW & 10.1\sigW & 12.5\sigW & 15.5\sigW & 22.4\sigW \\
+     & Blend 50\% & 9.2 & 9.6 & 10.9 & 12.7 & 16.8 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

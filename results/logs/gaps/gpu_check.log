@@ -1,0 +1,25 @@
+MAIN='LD_LIBRARY_PATH="/root/memoir/.venv-main/lib/python3.11/site-packages/nvidia/cublas/lib:/root/memoir/.venv-main/lib/python3.11/site-packages/nvidia/cuda_cupti/lib:/root/memoir/.venv-main/lib/python3.11/site-packages/nvidia/cuda_nvrtc/lib:/root/memoir/.venv-main/lib/python3.11/site-packages/nvidia/cuda_runtime/lib:/root/memoir/.venv-main/lib/python3.11/site-packages/nvidia/cudnn/lib:/root/memoir/.venv-main/lib/python3.11/site-packages/nvidia/cufft/lib:/root/memoir/.venv-main/lib/python3.11/site-packages/nvidia/cufile/lib:/root/memoir/.venv-main/lib/python3.11/site-packages/nvidia/curand/lib:/root/memoir/.venv-main/lib/python3.11/site-packages/nvidia/cusolver/lib:/root/memoir/.venv-main/lib/python3.11/site-packages/nvidia/cusparse/lib:/root/memoir/.venv-main/lib/python3.11/site-packages/nvidia/cusparselt/lib:/root/memoir/.venv-main/lib/python3.11/site-packages/nvidia/nccl/lib:/root/memoir/.venv-main/lib/python3.11/site-packages/nvidia/nvjitlink/lib:/root/memoir/.venv-main/lib/python3.11/site-packages/nvidia/nvtx/lib:${LD_LIBRARY_PATH:-}" .venv-main/bin/python -m' DFN='.venv-dfn/bin/python -m' RE='.venv-re/bin/python -m' bash scripts/gpu_check.sh
+== machine
+  PASS  [machine] GPU: NVIDIA GeForce RTX 4080 SUPER, 32760 MiB, 580.159.03
+  PASS  [machine] driver supports CUDA 13.0 (need >= 12.8)
+  PASS  [machine] git installed
+  PASS  [machine] make installed
+  PASS  [machine] curl installed
+  PASS  [machine] ffmpeg installed
+  PASS  [machine] free disk 128 GB (need >= 60)
+  PASS  [machine] HF_TOKEN is set
+  PASS  [machine] MUSAN download reachable
+  PASS  [machine] AMI mirror reachable
+== env main
+  PASS  [main] torch sees the GPU: torch 2.8.0+cu128, CUDA 12.8, NVIDIA GeForce RTX 4080 SUPER (1.8 s)
+  PASS  [main] Whisper large-v3 on GPU (float16): cuda/float16 (77.6 s)
+  PASS  [main] pyannote community-1 on GPU: cuda (7.1 s)
+  PASS  [main] loudness normalisation (pyloudnorm): -26.00 LUFS (0.0 s)
+  PASS  [main] Hugging Face access: Svarah (gated dataset): ok (0.3 s)
+  PASS  [main] Hugging Face access: pyannote community-1 (gated model): ok (0.3 s)
+== env dfn
+  PASS  [dfn] torch sees the GPU: torch 2.8.0+cu128, CUDA 12.8, NVIDIA GeForce RTX 4080 SUPER (1.9 s)
+  PASS  [dfn] DeepFilterNet3 on GPU: model on cuda:0 (2.0 s)
+environment recorded in results/env/
+
+GPU CHECK PASSED: safe to start the full run.

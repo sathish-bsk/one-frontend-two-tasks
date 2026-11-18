@@ -1,0 +1,122 @@
+[00:38:22] svarah: 1701 jobs, conditions ['raw', 'dfn', 're', 'blend', 'dfn_lim12'], 16 workers
+=== restart $(date -u)
+[00:56:26] svarah: 1701 jobs, conditions ['raw', 'dfn', 're', 'blend', 'dfn_lim12'], 10 workers
+[00:56:27] svarah: 42525 files, conditions ['raw', 'dfn', 're', 'blend', 'dfn_lim12']
+[00:58:59]   5120/42525
+[01:01:07]   200/1701 done
+[01:01:45]   10240/42525
+[01:04:03]   15360/42525
+[01:05:15]   400/1701 done
+[01:06:54]   20480/42525
+[01:09:48]   25600/42525
+[01:10:03]   600/1701 done
+[01:12:45]   30720/42525
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+[01:14:25]   800/1701 done
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+[01:15:35]   35840/42525
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+[01:18:15]   1000/1701 done
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+[01:18:28]   40960/42525
+[01:19:22] wrote /root/memoir/results/quality/dnsmos_svarah_items.csv
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+[01:21:09]   1200/1701 done
+[01:24:01]   1400/1701 done
+[01:27:04]   1600/1701 done
+[01:28:18]   1701/1701 done
+[01:28:18] merged DNSMOS from /root/memoir/results/quality/dnsmos_svarah_items.csv
+[01:28:21] wrote /root/memoir/results/quality/quality_svarah_items.csv and /root/memoir/results/quality_svarah.csv
+[01:28:22] merged DNSMOS from /root/memoir/results/quality/dnsmos_svarah_items.csv
+[01:28:25] wrote /root/memoir/results/quality/quality_svarah_items.csv and /root/memoir/results/quality_svarah.csv
+[01:28:26] ami: 64 jobs, conditions ['raw', 'dfn', 'blend', 'dfn_lim12'], 10 workers
+[01:28:29] ami: 256 files, conditions ['raw', 'dfn', 'blend', 'dfn_lim12']
+[1;31m2026-11-14 01:28:35.727004065 [E:onnxruntime:, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running Conv node. Name:'conv2d_1' Status Message: /onnxruntime_src/onnxruntime/core/framework/bfc_arena.cc:376 void* onnxruntime::BFCArena::AllocateRawInternal(size_t, bool, onnxruntime::Stream*, bool, onnxruntime::WaitNotificationFn) Available memory of 385543424 is smaller than requested bytes of 593805568
+[m
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/memoir/src/dnsmos.py", line 90, in <module>
+    main()
+  File "/root/memoir/src/dnsmos.py", line 76, in main
+    flush()
+  File "/root/memoir/src/dnsmos.py", line 63, in flush
+    raw = sess.run(None, {"input_1": np.stack(buf).astype(np.float32)})[0]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-quality/lib/python3.11/site-packages/onnxruntime/capi/onnxruntime_inference_collection.py", line 273, in run
+    return self._sess.run(output_names, input_feed, run_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+onnxruntime.capi.onnxruntime_pybind11_state.RuntimeException: [ONNXRuntimeError] : 6 : RUNTIME_EXCEPTION : Non-zero status code returned while running Conv node. Name:'conv2d_1' Status Message: /onnxruntime_src/onnxruntime/core/framework/bfc_arena.cc:376 void* onnxruntime::BFCArena::AllocateRawInternal(size_t, bool, onnxruntime::Stream*, bool, onnxruntime::WaitNotificationFn) Available memory of 385543424 is smaller than requested bytes of 593805568
+
+[01:45:29]   64/64 done
+[01:45:29] wrote /root/memoir/results/quality/quality_ami_items.csv and /root/memoir/results/quality_ami.csv
+=== quality2 $(date -u)
+[01:48:02] ami: 256 files, conditions ['raw', 'dfn', 'blend', 'dfn_lim12']
+[01:49:17]   40/256
+[01:50:28]   80/256
+[01:51:22]   120/256
+[01:52:36]   160/256
+[01:53:55]   200/256
+[01:55:09]   240/256
+[01:55:40] wrote /root/memoir/results/quality/dnsmos_ami_items.csv
+[01:55:42] merged DNSMOS from /root/memoir/results/quality/dnsmos_ami_items.csv
+[01:55:42] wrote /root/memoir/results/quality/quality_ami_items.csv and /root/memoir/results/quality_ami.csv
+[01:55:43] svarah: 15309 files, conditions ['blend_w10', 'blend_w25', 'blend_w75']
+[01:58:23]   5120/15309
+[02:01:03]   10240/15309
+[02:03:40]   15309/15309
+[02:03:41] wrote /root/memoir/results/quality/dnsmos_svarah_sweep_items.csv
+[02:03:42] svarah: 1701 jobs, conditions ['blend_w10', 'blend_w25', 'blend_w75'], 10 workers
+[02:05:23]   200/1701 done
+[02:06:56]   400/1701 done
+[02:08:40]   600/1701 done
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+[02:10:07]   800/1701 done
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+[02:11:28]   1000/1701 done
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+/root/memoir/.venv-quality/lib/python3.11/site-packages/pystoi/stoi.py:66: RuntimeWarning: Not enough STFT frames to compute intermediate intelligibility measure after removing silent frames. Returning 1e-5. Please check you wav files
+  warnings.warn('Not enough STFT frames to compute intermediate '
+[02:12:30]   1200/1701 done
+[02:13:35]   1400/1701 done
+[02:14:44]   1600/1701 done
+[02:15:12]   1701/1701 done
+[02:15:12] merged DNSMOS from /root/memoir/results/quality/dnsmos_svarah_sweep_items.csv
+[02:15:13] wrote /root/memoir/results/quality/quality_svarah_sweep_items.csv and /root/memoir/results/quality_svarah_sweep.csv
+[02:15:14] ami: 64 files, conditions ['blend_w25', 'blend_w75']
+[02:16:29]   40/64
+[02:17:15] wrote /root/memoir/results/quality/dnsmos_ami_sweep_items.csv
+[02:17:16] ami: 64 jobs, conditions ['blend_w25', 'blend_w75'], 10 workers
+[02:21:39]   64/64 done
+[02:21:39] merged DNSMOS from /root/memoir/results/quality/dnsmos_ami_sweep_items.csv
+[02:21:39] wrote /root/memoir/results/quality/quality_ami_sweep_items.csv and /root/memoir/results/quality_ami_sweep.csv

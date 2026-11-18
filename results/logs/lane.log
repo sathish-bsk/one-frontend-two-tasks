@@ -1,0 +1,115 @@
+[15:37:22] loading large-v3 on cuda (float16)
+[15:37:26] large-v3 raw/clean: 1701 files (0 already done)
+[15:46:19]   done in 533 s, RTF 0.059
+[15:46:19] large-v3 raw/20db: 1701 files (0 already done)
+[15:54:51]   done in 512 s, RTF 0.057
+[15:54:51] large-v3 raw/10db: 1701 files (0 already done)
+[16:02:28]   done in 457 s, RTF 0.051
+[16:02:28] large-v3 raw/5db: 1701 files (0 already done)
+[16:11:45]   done in 557 s, RTF 0.062
+[16:11:45] large-v3 raw/0db: 1701 files (0 already done)
+[16:28:05]   done in 980 s, RTF 0.109
+[16:28:11] loading large-v3-turbo on cuda (float16)
+[16:28:27] large-v3-turbo raw/clean: 1701 files (0 already done)
+[16:34:27]   done in 360 s, RTF 0.040
+[16:34:27] large-v3-turbo raw/20db: 1701 files (0 already done)
+[16:42:57]   done in 510 s, RTF 0.057
+[16:42:57] large-v3-turbo raw/10db: 1701 files (0 already done)
+[16:52:50]   done in 593 s, RTF 0.066
+[16:52:50] large-v3-turbo raw/5db: 1701 files (0 already done)
+[16:59:02]   done in 372 s, RTF 0.041
+[16:59:02] large-v3-turbo raw/0db: 1701 files (0 already done)
+[17:05:22]   done in 380 s, RTF 0.042
+[17:05:24] loading small on cuda (float16)
+[17:05:28] small raw/clean: 1701 files (0 already done)
+[17:11:36]   done in 368 s, RTF 0.041
+[17:11:36] small raw/20db: 1701 files (0 already done)
+[17:17:32]   done in 355 s, RTF 0.039
+[17:17:32] small raw/10db: 1701 files (0 already done)
+[17:23:17]   done in 345 s, RTF 0.038
+[17:23:17] small raw/5db: 1701 files (0 already done)
+[17:44:09]   done in 1253 s, RTF 0.139
+[17:44:09] small raw/0db: 1701 files (0 already done)
+[18:05:10]   done in 1261 s, RTF 0.140
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/core/io.py:48: UserWarning: 
+torchcodec is not installed correctly so built-in audio decoding will fail. Solutions are:
+* use audio preloaded in-memory as a {'waveform': (channel, time) torch.Tensor, 'sample_rate': int} dictionary;
+* fix torchcodec installation. Error message was:
+
+libnvrtc.so.13: cannot open shared object file: No such file or directory
+  warnings.warn(
+[18:05:20] pipeline pyannote/speaker-diarization-community-1 on cuda
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/utils/reproducibility.py:74: ReproducibilityWarning: TensorFloat-32 (TF32) has been disabled as it might lead to reproducibility issues and lower accuracy.
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+See https://github.com/pyannote/pyannote-audio/issues/1370 for more details.
+
+  warnings.warn(
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/models/blocks/pooling.py:103: UserWarning: std(): degrees of freedom is <= 0. Correction should be strictly less than the reduction factor (input numel divided by output numel). (Triggered internally at /pytorch/aten/src/ATen/native/ReduceOps.cpp:1839.)
+  std = sequences.std(dim=-1, correction=1)
+[18:06:18] raw/clean/EN2002a: 4 speakers
+[18:07:04] raw/clean/EN2002b: 4 speakers
+[18:08:23] raw/clean/EN2002c: 3 speakers
+[18:09:24] raw/clean/EN2002d: 4 speakers
+[18:09:52] raw/clean/ES2004a: 5 speakers
+[18:10:57] raw/clean/ES2004b: 5 speakers
+[18:12:00] raw/clean/ES2004c: 5 speakers
+[18:12:59] raw/clean/ES2004d: 4 speakers
+[18:13:21] raw/clean/IS1009a: 4 speakers
+[18:14:17] raw/clean/IS1009b: 5 speakers
+[18:15:02] raw/clean/IS1009c: 4 speakers
+[18:15:55] raw/clean/IS1009d: 4 speakers
+[18:16:36] raw/clean/TS3003a: 4 speakers
+[18:17:33] raw/clean/TS3003b: 4 speakers
+[18:18:40] raw/clean/TS3003c: 4 speakers
+[18:19:52] raw/clean/TS3003d: 4 speakers
+[18:20:50] raw/10db/EN2002a: 4 speakers
+[18:21:37] raw/10db/EN2002b: 4 speakers
+[18:22:56] raw/10db/EN2002c: 3 speakers
+[18:23:57] raw/10db/EN2002d: 4 speakers
+[18:24:26] raw/10db/ES2004a: 4 speakers
+[18:25:31] raw/10db/ES2004b: 5 speakers
+[18:26:32] raw/10db/ES2004c: 4 speakers
+[18:27:31] raw/10db/ES2004d: 5 speakers
+[18:27:54] raw/10db/IS1009a: 4 speakers
+[18:28:48] raw/10db/IS1009b: 5 speakers
+[18:29:37] raw/10db/IS1009c: 4 speakers
+[18:30:30] raw/10db/IS1009d: 4 speakers
+[18:31:11] raw/10db/TS3003a: 4 speakers
+[18:32:09] raw/10db/TS3003b: 4 speakers
+[18:33:15] raw/10db/TS3003c: 4 speakers
+[18:34:24] raw/10db/TS3003d: 4 speakers
+[18:35:21] raw/5db/EN2002a: 4 speakers
+[18:36:08] raw/5db/EN2002b: 4 speakers
+[18:37:30] raw/5db/EN2002c: 3 speakers
+[18:38:30] raw/5db/EN2002d: 3 speakers
+[18:39:00] raw/5db/ES2004a: 2 speakers
+[18:40:05] raw/5db/ES2004b: 5 speakers
+[18:41:08] raw/5db/ES2004c: 4 speakers
+[18:42:11] raw/5db/ES2004d: 5 speakers
+[18:42:33] raw/5db/IS1009a: 4 speakers
+[18:43:30] raw/5db/IS1009b: 5 speakers
+[18:44:19] raw/5db/IS1009c: 4 speakers
+[18:45:14] raw/5db/IS1009d: 4 speakers
+[18:45:55] raw/5db/TS3003a: 3 speakers
+[18:46:57] raw/5db/TS3003b: 4 speakers
+[18:48:10] raw/5db/TS3003c: 4 speakers
+[18:49:22] raw/5db/TS3003d: 4 speakers
+[18:50:23] raw/sdm/EN2002a: 4 speakers
+[18:51:14] raw/sdm/EN2002b: 4 speakers
+[18:52:36] raw/sdm/EN2002c: 3 speakers
+[18:53:40] raw/sdm/EN2002d: 4 speakers
+[18:54:11] raw/sdm/ES2004a: 4 speakers
+[18:55:16] raw/sdm/ES2004b: 6 speakers
+[18:56:21] raw/sdm/ES2004c: 5 speakers
+[18:57:23] raw/sdm/ES2004d: 4 speakers
+[18:57:45] raw/sdm/IS1009a: 4 speakers
+[18:58:40] raw/sdm/IS1009b: 5 speakers
+[18:59:28] raw/sdm/IS1009c: 4 speakers
+[19:00:20] raw/sdm/IS1009d: 4 speakers
+[19:01:01] raw/sdm/TS3003a: 2 speakers
+[19:02:02] raw/sdm/TS3003b: 4 speakers
+[19:03:11] raw/sdm/TS3003c: 4 speakers
+[19:04:20] raw/sdm/TS3003d: 4 speakers

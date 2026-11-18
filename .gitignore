@@ -1,0 +1,45 @@
+# Private planning material (never public)
+Memoir Preprint Plan.pdf
+*.pdf
+!results/figures/*.pdf
+!paper/**/*.pdf
+
+# Audio, datasets, model caches
+data/audio/
+data/raw/
+.cache/
+models/
+*.wav
+*.flac
+*.mp3
+*.tar.gz
+*.zip
+*.parquet
+
+# Secrets
+.env
+*.pem
+*token*
+
+# Python / envs
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv*/
+env-*/
+.DS_Store
+
+# Smoke-test outputs (toy data, never reported)
+data/audio_smoke*/
+data/smoke*/
+results_smoke*/
+
+# AI-assisted working notes for the paper (outline, tables, reference list): private, not for the public repo
+paper/notes/
+
+# speaker_id_eval: model cache and embeddings stay local; results CSV/MD are committed
+speaker_id_eval/out/model/
+speaker_id_eval/out/embeddings.npz
+speaker_id_eval/out/segments.csv
+.tools/
+paper/build/

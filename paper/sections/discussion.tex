@@ -1,0 +1,35 @@
+% !TEX root = ../main.tex
+\section{Discussion and limitations}
+\label{sec:discussion}
+Our results agree with earlier findings that enhancement can hurt modern ASR. As in
+Iwamoto et al.~\cite{iwamoto2022artifacts}, every enhancer was worse than raw, and the
+introduction of artefacts increases WER: the higher the artefacts, the higher the WER,
+since SAR ranks the front-ends like WER. This also agrees with de Oliveira
+et al.~\cite{deoliveira2026toogood}: quality scores went up while WER got worse, and our
+SAR result supports their artefact explanation. It matches the result of Chondhekar
+et al.~\cite{chondhekar2025denoising}, but in a different domain. Whisper prefers weaker
+enhancement~\cite{huo2026where}, as with our DFN3-12dB and blend, and gentler enhancement also
+helps in Narayanan et al.~\cite{narayanan2022maskscalar}; but their enhancement strength
+was tuned with feedback from their ASR, while DFN3 is not tuned for any ASR, hence even
+our gentle enhancement is slightly worse than raw audio. One enhancer in Huo et al.\ slightly
+helped Whisper, while none of ours did. Iwamoto et al.\ found that blending can beat both
+the noisy input and the enhanced output; in our case it matches raw and barely beats it,
+as do the gains of Li et al.~\cite{li2026observation} (0.07--0.88 points for Whisper and
+Parakeet). This may be because we used modern models, especially modern ASR that already
+handles noise well.
+
+For diarization, SG also made speaker confusion worse in our results, as in Khan
+et al.~\cite{khan2025classroom}. The difference in DER might be because they used a
+different system, gave the system the true number of speakers, or their baseline already
+missed far more speech (30--39\% vs our \MISSpaRawClean\%).
+
+\textbf{Limitations.} Except for the AMI far-field channel, the noise was added
+artificially to clean recordings. The meeting recordings (AMI) are not
+Indian-accented. None of the models (enhancers or back-ends) was fine-tuned. Whisper
+used beam search and Parakeet greedy decoding, so the two ASR models are not compared
+like-for-like. RE was used only for ASR and SG only for diarization, blend sweeps used only
+DFN3, and SG was blended only at 50\% raw. The added experiments ran on an RTX 4080
+SUPER instead of the original RTX 4080; re-running baseline cells on it changed WER by
+at most 0.11 points, pyannote DER by 0 and Sortformer DER by 0.45 points. Finally, only one noise source and one
+dataset per task were used, so other noise types or domains may give different
+results.

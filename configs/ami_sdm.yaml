@@ -1,0 +1,5 @@
+# AMI far-field (sdm) only: used to re-create DFN 12 dB-limit audio for the AMI ASR runs without
+# enhancing every AMI level (scripts/run_parakeet_rest.sh). Everything else as grid.yaml.
+base: grid.yaml
+ami:
+  snrs: [sdm]

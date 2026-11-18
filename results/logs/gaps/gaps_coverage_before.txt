@@ -1,0 +1,49 @@
+coverage: 274 cells expected, 226 complete, 48 missing, 0 incomplete
+  MISSING     wer.csv                large-v3-turbo / demucs / clean
+  MISSING     wer.csv                large-v3-turbo / demucs / 20db
+  MISSING     wer.csv                large-v3-turbo / demucs / 10db
+  MISSING     wer.csv                large-v3-turbo / demucs / 5db
+  MISSING     wer.csv                large-v3-turbo / demucs / 0db
+  MISSING     wer.csv                small / demucs / clean
+  MISSING     wer.csv                small / demucs / 20db
+  MISSING     wer.csv                small / demucs / 10db
+  MISSING     wer.csv                small / demucs / 5db
+  MISSING     wer.csv                small / demucs / 0db
+  MISSING     wer_ami.csv            large-v3 / demucs / sdm
+  MISSING     wer_ami.csv            large-v3 / blend_w10 / sdm
+  MISSING     wer_ami.csv            large-v3 / blend_w25 / sdm
+  MISSING     wer_ami.csv            large-v3 / blend_w75 / sdm
+  MISSING     wer_ami.csv            parakeet-tdt-0.6b-v2 / demucs / sdm
+  MISSING     wer_ami.csv            parakeet-tdt-0.6b-v2 / blend_w10 / sdm
+  MISSING     wer_ami.csv            parakeet-tdt-0.6b-v2 / blend_w25 / sdm
+  MISSING     wer_ami.csv            parakeet-tdt-0.6b-v2 / blend_w75 / sdm
+  MISSING     der.csv                dfn_lim12 / 0db
+  MISSING     der.csv                dfn_lim12 / -5db
+  MISSING     der.csv                demucs / 0db
+  MISSING     der.csv                demucs / -5db
+  MISSING     der.csv                nrblend / clean
+  MISSING     der.csv                nrblend / 10db
+  MISSING     der.csv                nrblend / 5db
+  MISSING     der.csv                nrblend / 0db
+  MISSING     der.csv                nrblend / -5db
+  MISSING     der.csv                nrblend / sdm
+  MISSING     der.csv                blend_w10 / 5db
+  MISSING     der.csv                blend_w10 / 0db
+  MISSING     der.csv                blend_w10 / sdm
+  MISSING     der.csv                blend_w25 / 0db
+  MISSING     der.csv                blend_w75 / 0db
+  MISSING     der_sortformer.csv     dfn_lim12 / 0db
+  MISSING     der_sortformer.csv     dfn_lim12 / -5db
+  MISSING     der_sortformer.csv     demucs / 0db
+  MISSING     der_sortformer.csv     demucs / -5db
+  MISSING     der_sortformer.csv     nrblend / clean
+  MISSING     der_sortformer.csv     nrblend / 10db
+  MISSING     der_sortformer.csv     nrblend / 5db
+  MISSING     der_sortformer.csv     nrblend / 0db
+  MISSING     der_sortformer.csv     nrblend / -5db
+  MISSING     der_sortformer.csv     nrblend / sdm
+  MISSING     der_sortformer.csv     blend_w10 / 5db
+  MISSING     der_sortformer.csv     blend_w10 / 0db
+  MISSING     der_sortformer.csv     blend_w10 / sdm
+  MISSING     der_sortformer.csv     blend_w25 / 0db
+  MISSING     der_sortformer.csv     blend_w75 / 0db

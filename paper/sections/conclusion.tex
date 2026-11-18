@@ -1,0 +1,14 @@
+% !TEX root = ../main.tex
+\section{Conclusion}
+\label{sec:conclusion}
+Enhancing the audio before ASR and diarization did not help either task: no enhancer
+significantly improved WER or DER at any noise level, and most made them worse. In
+diarization, DFN3 causes the damage mainly at the segmentation stage, through missed
+speech, while SG also damages speaker identity. Blending at least 50\% raw audio into
+the DFN3 output removes almost all of the damage, but does not meaningfully beat the raw audio.
+Enhancement therefore makes the audio sound better, but not better for these models,
+so it should be tested on the task itself before it is added to a pipeline.
+Future work includes testing raw audio for segmentation and blended audio for speaker
+embeddings (measured by DER), and automatically choosing the blend weight for each
+recording based on the recogniser's confidence, which helps ASR~\cite{li2026observation},
+and extending it to diarization.

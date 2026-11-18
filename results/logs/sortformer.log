@@ -1,0 +1,1208 @@
+OneLogger: Setting error_handling_strategy to DISABLE_QUIETLY_AND_REPORT_METRIC_ERROR for rank (rank=0) with OneLogger disabled. To override: explicitly set error_handling_strategy parameter.
+No exporters were provided. This means that no telemetry data will be collected.
+[NeMo W 2026-11-14 04:35:12 modelPT:175] If you intend to do training or fine-tuning, please call the ModelPT.setup_training_data() method and provide a valid configuration file to setup the train data loader.
+    Train config : 
+    manifest_filepath: null
+    sample_rate: 16000
+    num_spks: 4
+    session_len_sec: 90
+    soft_label_thres: 0.5
+    soft_targets: false
+    labels: null
+    batch_size: 4
+    shuffle: true
+    num_workers: 18
+    validation_mode: false
+    use_lhotse: false
+    use_bucketing: false
+    pin_memory: true
+    window_stride: 0.01
+    subsampling_factor: 8
+    
+[NeMo W 2026-11-14 04:35:12 modelPT:182] If you intend to do validation, please call the ModelPT.setup_validation_data() or ModelPT.setup_multiple_validation_data() method and provide a valid configuration file to setup the validation data loader(s). 
+    Validation config : 
+    manifest_filepath: null
+    is_tarred: false
+    tarred_audio_filepaths: null
+    sample_rate: 16000
+    num_spks: 4
+    session_len_sec: 90
+    soft_label_thres: 0.5
+    soft_targets: false
+    labels: null
+    batch_size: 4
+    shuffle: false
+    num_workers: 18
+    validation_mode: true
+    use_lhotse: false
+    use_bucketing: false
+    drop_last: false
+    pin_memory: true
+    window_stride: 0.01
+    subsampling_factor: 8
+    
+[NeMo W 2026-11-14 04:35:12 modelPT:189] Please call the ModelPT.setup_test_data() or ModelPT.setup_multiple_test_data() method and provide a valid configuration file to setup the test data loader(s).
+    Test config : 
+    manifest_filepath: null
+    is_tarred: false
+    tarred_audio_filepaths: null
+    sample_rate: 16000
+    num_spks: 4
+    session_len_sec: 90
+    soft_label_thres: 0.5
+    soft_targets: false
+    labels: null
+    batch_size: 4
+    shuffle: false
+    seq_eval_mode: true
+    num_workers: 18
+    validation_mode: true
+    use_lhotse: false
+    use_bucketing: false
+    drop_last: false
+    pin_memory: true
+    window_stride: 0.01
+    subsampling_factor: 8
+    
+[NeMo I 2026-11-14 04:35:16 save_restore_connector:287] Model SortformerEncLabelModel was successfully restored from /root/.cache/huggingface/hub/models--nvidia--diar_streaming_sortformer_4spk-v2/snapshots/84edd514b8ef68004c10086918cd62f2148cbd59/diar_streaming_sortformer_4spk-v2.nemo.
+[NeMo W 2026-11-14 04:35:16 sortformer_modules:179] spkcache_update_period (300) is less than chunk_len (340). The effective update period will be 340.
+[04:35:16] nvidia/diar_streaming_sortformer_4spk-v2 loaded on cuda (very-high-latency streaming config)
+[NeMo I 2026-11-14 04:35:17 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:35:17 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:35:28] raw/clean/EN2002b: 4 speakers, 972 segments
+[NeMo I 2026-11-14 04:35:30 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:35:30 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:35:43] raw/clean/EN2002c: 4 speakers, 1451 segments
+[NeMo I 2026-11-14 04:35:45 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:35:45 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:35:54] raw/clean/EN2002d: 4 speakers, 1450 segments
+[NeMo I 2026-11-14 04:35:55 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:35:55 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:35:59] raw/clean/ES2004a: 4 speakers, 447 segments
+[NeMo I 2026-11-14 04:36:01 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:36:01 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:36:11] raw/clean/ES2004b: 4 speakers, 776 segments
+[NeMo I 2026-11-14 04:36:13 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:36:13 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:36:24] raw/clean/ES2004c: 4 speakers, 857 segments
+[NeMo I 2026-11-14 04:36:25 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:36:25 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:36:35] raw/clean/ES2004d: 4 speakers, 942 segments
+[NeMo I 2026-11-14 04:36:36 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:36:36 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:36:40] raw/clean/IS1009a: 4 speakers, 315 segments
+[NeMo I 2026-11-14 04:36:41 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:36:41 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:36:51] raw/clean/IS1009b: 4 speakers, 568 segments
+[NeMo I 2026-11-14 04:36:52 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:36:52 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:37:01] raw/clean/IS1009c: 4 speakers, 454 segments
+[NeMo I 2026-11-14 04:37:02 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:37:02 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:37:11] raw/clean/IS1009d: 4 speakers, 759 segments
+[NeMo I 2026-11-14 04:37:12 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:37:12 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:37:19] raw/clean/TS3003a: 4 speakers, 490 segments
+[NeMo I 2026-11-14 04:37:20 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:37:20 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:37:30] raw/clean/TS3003b: 4 speakers, 761 segments
+[NeMo I 2026-11-14 04:37:32 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:37:32 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:37:44] raw/clean/TS3003c: 4 speakers, 799 segments
+[NeMo I 2026-11-14 04:37:46 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:37:46 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:37:58] raw/clean/TS3003d: 4 speakers, 1112 segments
+[NeMo I 2026-11-14 04:38:01 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:38:01 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:38:11] raw/10db/EN2002a: 4 speakers, 1387 segments
+[NeMo I 2026-11-14 04:38:14 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:38:14 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:38:22] raw/10db/EN2002b: 4 speakers, 955 segments
+[NeMo I 2026-11-14 04:38:25 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:38:25 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:38:39] raw/10db/EN2002c: 4 speakers, 1383 segments
+[NeMo I 2026-11-14 04:38:41 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:38:41 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:38:51] raw/10db/EN2002d: 4 speakers, 1369 segments
+[NeMo I 2026-11-14 04:38:52 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:38:52 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:38:56] raw/10db/ES2004a: 3 speakers, 328 segments
+[NeMo I 2026-11-14 04:38:58 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:38:58 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/memoir/src/diarize_sortformer.py", line 83, in <module>
+    main()
+  File "/root/memoir/src/diarize_sortformer.py", line 67, in main
+    segs = model.diarize(audio=[str(tmp)], batch_size=1)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/nemo/collections/asr/models/sortformer_diar_models.py", line 1163, in diarize
+    return super().diarize(
+           ^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/nemo/collections/asr/parts/mixins/diarization.py", line 252, in diarize
+    for processed_outputs in generator:
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/nemo/collections/asr/parts/mixins/diarization.py", line 342, in diarize_generator
+    pred_outputs = self._diarize_forward(test_batch)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/nemo/collections/asr/models/sortformer_diar_models.py", line 359, in _diarize_forward
+    preds = self.forward(audio_signal=batch[0], audio_signal_length=batch[1])
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/nemo/collections/asr/models/sortformer_diar_models.py", line 558, in forward
+    processed_signal, processed_signal_length = self.process_signal(
+                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/nemo/collections/asr/models/sortformer_diar_models.py", line 530, in process_signal
+    processed_signal, processed_signal_length = self.preprocessor(
+                                                ^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/nemo/core/classes/common.py", line 1381, in wrapped_call
+    outputs = wrapped(*args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/nemo/collections/asr/modules/audio_preprocessing.py", line 90, in forward
+    processed_signal, processed_length = self.get_features(input_signal.to(torch.float32), length)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/nemo/collections/asr/modules/audio_preprocessing.py", line 284, in get_features
+    return self.featurizer(input_signal, length)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/nemo/collections/asr/parts/preprocessing/features.py", line 438, in forward
+    x = self.stft(x)
+        ^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/nemo/collections/asr/parts/preprocessing/features.py", line 379, in stft
+    return torch.stft(
+           ^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/torch/functional.py", line 730, in stft
+    return _VF.stft(  # type: ignore[attr-defined]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 460.00 MiB. GPU 0 has a total capacity of 15.57 GiB of which 231.25 MiB is free. Process 2340441 has 4.16 GiB memory in use. Process 2416041 has 4.03 GiB memory in use. Process 2440513 has 2.16 GiB memory in use. Process 2442285 has 4.97 GiB memory in use. Of the allocated memory 1.82 GiB is allocated by PyTorch, and 55.36 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+=== attempt 1 Sat Nov 14 04:46:42 UTC 2026
+OneLogger: Setting error_handling_strategy to DISABLE_QUIETLY_AND_REPORT_METRIC_ERROR for rank (rank=0) with OneLogger disabled. To override: explicitly set error_handling_strategy parameter.
+No exporters were provided. This means that no telemetry data will be collected.
+[NeMo W 2026-11-14 04:46:49 modelPT:175] If you intend to do training or fine-tuning, please call the ModelPT.setup_training_data() method and provide a valid configuration file to setup the train data loader.
+    Train config : 
+    manifest_filepath: null
+    sample_rate: 16000
+    num_spks: 4
+    session_len_sec: 90
+    soft_label_thres: 0.5
+    soft_targets: false
+    labels: null
+    batch_size: 4
+    shuffle: true
+    num_workers: 18
+    validation_mode: false
+    use_lhotse: false
+    use_bucketing: false
+    pin_memory: true
+    window_stride: 0.01
+    subsampling_factor: 8
+    
+[NeMo W 2026-11-14 04:46:49 modelPT:182] If you intend to do validation, please call the ModelPT.setup_validation_data() or ModelPT.setup_multiple_validation_data() method and provide a valid configuration file to setup the validation data loader(s). 
+    Validation config : 
+    manifest_filepath: null
+    is_tarred: false
+    tarred_audio_filepaths: null
+    sample_rate: 16000
+    num_spks: 4
+    session_len_sec: 90
+    soft_label_thres: 0.5
+    soft_targets: false
+    labels: null
+    batch_size: 4
+    shuffle: false
+    num_workers: 18
+    validation_mode: true
+    use_lhotse: false
+    use_bucketing: false
+    drop_last: false
+    pin_memory: true
+    window_stride: 0.01
+    subsampling_factor: 8
+    
+[NeMo W 2026-11-14 04:46:49 modelPT:189] Please call the ModelPT.setup_test_data() or ModelPT.setup_multiple_test_data() method and provide a valid configuration file to setup the test data loader(s).
+    Test config : 
+    manifest_filepath: null
+    is_tarred: false
+    tarred_audio_filepaths: null
+    sample_rate: 16000
+    num_spks: 4
+    session_len_sec: 90
+    soft_label_thres: 0.5
+    soft_targets: false
+    labels: null
+    batch_size: 4
+    shuffle: false
+    seq_eval_mode: true
+    num_workers: 18
+    validation_mode: true
+    use_lhotse: false
+    use_bucketing: false
+    drop_last: false
+    pin_memory: true
+    window_stride: 0.01
+    subsampling_factor: 8
+    
+[NeMo I 2026-11-14 04:46:54 save_restore_connector:287] Model SortformerEncLabelModel was successfully restored from /root/.cache/huggingface/hub/models--nvidia--diar_streaming_sortformer_4spk-v2/snapshots/84edd514b8ef68004c10086918cd62f2148cbd59/diar_streaming_sortformer_4spk-v2.nemo.
+[NeMo W 2026-11-14 04:46:54 sortformer_modules:179] spkcache_update_period (300) is less than chunk_len (340). The effective update period will be 340.
+[04:46:54] nvidia/diar_streaming_sortformer_4spk-v2 loaded on cuda (very-high-latency streaming config)
+[NeMo I 2026-11-14 04:46:57 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:46:57 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:47:09] raw/10db/ES2004b: 4 speakers, 758 segments
+[NeMo I 2026-11-14 04:47:13 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:47:13 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:47:24] raw/10db/ES2004c: 4 speakers, 803 segments
+[NeMo I 2026-11-14 04:47:25 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:47:25 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:47:36] raw/10db/ES2004d: 4 speakers, 986 segments
+[NeMo I 2026-11-14 04:47:37 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:47:37 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:47:41] raw/10db/IS1009a: 4 speakers, 324 segments
+[NeMo I 2026-11-14 04:47:42 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:47:42 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:47:51] raw/10db/IS1009b: 4 speakers, 475 segments
+[NeMo I 2026-11-14 04:47:52 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:47:52 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:48:00] raw/10db/IS1009c: 4 speakers, 456 segments
+[NeMo I 2026-11-14 04:48:02 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:48:02 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:48:11] raw/10db/IS1009d: 4 speakers, 772 segments
+[NeMo I 2026-11-14 04:48:12 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:48:12 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:48:19] raw/10db/TS3003a: 4 speakers, 439 segments
+[NeMo I 2026-11-14 04:48:21 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:48:21 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:48:32] raw/10db/TS3003b: 4 speakers, 762 segments
+[NeMo I 2026-11-14 04:48:34 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:48:34 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:48:45] raw/10db/TS3003c: 4 speakers, 666 segments
+[NeMo I 2026-11-14 04:48:47 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:48:47 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:48:59] raw/10db/TS3003d: 4 speakers, 1077 segments
+[NeMo I 2026-11-14 04:49:00 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:49:00 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:49:11] raw/5db/EN2002a: 4 speakers, 1383 segments
+[NeMo I 2026-11-14 04:49:12 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:49:12 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:49:20] raw/5db/EN2002b: 4 speakers, 987 segments
+[NeMo I 2026-11-14 04:49:23 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:49:23 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:49:36] raw/5db/EN2002c: 3 speakers, 1309 segments
+[NeMo I 2026-11-14 04:49:38 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:49:38 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:49:48] raw/5db/EN2002d: 4 speakers, 1306 segments
+[NeMo I 2026-11-14 04:49:48 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:49:48 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:49:53] raw/5db/ES2004a: 3 speakers, 279 segments
+[NeMo I 2026-11-14 04:49:55 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:49:55 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:50:05] raw/5db/ES2004b: 4 speakers, 759 segments
+[NeMo I 2026-11-14 04:50:07 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:50:07 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:50:18] raw/5db/ES2004c: 4 speakers, 700 segments
+[NeMo I 2026-11-14 04:50:20 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:50:20 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:50:30] raw/5db/ES2004d: 4 speakers, 1057 segments
+[NeMo I 2026-11-14 04:50:31 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:50:31 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:50:35] raw/5db/IS1009a: 4 speakers, 246 segments
+[NeMo I 2026-11-14 04:50:36 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:50:36 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:50:45] raw/5db/IS1009b: 4 speakers, 423 segments
+[NeMo I 2026-11-14 04:50:46 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:50:46 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:50:54] raw/5db/IS1009c: 4 speakers, 551 segments
+[NeMo I 2026-11-14 04:50:56 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:50:56 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:51:05] raw/5db/IS1009d: 4 speakers, 637 segments
+[NeMo I 2026-11-14 04:51:06 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:51:06 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:51:13] raw/5db/TS3003a: 4 speakers, 427 segments
+[NeMo I 2026-11-14 04:51:14 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:51:14 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:51:25] raw/5db/TS3003b: 4 speakers, 788 segments
+[NeMo I 2026-11-14 04:51:27 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:51:27 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:51:39] raw/5db/TS3003c: 4 speakers, 579 segments
+[NeMo I 2026-11-14 04:51:41 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:51:41 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:51:53] raw/5db/TS3003d: 4 speakers, 1050 segments
+[NeMo I 2026-11-14 04:51:54 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:51:54 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:52:04] raw/sdm/EN2002a: 4 speakers, 1300 segments
+[NeMo I 2026-11-14 04:52:05 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:52:05 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:52:13] raw/sdm/EN2002b: 4 speakers, 923 segments
+[NeMo I 2026-11-14 04:52:15 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:52:15 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:52:29] raw/sdm/EN2002c: 4 speakers, 1454 segments
+[NeMo I 2026-11-14 04:52:31 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:52:31 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:52:41] raw/sdm/EN2002d: 4 speakers, 1410 segments
+[NeMo I 2026-11-14 04:52:42 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:52:42 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:52:47] raw/sdm/ES2004a: 4 speakers, 443 segments
+[NeMo I 2026-11-14 04:52:48 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:52:48 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:52:59] raw/sdm/ES2004b: 4 speakers, 760 segments
+[NeMo I 2026-11-14 04:53:01 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:53:01 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:53:12] raw/sdm/ES2004c: 4 speakers, 827 segments
+[NeMo I 2026-11-14 04:53:13 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:53:13 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:53:24] raw/sdm/ES2004d: 4 speakers, 862 segments
+[NeMo I 2026-11-14 04:53:25 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:53:25 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:53:29] raw/sdm/IS1009a: 4 speakers, 294 segments
+[NeMo I 2026-11-14 04:53:30 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:53:30 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:53:40] raw/sdm/IS1009b: 4 speakers, 471 segments
+[NeMo I 2026-11-14 04:53:41 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:53:41 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:53:49] raw/sdm/IS1009c: 4 speakers, 422 segments
+[NeMo I 2026-11-14 04:53:51 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:53:51 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:54:00] raw/sdm/IS1009d: 4 speakers, 709 segments
+[NeMo I 2026-11-14 04:54:01 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:54:01 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:54:08] raw/sdm/TS3003a: 4 speakers, 469 segments
+[NeMo I 2026-11-14 04:54:09 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:54:09 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:54:19] raw/sdm/TS3003b: 4 speakers, 733 segments
+[NeMo I 2026-11-14 04:54:21 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:54:21 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:54:33] raw/sdm/TS3003c: 4 speakers, 763 segments
+[NeMo I 2026-11-14 04:54:35 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:54:35 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:54:47] raw/sdm/TS3003d: 4 speakers, 1129 segments
+[NeMo I 2026-11-14 04:54:50 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:54:50 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:54:59] dfn/clean/EN2002a: 4 speakers, 1288 segments
+[NeMo I 2026-11-14 04:55:02 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:55:02 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:55:10] dfn/clean/EN2002b: 4 speakers, 966 segments
+[NeMo I 2026-11-14 04:55:16 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:55:16 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:55:30] dfn/clean/EN2002c: 4 speakers, 1483 segments
+[NeMo I 2026-11-14 04:55:31 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:55:31 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:55:42] dfn/clean/EN2002d: 4 speakers, 1274 segments
+[NeMo I 2026-11-14 04:55:43 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:55:43 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:55:48] dfn/clean/ES2004a: 4 speakers, 421 segments
+[NeMo I 2026-11-14 04:55:50 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:55:50 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:56:01] dfn/clean/ES2004b: 4 speakers, 767 segments
+[NeMo I 2026-11-14 04:56:03 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:56:03 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:56:14] dfn/clean/ES2004c: 4 speakers, 866 segments
+[NeMo I 2026-11-14 04:56:15 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:56:15 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:56:26] dfn/clean/ES2004d: 4 speakers, 899 segments
+[NeMo I 2026-11-14 04:56:26 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:56:26 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:56:30] dfn/clean/IS1009a: 4 speakers, 287 segments
+[NeMo I 2026-11-14 04:56:32 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:56:32 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:56:42] dfn/clean/IS1009b: 4 speakers, 546 segments
+[NeMo I 2026-11-14 04:56:44 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:56:44 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:56:53] dfn/clean/IS1009c: 4 speakers, 436 segments
+[NeMo I 2026-11-14 04:56:55 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:56:55 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:57:03] dfn/clean/IS1009d: 4 speakers, 759 segments
+[NeMo I 2026-11-14 04:57:05 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:57:05 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:57:12] dfn/clean/TS3003a: 4 speakers, 551 segments
+[NeMo I 2026-11-14 04:57:15 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:57:15 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:57:25] dfn/clean/TS3003b: 4 speakers, 877 segments
+[NeMo I 2026-11-14 04:57:28 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:57:28 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:57:41] dfn/clean/TS3003c: 4 speakers, 915 segments
+[NeMo I 2026-11-14 04:57:43 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:57:43 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:57:55] dfn/clean/TS3003d: 4 speakers, 1207 segments
+[NeMo I 2026-11-14 04:57:56 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:57:56 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:58:07] dfn/10db/EN2002a: 4 speakers, 1285 segments
+[NeMo I 2026-11-14 04:58:08 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:58:08 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:58:16] dfn/10db/EN2002b: 4 speakers, 949 segments
+[NeMo I 2026-11-14 04:58:19 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:58:19 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:58:34] dfn/10db/EN2002c: 4 speakers, 1309 segments
+[NeMo I 2026-11-14 04:58:36 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:58:36 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:58:46] dfn/10db/EN2002d: 4 speakers, 1187 segments
+[NeMo I 2026-11-14 04:58:47 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:58:47 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:58:52] dfn/10db/ES2004a: 3 speakers, 333 segments
+[NeMo I 2026-11-14 04:58:54 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:58:54 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:59:06] dfn/10db/ES2004b: 4 speakers, 771 segments
+[NeMo I 2026-11-14 04:59:08 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:59:08 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:59:19] dfn/10db/ES2004c: 4 speakers, 800 segments
+[NeMo I 2026-11-14 04:59:21 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:59:21 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:59:32] dfn/10db/ES2004d: 4 speakers, 912 segments
+[NeMo I 2026-11-14 04:59:33 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:59:33 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:59:37] dfn/10db/IS1009a: 4 speakers, 278 segments
+[NeMo I 2026-11-14 04:59:38 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:59:38 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:59:48] dfn/10db/IS1009b: 4 speakers, 555 segments
+[NeMo I 2026-11-14 04:59:50 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 04:59:50 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[04:59:59] dfn/10db/IS1009c: 4 speakers, 407 segments
+[NeMo I 2026-11-14 05:00:00 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:00:00 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:00:09] dfn/10db/IS1009d: 4 speakers, 636 segments
+[NeMo I 2026-11-14 05:00:10 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:00:10 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:00:17] dfn/10db/TS3003a: 4 speakers, 506 segments
+[NeMo I 2026-11-14 05:00:19 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:00:19 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:00:28] dfn/10db/TS3003b: 4 speakers, 747 segments
+[NeMo I 2026-11-14 05:00:30 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:00:30 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:00:41] dfn/10db/TS3003c: 4 speakers, 767 segments
+[NeMo I 2026-11-14 05:00:43 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:00:43 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:00:53] dfn/10db/TS3003d: 4 speakers, 1126 segments
+[NeMo I 2026-11-14 05:00:55 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:00:55 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:01:03] dfn/5db/EN2002a: 4 speakers, 1266 segments
+[NeMo I 2026-11-14 05:01:05 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:01:05 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:01:11] dfn/5db/EN2002b: 4 speakers, 960 segments
+[NeMo I 2026-11-14 05:01:14 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:01:14 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:01:25] dfn/5db/EN2002c: 4 speakers, 1253 segments
+[NeMo I 2026-11-14 05:01:27 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:01:27 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:01:36] dfn/5db/EN2002d: 4 speakers, 1138 segments
+[NeMo I 2026-11-14 05:01:36 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:01:36 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:01:41] dfn/5db/ES2004a: 2 speakers, 305 segments
+[NeMo I 2026-11-14 05:01:43 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:01:43 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:01:52] dfn/5db/ES2004b: 4 speakers, 768 segments
+[NeMo I 2026-11-14 05:01:54 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:01:54 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:02:04] dfn/5db/ES2004c: 4 speakers, 761 segments
+[NeMo I 2026-11-14 05:02:05 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:02:05 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:02:15] dfn/5db/ES2004d: 4 speakers, 868 segments
+[NeMo I 2026-11-14 05:02:15 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:02:15 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:02:19] dfn/5db/IS1009a: 4 speakers, 262 segments
+[NeMo I 2026-11-14 05:02:20 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:02:20 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:02:28] dfn/5db/IS1009b: 4 speakers, 511 segments
+[NeMo I 2026-11-14 05:02:30 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:02:30 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:02:37] dfn/5db/IS1009c: 4 speakers, 386 segments
+[NeMo I 2026-11-14 05:02:39 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:02:39 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:02:46] dfn/5db/IS1009d: 4 speakers, 576 segments
+[NeMo I 2026-11-14 05:02:47 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:02:47 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:02:53] dfn/5db/TS3003a: 4 speakers, 552 segments
+[NeMo I 2026-11-14 05:02:55 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:02:55 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:03:04] dfn/5db/TS3003b: 4 speakers, 764 segments
+[NeMo I 2026-11-14 05:03:06 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:03:06 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:03:16] dfn/5db/TS3003c: 4 speakers, 824 segments
+[NeMo I 2026-11-14 05:03:18 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:03:18 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:03:28] dfn/5db/TS3003d: 4 speakers, 1088 segments
+[NeMo I 2026-11-14 05:03:30 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:03:30 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:03:39] dfn/sdm/EN2002a: 4 speakers, 1158 segments
+[NeMo I 2026-11-14 05:03:40 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:03:40 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:03:47] dfn/sdm/EN2002b: 4 speakers, 781 segments
+[NeMo I 2026-11-14 05:03:49 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:03:49 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:04:01] dfn/sdm/EN2002c: 4 speakers, 1304 segments
+[NeMo I 2026-11-14 05:04:04 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:04:04 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:04:13] dfn/sdm/EN2002d: 4 speakers, 1113 segments
+[NeMo I 2026-11-14 05:04:14 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:04:14 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:04:18] dfn/sdm/ES2004a: 4 speakers, 394 segments
+[NeMo I 2026-11-14 05:04:21 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:04:21 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:04:30] dfn/sdm/ES2004b: 4 speakers, 781 segments
+[NeMo I 2026-11-14 05:04:33 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:04:33 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:04:42] dfn/sdm/ES2004c: 4 speakers, 821 segments
+[NeMo I 2026-11-14 05:04:45 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:04:45 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:04:54] dfn/sdm/ES2004d: 4 speakers, 837 segments
+[NeMo I 2026-11-14 05:04:55 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:04:55 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:04:58] dfn/sdm/IS1009a: 4 speakers, 277 segments
+[NeMo I 2026-11-14 05:05:00 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:05:00 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:05:08] dfn/sdm/IS1009b: 4 speakers, 516 segments
+[NeMo I 2026-11-14 05:05:10 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:05:10 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:05:17] dfn/sdm/IS1009c: 3 speakers, 369 segments
+[NeMo I 2026-11-14 05:05:19 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:05:19 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:05:27] dfn/sdm/IS1009d: 4 speakers, 665 segments
+[NeMo I 2026-11-14 05:05:28 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:05:28 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:05:34] dfn/sdm/TS3003a: 4 speakers, 471 segments
+[NeMo I 2026-11-14 05:05:36 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:05:36 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:05:45] dfn/sdm/TS3003b: 4 speakers, 768 segments
+[NeMo I 2026-11-14 05:05:47 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:05:47 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:05:57] dfn/sdm/TS3003c: 4 speakers, 788 segments
+[NeMo I 2026-11-14 05:06:00 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:06:00 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:06:11] dfn/sdm/TS3003d: 4 speakers, 1156 segments
+[NeMo I 2026-11-14 05:06:13 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:06:13 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:06:22] blend/clean/EN2002a: 4 speakers, 1345 segments
+[NeMo I 2026-11-14 05:06:23 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:06:23 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:06:30] blend/clean/EN2002b: 4 speakers, 924 segments
+[NeMo I 2026-11-14 05:06:33 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:06:34 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:06:45] blend/clean/EN2002c: 4 speakers, 1451 segments
+[NeMo I 2026-11-14 05:06:47 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:06:47 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:06:56] blend/clean/EN2002d: 4 speakers, 1448 segments
+[NeMo I 2026-11-14 05:06:56 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:06:56 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:07:01] blend/clean/ES2004a: 4 speakers, 434 segments
+[NeMo I 2026-11-14 05:07:03 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:07:03 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:07:11] blend/clean/ES2004b: 4 speakers, 784 segments
+[NeMo I 2026-11-14 05:07:13 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:07:13 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:07:22] blend/clean/ES2004c: 4 speakers, 850 segments
+[NeMo I 2026-11-14 05:07:24 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:07:24 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:07:33] blend/clean/ES2004d: 4 speakers, 936 segments
+[NeMo I 2026-11-14 05:07:34 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:07:34 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:07:37] blend/clean/IS1009a: 4 speakers, 315 segments
+[NeMo I 2026-11-14 05:07:39 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:07:39 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:07:47] blend/clean/IS1009b: 4 speakers, 553 segments
+[NeMo I 2026-11-14 05:07:48 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:07:48 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:07:55] blend/clean/IS1009c: 4 speakers, 467 segments
+[NeMo I 2026-11-14 05:07:57 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:07:57 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:08:04] blend/clean/IS1009d: 4 speakers, 745 segments
+[NeMo I 2026-11-14 05:08:05 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:08:05 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:08:11] blend/clean/TS3003a: 4 speakers, 509 segments
+[NeMo I 2026-11-14 05:08:13 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:08:13 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:08:22] blend/clean/TS3003b: 4 speakers, 815 segments
+[NeMo I 2026-11-14 05:08:25 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:08:25 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:08:35] blend/clean/TS3003c: 4 speakers, 828 segments
+[NeMo I 2026-11-14 05:08:37 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:08:37 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:08:48] blend/clean/TS3003d: 4 speakers, 1118 segments
+[NeMo I 2026-11-14 05:08:49 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:08:49 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:08:57] blend/10db/EN2002a: 4 speakers, 1364 segments
+[NeMo I 2026-11-14 05:08:59 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:08:59 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:09:06] blend/10db/EN2002b: 4 speakers, 948 segments
+[NeMo I 2026-11-14 05:09:09 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:09:09 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:09:20] blend/10db/EN2002c: 4 speakers, 1374 segments
+[NeMo I 2026-11-14 05:09:22 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:09:22 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:09:31] blend/10db/EN2002d: 4 speakers, 1359 segments
+[NeMo I 2026-11-14 05:09:32 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:09:32 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:09:36] blend/10db/ES2004a: 3 speakers, 337 segments
+[NeMo I 2026-11-14 05:09:38 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:09:38 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:09:47] blend/10db/ES2004b: 4 speakers, 768 segments
+[NeMo I 2026-11-14 05:09:50 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:09:50 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:09:59] blend/10db/ES2004c: 4 speakers, 804 segments
+[NeMo I 2026-11-14 05:10:00 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:10:00 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:10:09] blend/10db/ES2004d: 4 speakers, 992 segments
+[NeMo I 2026-11-14 05:10:10 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:10:10 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:10:14] blend/10db/IS1009a: 4 speakers, 361 segments
+[NeMo I 2026-11-14 05:10:16 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:10:16 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:10:24] blend/10db/IS1009b: 4 speakers, 509 segments
+[NeMo I 2026-11-14 05:10:26 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:10:26 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:10:33] blend/10db/IS1009c: 4 speakers, 464 segments
+[NeMo I 2026-11-14 05:10:35 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:10:35 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:10:43] blend/10db/IS1009d: 4 speakers, 816 segments
+[NeMo I 2026-11-14 05:10:44 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:10:44 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:10:50] blend/10db/TS3003a: 4 speakers, 468 segments
+[NeMo I 2026-11-14 05:10:53 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:10:53 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:11:01] blend/10db/TS3003b: 4 speakers, 830 segments
+[NeMo I 2026-11-14 05:11:04 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:11:04 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:11:14] blend/10db/TS3003c: 4 speakers, 781 segments
+[NeMo I 2026-11-14 05:11:16 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:11:16 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:11:27] blend/10db/TS3003d: 4 speakers, 1123 segments
+[NeMo I 2026-11-14 05:11:29 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:11:29 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:11:38] blend/5db/EN2002a: 4 speakers, 1362 segments
+[NeMo I 2026-11-14 05:11:39 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:11:39 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:11:46] blend/5db/EN2002b: 4 speakers, 961 segments
+[NeMo I 2026-11-14 05:11:48 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:11:48 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:12:00] blend/5db/EN2002c: 4 speakers, 1295 segments
+[NeMo I 2026-11-14 05:12:02 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:12:02 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:12:10] blend/5db/EN2002d: 4 speakers, 1313 segments
+[NeMo I 2026-11-14 05:12:11 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:12:11 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:12:15] blend/5db/ES2004a: 3 speakers, 280 segments
+[NeMo I 2026-11-14 05:12:17 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:12:17 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:12:27] blend/5db/ES2004b: 4 speakers, 764 segments
+[NeMo I 2026-11-14 05:12:29 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:12:29 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:12:39] blend/5db/ES2004c: 4 speakers, 766 segments
+[NeMo I 2026-11-14 05:12:40 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:12:40 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:12:49] blend/5db/ES2004d: 4 speakers, 1019 segments
+[NeMo I 2026-11-14 05:12:49 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:12:49 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:12:53] blend/5db/IS1009a: 4 speakers, 289 segments
+[NeMo I 2026-11-14 05:12:55 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:12:55 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:13:03] blend/5db/IS1009b: 4 speakers, 434 segments
+[NeMo I 2026-11-14 05:13:04 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:13:04 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:13:11] blend/5db/IS1009c: 4 speakers, 501 segments
+[NeMo I 2026-11-14 05:13:13 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:13:13 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:13:20] blend/5db/IS1009d: 4 speakers, 791 segments
+[NeMo I 2026-11-14 05:13:21 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:13:21 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:13:28] blend/5db/TS3003a: 4 speakers, 448 segments
+[NeMo I 2026-11-14 05:13:29 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:13:29 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:13:38] blend/5db/TS3003b: 4 speakers, 870 segments
+[NeMo I 2026-11-14 05:13:40 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:13:40 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:13:51] blend/5db/TS3003c: 4 speakers, 672 segments
+[NeMo I 2026-11-14 05:13:53 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:13:53 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:14:04] blend/5db/TS3003d: 4 speakers, 1122 segments
+[NeMo I 2026-11-14 05:14:05 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:14:05 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:14:14] blend/sdm/EN2002a: 4 speakers, 1321 segments
+[NeMo I 2026-11-14 05:14:15 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:14:15 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:14:23] blend/sdm/EN2002b: 4 speakers, 949 segments
+[NeMo I 2026-11-14 05:14:26 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:14:26 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:14:38] blend/sdm/EN2002c: 4 speakers, 1442 segments
+[NeMo I 2026-11-14 05:14:39 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:14:39 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:14:49] blend/sdm/EN2002d: 4 speakers, 1411 segments
+[NeMo I 2026-11-14 05:14:49 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:14:49 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:14:54] blend/sdm/ES2004a: 4 speakers, 447 segments
+[NeMo I 2026-11-14 05:14:55 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:14:55 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:15:04] blend/sdm/ES2004b: 4 speakers, 834 segments
+[NeMo I 2026-11-14 05:15:06 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:15:06 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:15:15] blend/sdm/ES2004c: 4 speakers, 850 segments
+[NeMo I 2026-11-14 05:15:17 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:15:17 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:15:26] blend/sdm/ES2004d: 4 speakers, 848 segments
+[NeMo I 2026-11-14 05:15:27 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:15:27 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:15:30] blend/sdm/IS1009a: 4 speakers, 302 segments
+[NeMo I 2026-11-14 05:15:32 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:15:32 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:15:40] blend/sdm/IS1009b: 4 speakers, 487 segments
+[NeMo I 2026-11-14 05:15:41 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:15:41 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:15:49] blend/sdm/IS1009c: 4 speakers, 436 segments
+[NeMo I 2026-11-14 05:15:50 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:15:50 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:15:58] blend/sdm/IS1009d: 4 speakers, 697 segments
+[NeMo I 2026-11-14 05:15:59 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:15:59 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:16:05] blend/sdm/TS3003a: 4 speakers, 493 segments
+[NeMo I 2026-11-14 05:16:07 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:16:07 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:16:16] blend/sdm/TS3003b: 4 speakers, 741 segments
+[NeMo I 2026-11-14 05:16:18 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:16:18 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:16:28] blend/sdm/TS3003c: 4 speakers, 813 segments
+[NeMo I 2026-11-14 05:16:30 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:16:30 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:16:40] blend/sdm/TS3003d: 4 speakers, 1105 segments
+[NeMo I 2026-11-14 05:16:42 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:16:42 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:16:50] dfn_lim12/clean/EN2002a: 4 speakers, 1265 segments
+[NeMo I 2026-11-14 05:16:52 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:16:52 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:16:59] dfn_lim12/clean/EN2002b: 4 speakers, 1017 segments
+[NeMo I 2026-11-14 05:17:02 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:17:02 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:17:13] dfn_lim12/clean/EN2002c: 4 speakers, 1547 segments
+[NeMo I 2026-11-14 05:17:15 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:17:15 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:17:24] dfn_lim12/clean/EN2002d: 4 speakers, 1380 segments
+[NeMo I 2026-11-14 05:17:25 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:17:25 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:17:29] dfn_lim12/clean/ES2004a: 4 speakers, 428 segments
+[NeMo I 2026-11-14 05:17:30 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:17:30 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:17:40] dfn_lim12/clean/ES2004b: 4 speakers, 789 segments
+[NeMo I 2026-11-14 05:17:41 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:17:41 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:17:51] dfn_lim12/clean/ES2004c: 4 speakers, 853 segments
+[NeMo I 2026-11-14 05:17:54 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:17:54 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:18:02] dfn_lim12/clean/ES2004d: 4 speakers, 992 segments
+[NeMo I 2026-11-14 05:18:03 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:18:03 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:18:07] dfn_lim12/clean/IS1009a: 4 speakers, 342 segments
+[NeMo I 2026-11-14 05:18:09 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:18:09 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:18:17] dfn_lim12/clean/IS1009b: 4 speakers, 716 segments
+[NeMo I 2026-11-14 05:18:20 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:18:20 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:18:27] dfn_lim12/clean/IS1009c: 4 speakers, 523 segments
+[NeMo I 2026-11-14 05:18:30 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:18:30 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:18:38] dfn_lim12/clean/IS1009d: 4 speakers, 821 segments
+[NeMo I 2026-11-14 05:18:40 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:18:40 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:18:46] dfn_lim12/clean/TS3003a: 4 speakers, 578 segments
+[NeMo I 2026-11-14 05:18:49 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:18:49 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:18:59] dfn_lim12/clean/TS3003b: 4 speakers, 962 segments
+[NeMo I 2026-11-14 05:19:01 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:19:01 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:19:12] dfn_lim12/clean/TS3003c: 4 speakers, 957 segments
+[NeMo I 2026-11-14 05:19:14 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:19:14 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:19:24] dfn_lim12/clean/TS3003d: 4 speakers, 1239 segments
+[NeMo I 2026-11-14 05:19:26 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:19:26 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:19:34] dfn_lim12/10db/EN2002a: 4 speakers, 1432 segments
+[NeMo I 2026-11-14 05:19:36 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:19:36 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:19:43] dfn_lim12/10db/EN2002b: 4 speakers, 1023 segments
+[NeMo I 2026-11-14 05:19:46 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:19:46 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:19:58] dfn_lim12/10db/EN2002c: 3 speakers, 1452 segments
+[NeMo I 2026-11-14 05:20:00 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:20:00 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:20:09] dfn_lim12/10db/EN2002d: 4 speakers, 1467 segments
+[NeMo I 2026-11-14 05:20:10 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:20:10 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:20:14] dfn_lim12/10db/ES2004a: 3 speakers, 450 segments
+[NeMo I 2026-11-14 05:20:16 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:20:16 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:20:26] dfn_lim12/10db/ES2004b: 4 speakers, 775 segments
+[NeMo I 2026-11-14 05:20:29 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:20:29 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:20:38] dfn_lim12/10db/ES2004c: 4 speakers, 843 segments
+[NeMo I 2026-11-14 05:20:41 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:20:41 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:20:50] dfn_lim12/10db/ES2004d: 4 speakers, 1118 segments
+[NeMo I 2026-11-14 05:20:51 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:20:51 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:20:54] dfn_lim12/10db/IS1009a: 3 speakers, 374 segments
+[NeMo I 2026-11-14 05:20:57 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:20:57 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:21:05] dfn_lim12/10db/IS1009b: 4 speakers, 682 segments
+[NeMo I 2026-11-14 05:21:08 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:21:08 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:21:15] dfn_lim12/10db/IS1009c: 4 speakers, 553 segments
+[NeMo I 2026-11-14 05:21:18 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:21:18 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:21:26] dfn_lim12/10db/IS1009d: 4 speakers, 934 segments
+[NeMo I 2026-11-14 05:21:28 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:21:28 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:21:34] dfn_lim12/10db/TS3003a: 4 speakers, 565 segments
+[NeMo I 2026-11-14 05:21:38 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:21:38 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:21:47] dfn_lim12/10db/TS3003b: 4 speakers, 1064 segments
+[NeMo I 2026-11-14 05:21:50 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:21:50 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:22:00] dfn_lim12/10db/TS3003c: 4 speakers, 1118 segments
+[NeMo I 2026-11-14 05:22:03 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:22:03 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:22:14] dfn_lim12/10db/TS3003d: 4 speakers, 1306 segments
+[NeMo I 2026-11-14 05:22:16 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:22:16 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:22:24] dfn_lim12/5db/EN2002a: 4 speakers, 1468 segments
+[NeMo I 2026-11-14 05:22:26 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:22:26 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:22:33] dfn_lim12/5db/EN2002b: 4 speakers, 1071 segments
+[NeMo I 2026-11-14 05:22:37 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:22:37 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:22:49] dfn_lim12/5db/EN2002c: 4 speakers, 1460 segments
+[NeMo I 2026-11-14 05:22:51 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:22:51 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:23:00] dfn_lim12/5db/EN2002d: 4 speakers, 1404 segments
+[NeMo I 2026-11-14 05:23:01 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:23:01 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:23:05] dfn_lim12/5db/ES2004a: 3 speakers, 413 segments
+[NeMo I 2026-11-14 05:23:07 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:23:07 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:23:16] dfn_lim12/5db/ES2004b: 4 speakers, 773 segments
+[NeMo I 2026-11-14 05:23:19 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:23:19 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:23:28] dfn_lim12/5db/ES2004c: 4 speakers, 837 segments
+[NeMo I 2026-11-14 05:23:30 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:23:30 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:23:39] dfn_lim12/5db/ES2004d: 4 speakers, 1124 segments
+[NeMo I 2026-11-14 05:23:40 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:23:40 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:23:43] dfn_lim12/5db/IS1009a: 4 speakers, 359 segments
+[NeMo I 2026-11-14 05:23:45 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:23:45 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:23:53] dfn_lim12/5db/IS1009b: 4 speakers, 648 segments
+[NeMo I 2026-11-14 05:23:55 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:23:55 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:24:02] dfn_lim12/5db/IS1009c: 4 speakers, 562 segments
+[NeMo I 2026-11-14 05:24:04 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:24:04 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:24:12] dfn_lim12/5db/IS1009d: 4 speakers, 1003 segments
+[NeMo I 2026-11-14 05:24:13 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:24:13 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:24:19] dfn_lim12/5db/TS3003a: 4 speakers, 535 segments
+[NeMo I 2026-11-14 05:24:22 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:24:22 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:24:31] dfn_lim12/5db/TS3003b: 4 speakers, 1088 segments
+[NeMo I 2026-11-14 05:24:33 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:24:33 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:24:43] dfn_lim12/5db/TS3003c: 4 speakers, 1083 segments
+[NeMo I 2026-11-14 05:24:45 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:24:45 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:24:56] dfn_lim12/5db/TS3003d: 4 speakers, 1285 segments
+[NeMo I 2026-11-14 05:24:57 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:24:57 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:25:06] dfn_lim12/sdm/EN2002a: 4 speakers, 1480 segments
+[NeMo I 2026-11-14 05:25:07 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:25:07 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:25:14] dfn_lim12/sdm/EN2002b: 4 speakers, 1117 segments
+[NeMo I 2026-11-14 05:25:19 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:25:19 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:25:31] dfn_lim12/sdm/EN2002c: 4 speakers, 1776 segments
+[NeMo I 2026-11-14 05:25:33 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:25:33 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:25:42] dfn_lim12/sdm/EN2002d: 4 speakers, 1445 segments
+[NeMo I 2026-11-14 05:25:42 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:25:42 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:25:47] dfn_lim12/sdm/ES2004a: 4 speakers, 465 segments
+[NeMo I 2026-11-14 05:25:48 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:25:48 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:25:58] dfn_lim12/sdm/ES2004b: 4 speakers, 814 segments
+[NeMo I 2026-11-14 05:26:00 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:26:00 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:26:10] dfn_lim12/sdm/ES2004c: 4 speakers, 910 segments
+[NeMo I 2026-11-14 05:26:12 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:26:12 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:26:21] dfn_lim12/sdm/ES2004d: 4 speakers, 1068 segments
+[NeMo I 2026-11-14 05:26:21 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:26:21 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:26:25] dfn_lim12/sdm/IS1009a: 4 speakers, 402 segments
+[NeMo I 2026-11-14 05:26:27 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:26:27 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:26:35] dfn_lim12/sdm/IS1009b: 4 speakers, 754 segments
+[NeMo I 2026-11-14 05:26:37 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:26:37 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:26:44] dfn_lim12/sdm/IS1009c: 4 speakers, 677 segments
+[NeMo I 2026-11-14 05:26:45 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:26:45 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:26:53] dfn_lim12/sdm/IS1009d: 4 speakers, 920 segments
+[NeMo I 2026-11-14 05:26:54 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:26:54 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:27:00] dfn_lim12/sdm/TS3003a: 4 speakers, 610 segments
+[NeMo I 2026-11-14 05:27:03 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:27:03 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:27:12] dfn_lim12/sdm/TS3003b: 4 speakers, 1102 segments
+[NeMo I 2026-11-14 05:27:15 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:27:15 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:27:26] dfn_lim12/sdm/TS3003c: 4 speakers, 1164 segments
+[NeMo I 2026-11-14 05:27:28 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:27:28 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:27:39] dfn_lim12/sdm/TS3003d: 4 speakers, 1360 segments
+[NeMo I 2026-11-14 05:27:40 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:27:40 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:27:49] demucs/clean/EN2002a: 4 speakers, 1300 segments
+[NeMo I 2026-11-14 05:27:51 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:27:51 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:27:58] demucs/clean/EN2002b: 4 speakers, 942 segments
+[NeMo I 2026-11-14 05:28:01 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:28:01 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:28:12] demucs/clean/EN2002c: 4 speakers, 1465 segments
+[NeMo I 2026-11-14 05:28:14 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:28:14 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:28:23] demucs/clean/EN2002d: 4 speakers, 1335 segments
+[NeMo I 2026-11-14 05:28:24 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:28:24 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:28:28] demucs/clean/ES2004a: 4 speakers, 438 segments
+[NeMo I 2026-11-14 05:28:30 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:28:30 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:28:39] demucs/clean/ES2004b: 4 speakers, 789 segments
+[NeMo I 2026-11-14 05:28:41 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:28:41 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:28:51] demucs/clean/ES2004c: 4 speakers, 850 segments
+[NeMo I 2026-11-14 05:28:53 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:28:53 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:29:02] demucs/clean/ES2004d: 4 speakers, 980 segments
+[NeMo I 2026-11-14 05:29:03 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:29:03 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:29:07] demucs/clean/IS1009a: 4 speakers, 301 segments
+[NeMo I 2026-11-14 05:29:08 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:29:08 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:29:16] demucs/clean/IS1009b: 4 speakers, 518 segments
+[NeMo I 2026-11-14 05:29:18 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:29:18 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:29:26] demucs/clean/IS1009c: 4 speakers, 458 segments
+[NeMo I 2026-11-14 05:29:28 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:29:28 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:29:36] demucs/clean/IS1009d: 4 speakers, 687 segments
+[NeMo I 2026-11-14 05:29:37 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:29:37 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:29:43] demucs/clean/TS3003a: 4 speakers, 519 segments
+[NeMo I 2026-11-14 05:29:46 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:29:46 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:29:55] demucs/clean/TS3003b: 4 speakers, 812 segments
+[NeMo I 2026-11-14 05:29:57 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:29:57 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:30:08] demucs/clean/TS3003c: 4 speakers, 838 segments
+[NeMo I 2026-11-14 05:30:10 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:30:10 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:30:21] demucs/clean/TS3003d: 4 speakers, 1143 segments
+[NeMo I 2026-11-14 05:30:22 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:30:22 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:30:31] demucs/10db/EN2002a: 4 speakers, 1284 segments
+[NeMo I 2026-11-14 05:30:32 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:30:32 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:30:40] demucs/10db/EN2002b: 4 speakers, 950 segments
+[NeMo I 2026-11-14 05:30:43 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:30:43 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:30:55] demucs/10db/EN2002c: 4 speakers, 1555 segments
+[NeMo I 2026-11-14 05:30:56 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:30:56 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:31:05] demucs/10db/EN2002d: 4 speakers, 1298 segments
+[NeMo I 2026-11-14 05:31:06 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:31:06 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:31:10] demucs/10db/ES2004a: 2 speakers, 382 segments
+[NeMo I 2026-11-14 05:31:11 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:31:11 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:31:19] demucs/10db/ES2004b: 4 speakers, 843 segments
+[NeMo I 2026-11-14 05:31:21 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:31:21 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:31:29] demucs/10db/ES2004c: 4 speakers, 889 segments
+[NeMo I 2026-11-14 05:31:31 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:31:31 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:31:38] demucs/10db/ES2004d: 4 speakers, 992 segments
+[NeMo I 2026-11-14 05:31:39 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:31:39 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:31:42] demucs/10db/IS1009a: 4 speakers, 309 segments
+[NeMo I 2026-11-14 05:31:43 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:31:43 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:31:50] demucs/10db/IS1009b: 4 speakers, 483 segments
+[NeMo I 2026-11-14 05:31:51 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:31:51 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:31:58] demucs/10db/IS1009c: 4 speakers, 446 segments
+[NeMo I 2026-11-14 05:31:59 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:31:59 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:32:06] demucs/10db/IS1009d: 4 speakers, 744 segments
+[NeMo I 2026-11-14 05:32:07 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:32:07 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:32:12] demucs/10db/TS3003a: 4 speakers, 533 segments
+[NeMo I 2026-11-14 05:32:14 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:32:14 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:32:21] demucs/10db/TS3003b: 4 speakers, 870 segments
+[NeMo I 2026-11-14 05:32:23 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:32:23 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:32:32] demucs/10db/TS3003c: 4 speakers, 955 segments
+[NeMo I 2026-11-14 05:32:33 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:32:33 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:32:42] demucs/10db/TS3003d: 4 speakers, 1188 segments
+[NeMo I 2026-11-14 05:32:44 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:32:44 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:32:51] demucs/5db/EN2002a: 4 speakers, 1357 segments
+[NeMo I 2026-11-14 05:32:52 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:32:52 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:32:58] demucs/5db/EN2002b: 4 speakers, 944 segments
+[NeMo I 2026-11-14 05:33:00 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:33:00 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:33:11] demucs/5db/EN2002c: 3 speakers, 1502 segments
+[NeMo I 2026-11-14 05:33:12 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:33:12 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:33:19] demucs/5db/EN2002d: 4 speakers, 1129 segments
+[NeMo I 2026-11-14 05:33:20 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:33:20 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:33:24] demucs/5db/ES2004a: 2 speakers, 394 segments
+[NeMo I 2026-11-14 05:33:25 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:33:25 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:33:33] demucs/5db/ES2004b: 4 speakers, 895 segments
+[NeMo I 2026-11-14 05:33:36 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:33:36 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:33:43] demucs/5db/ES2004c: 4 speakers, 909 segments
+[NeMo I 2026-11-14 05:33:45 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:33:45 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:33:52] demucs/5db/ES2004d: 4 speakers, 1056 segments
+[NeMo I 2026-11-14 05:33:53 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:33:53 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:33:56] demucs/5db/IS1009a: 4 speakers, 287 segments
+[NeMo I 2026-11-14 05:33:57 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:33:57 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:34:04] demucs/5db/IS1009b: 4 speakers, 499 segments
+[NeMo I 2026-11-14 05:34:05 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:34:05 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:34:12] demucs/5db/IS1009c: 4 speakers, 450 segments
+[NeMo I 2026-11-14 05:34:14 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:34:14 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:34:20] demucs/5db/IS1009d: 4 speakers, 643 segments
+[NeMo I 2026-11-14 05:34:22 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:34:22 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:34:27] demucs/5db/TS3003a: 4 speakers, 517 segments
+[NeMo I 2026-11-14 05:34:30 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:34:30 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:34:38] demucs/5db/TS3003b: 4 speakers, 862 segments
+[NeMo I 2026-11-14 05:34:42 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:34:42 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:34:50] demucs/5db/TS3003c: 3 speakers, 1002 segments
+[NeMo I 2026-11-14 05:34:53 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:34:53 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:35:02] demucs/5db/TS3003d: 4 speakers, 1209 segments
+[NeMo I 2026-11-14 05:35:04 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:35:04 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:35:12] demucs/sdm/EN2002a: 4 speakers, 1313 segments
+[NeMo I 2026-11-14 05:35:14 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:35:14 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:35:20] demucs/sdm/EN2002b: 4 speakers, 911 segments
+[NeMo I 2026-11-14 05:35:23 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:35:23 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:35:34] demucs/sdm/EN2002c: 4 speakers, 1359 segments
+[NeMo I 2026-11-14 05:35:35 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:35:35 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:35:43] demucs/sdm/EN2002d: 4 speakers, 1298 segments
+[NeMo I 2026-11-14 05:35:43 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:35:43 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:35:47] demucs/sdm/ES2004a: 4 speakers, 432 segments
+[NeMo I 2026-11-14 05:35:48 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:35:48 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:35:56] demucs/sdm/ES2004b: 4 speakers, 781 segments
+[NeMo I 2026-11-14 05:35:58 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:35:58 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:36:06] demucs/sdm/ES2004c: 4 speakers, 852 segments
+[NeMo I 2026-11-14 05:36:08 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:36:08 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:36:15] demucs/sdm/ES2004d: 4 speakers, 877 segments
+[NeMo I 2026-11-14 05:36:16 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:36:16 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:36:19] demucs/sdm/IS1009a: 4 speakers, 305 segments
+[NeMo I 2026-11-14 05:36:21 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:36:21 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:36:28] demucs/sdm/IS1009b: 4 speakers, 476 segments
+[NeMo I 2026-11-14 05:36:30 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:36:30 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:36:36] demucs/sdm/IS1009c: 4 speakers, 452 segments
+[NeMo I 2026-11-14 05:36:38 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:36:38 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:36:45] demucs/sdm/IS1009d: 4 speakers, 657 segments
+[NeMo I 2026-11-14 05:36:46 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:36:46 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:36:51] demucs/sdm/TS3003a: 4 speakers, 507 segments
+[NeMo I 2026-11-14 05:36:54 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:36:54 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:37:01] demucs/sdm/TS3003b: 4 speakers, 843 segments
+[NeMo I 2026-11-14 05:37:05 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:37:05 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:37:14] demucs/sdm/TS3003c: 4 speakers, 904 segments
+[NeMo I 2026-11-14 05:37:17 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 05:37:17 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: soft_label_thres,num_spks,session_len_sec
+[05:37:26] demucs/sdm/TS3003d: 4 speakers, 1334 segments
+condition   snr  collar  n_meetings   der  missed  false_alarm  confusion
+    blend  10db    0.00          16 27.25   22.98         2.04       2.23
+   demucs  10db    0.00          16 33.32   26.73         1.54       5.05
+      dfn  10db    0.00          16 35.49   29.40         1.01       5.08
+dfn_lim12  10db    0.00          16 36.26   30.43         0.82       5.01
+      raw  10db    0.00          16 26.35   20.63         2.77       2.95
+    blend   5db    0.00          16 30.22   24.89         1.90       3.43
+   demucs   5db    0.00          16 37.24   27.84         1.48       7.91
+      dfn   5db    0.00          16 40.62   30.84         1.00       8.78
+dfn_lim12   5db    0.00          16 39.80   32.84         0.74       6.22
+      raw   5db    0.00          16 29.40   22.66         2.76       3.98
+    blend clean    0.00          16 27.04   21.42         2.32       3.29
+   demucs clean    0.00          16 28.24   23.80         1.70       2.74
+      dfn clean    0.00          16 30.83   27.34         1.00       2.49
+dfn_lim12 clean    0.00          16 30.46   26.66         1.08       2.71
+      raw clean    0.00          16 25.52   19.68         3.11       2.73
+    blend   sdm    0.00          16 31.52   20.44         3.66       7.42
+   demucs   sdm    0.00          16 40.08   25.92         2.29      11.86
+      dfn   sdm    0.00          16 41.30   28.53         1.37      11.40
+dfn_lim12   sdm    0.00          16 41.57   30.48         1.20       9.88
+      raw   sdm    0.00          16 31.45   18.94         4.58       7.93
+    blend  10db    0.25          16 22.71   19.88         1.07       1.76
+   demucs  10db    0.25          16 28.48   22.99         0.71       4.78
+      dfn  10db    0.25          16 30.33   24.99         0.36       4.99
+dfn_lim12  10db    0.25          16 32.05   26.76         0.39       4.89
+      raw  10db    0.25          16 21.80   17.84         1.41       2.55
+    blend   5db    0.25          16 25.44   21.30         1.02       3.13
+   demucs   5db    0.25          16 32.59   23.80         0.74       8.06
+      dfn   5db    0.25          16 35.89   26.19         0.38       9.32
+dfn_lim12   5db    0.25          16 35.39   28.72         0.38       6.30
+      raw   5db    0.25          16 24.71   19.55         1.48       3.68
+    blend clean    0.25          16 23.20   19.22         1.09       2.89
+   demucs clean    0.25          16 23.75   20.73         0.64       2.38
+      dfn clean    0.25          16 26.39   23.82         0.30       2.27
+dfn_lim12 clean    0.25          16 26.78   23.83         0.36       2.59
+      raw clean    0.25          16 21.90   17.95         1.60       2.36
+    blend   sdm    0.25          16 27.69   18.21         2.30       7.18
+   demucs   sdm    0.25          16 35.86   22.39         1.39      12.08
+      dfn   sdm    0.25          16 36.89   24.35         0.68      11.85
+dfn_lim12   sdm    0.25          16 38.17   27.08         0.77      10.32
+      raw   sdm    0.25          16 27.42   16.97         2.88       7.57
+[05:41:24] wrote /root/memoir/results/der_sortformer.csv and der_sortformer_meetings.csv

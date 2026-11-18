@@ -1,0 +1,457 @@
+== 2026-11-17 23:34:26 PREFLIGHT
+GPU: NVIDIA GeForce RTX 4080 SUPER
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/core/io.py:48: UserWarning: 
+torchcodec is not installed correctly so built-in audio decoding will fail. Solutions are:
+* use audio preloaded in-memory as a {'waveform': (channel, time) torch.Tensor, 'sample_rate': int} dictionary;
+* fix torchcodec installation. Error message was:
+
+libnvrtc.so.13: cannot open shared object file: No such file or directory
+  warnings.warn(
+/root/memoir/.venv-dfn/lib/python3.11/site-packages/df/io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+OneLogger: Setting error_handling_strategy to DISABLE_QUIETLY_AND_REPORT_METRIC_ERROR for rank (rank=0) with OneLogger disabled. To override: explicitly set error_handling_strategy parameter.
+No exporters were provided. This means that no telemetry data will be collected.
+coverage: 274 cells expected, 226 complete, 48 missing, 0 incomplete
+== 2026-11-17 23:34:48 DATA
+[23:34:53] features: {'audio_filepath': Audio(sampling_rate=None, decode=True, num_channels=None, stream_index=None), 'duration': Value('float64'), 'text': Value('string'), 'gender': Value('string'), 'age-group': Value('string'), 'primary_language': Value('string'), 'native_place_state': Value('string'), 'native_place_district': Value('string'), 'highest_qualification': Value('string'), 'job_category': Value('string'), 'occupation_domain': Value('string')}
+[23:34:53] reusing frozen subset /root/memoir/data/svarah_subset.csv (1701 utts)
+[23:34:53] clean audio in /root/memoir/data/audio/svarah/clean/raw: wrote 0, total 1701
+[23:35:08] 16 meetings (Mix-Headset) ready in /root/memoir/data/audio/ami/clean/raw (0.00 h newly written)
+[23:35:21] 16 meetings (Array1-01) ready in /root/memoir/data/audio/ami/sdm/raw (0.00 h newly written)
+MUSAN noise already present
+[23:35:22] 1701 clean files, 930 noise files, SNRs [20, 10, 5, 0]
+[23:35:47] wrote 6804 mixtures; log /root/memoir/data/mix_log_svarah.csv; max |measured - target| SNR = 0.0000 dB; 419 mixtures peak-scaled; 230 with peaks above 1.0 (kept in float)
+[23:35:48] 16 clean files, 930 noise files, SNRs [10, 5]
+[23:37:01] wrote 32 mixtures; log /root/memoir/data/mix_log_ami.csv; max |measured - target| SNR = 0.0000 dB; 22 mixtures peak-scaled; 24 with peaks above 1.0 (kept in float)
+[23:37:02] 16 clean files, 930 noise files, SNRs [0, -5]
+[23:38:14] wrote 32 mixtures; log /root/memoir/data/lowsnr/mix_log_ami.csv; max |measured - target| SNR = 0.0000 dB; 23 mixtures peak-scaled; 23 with peaks above 1.0 (kept in float)
+== 2026-11-17 23:38:14 CHECKS_RAW
+REBUILD CHECK rttm raw/-5db EN2002a.rttm: identical
+REBUILD CHECK rttm_sortformer raw/sdm EN2002a.rttm: file differs, DER/miss/FA/confusion identical to 4 decimals (equivalent)
+REBUILD CHECK large-v3 raw/5db: 58 of 60 transcripts identical
+REBUILD CHECK parakeet-tdt-0.6b-v2 raw/5db: 60 of 60 transcripts identical
+== 2026-11-17 23:40:17 ENHANCE
+/root/memoir/.venv-dfn/lib/python3.11/site-packages/df/io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+[23:40:19] dfn: 0 files to enhance (shard 2/3)
+/root/memoir/.venv-dfn/lib/python3.11/site-packages/df/io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+/root/memoir/.venv-dfn/lib/python3.11/site-packages/df/io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+[23:40:19] dfn: 0 files to enhance (shard 1/3)
+[23:40:19] dfn: 0 files to enhance (shard 0/3)
+/root/memoir/.venv-dfn/lib/python3.11/site-packages/df/io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+[23:40:22] dfn_lim12: 0 files to enhance (shard 2/3)
+/root/memoir/.venv-dfn/lib/python3.11/site-packages/df/io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+/root/memoir/.venv-dfn/lib/python3.11/site-packages/df/io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+[23:40:22] dfn_lim12: 0 files to enhance (shard 1/3)
+[23:40:22] dfn_lim12: 0 files to enhance (shard 0/3)
+/root/memoir/.venv-dfn/lib/python3.11/site-packages/df/io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+[23:40:24] dfn_lim12: 0 files to enhance (shard 2/3)
+/root/memoir/.venv-dfn/lib/python3.11/site-packages/df/io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+[23:40:24] dfn_lim12: 0 files to enhance (shard 1/3)
+/root/memoir/.venv-dfn/lib/python3.11/site-packages/df/io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+[23:40:24] dfn_lim12: 0 files to enhance (shard 0/3)
+[23:40:27] demucs: 0 files to enhance
+[23:40:29] demucs: 0 files to enhance
+== 2026-11-17 23:40:29 BLEND
+[23:40:36] raw vs dfn lag over 16 files: median +0 samples, range [0, 0] -> /root/memoir/results/blend_lag_ami.csv
+[23:40:36] blend_w10 (raw weight 0.1, source dfn): wrote 0 files
+[23:40:43] raw vs dfn lag over 16 files: median +0 samples, range [-1, 0] -> /root/memoir/results/blend_lag_ami.csv
+[23:40:43] blend_w25 (raw weight 0.25, source dfn): wrote 0 files
+[23:40:50] raw vs dfn lag over 16 files: median +0 samples, range [-1, 0] -> /root/memoir/results/blend_lag_ami.csv
+[23:40:50] blend_w75 (raw weight 0.75, source dfn): wrote 0 files
+[23:40:58] raw vs nr lag over 16 files: median +0 samples, range [0, 0] -> /root/memoir/results/blend_lag_ami_nr.csv
+[23:40:58] nrblend (raw weight 0.5, source nr): wrote 0 files
+== 2026-11-17 23:40:58 CHECKS
+REBUILD CHECK rttm dfn/0db EN2002a.rttm: identical
+REBUILD CHECK rttm dfn_lim12/sdm EN2002a.rttm: identical
+REBUILD CHECK rttm demucs/sdm EN2002a.rttm: file differs, DER/miss/FA/confusion identical to 4 decimals (equivalent)
+REBUILD CHECK rttm nr/5db EN2002a.rttm: identical
+REBUILD CHECK rttm blend_w25/sdm EN2002a.rttm: identical
+REBUILD CHECK large-v3 demucs/5db: 56 of 60 transcripts identical
+== 2026-11-17 23:44:49 RUNNING
+== 2026-11-18 04:44:06 SCORING
+               model condition   snr  n_utts   wer  wer_lo  wer_hi   cer
+            large-v3     blend   0db    1701 14.51   13.47   15.52  8.67
+            large-v3 blend_w10   0db    1701 17.55   16.33   18.72 10.51
+            large-v3 blend_w25   0db    1701 15.44   14.38   16.54  9.24
+            large-v3 blend_w75   0db    1701 14.49   13.47   15.61  8.66
+            large-v3    demucs   0db    1701 21.45   19.91   23.10 13.24
+            large-v3       dfn   0db    1701 24.49   22.31   27.04 15.51
+            large-v3 dfn_lim12   0db    1701 15.62   14.54   16.71  9.30
+            large-v3       raw   0db    1701 14.56   13.48   15.64  8.73
+            large-v3        re   0db    1701 19.02   17.01   21.49 11.54
+            large-v3     blend  10db    1701  9.08    8.34    9.87  4.59
+            large-v3    demucs  10db    1701 10.90   10.05   11.75  5.96
+            large-v3       dfn  10db    1701 11.28   10.45   12.10  6.24
+            large-v3 dfn_lim12  10db    1701  9.39    8.48   10.41  5.00
+            large-v3       raw  10db    1701  9.01    8.24    9.87  4.61
+            large-v3        re  10db    1701  9.44    8.70   10.23  4.93
+            large-v3     blend  20db    1701  7.72    7.03    8.46  3.73
+            large-v3    demucs  20db    1701  8.54    7.82    9.34  4.17
+            large-v3       dfn  20db    1701  8.49    7.78    9.26  4.33
+            large-v3 dfn_lim12  20db    1701  8.03    7.31    8.83  3.93
+            large-v3       raw  20db    1701  7.77    7.08    8.49  3.77
+            large-v3        re  20db    1701  8.08    7.37    8.79  4.01
+            large-v3     blend   5db    1701 10.73    9.93   11.63  5.78
+            large-v3 blend_w10   5db    1701 11.94   11.07   12.80  6.67
+            large-v3 blend_w25   5db    1701 11.22   10.40   12.10  6.18
+            large-v3 blend_w75   5db    1701 10.45    9.66   11.28  5.70
+            large-v3    demucs   5db    1701 14.13   13.08   15.19  7.87
+            large-v3       dfn   5db    1701 16.05   14.25   18.44  9.54
+            large-v3 dfn_lim12   5db    1701 11.26   10.39   12.12  6.18
+            large-v3       raw   5db    1701 10.55    9.71   11.42  5.80
+            large-v3        re   5db    1701 11.93   11.08   12.76  6.56
+            large-v3     blend clean    1701  7.37    6.68    8.12  3.56
+            large-v3    demucs clean    1701  7.63    6.95    8.40  3.66
+            large-v3       dfn clean    1701  7.62    6.95    8.38  3.72
+            large-v3 dfn_lim12 clean    1701  7.37    6.67    8.14  3.51
+            large-v3       raw clean    1701  7.20    6.54    7.89  3.42
+            large-v3        re clean    1701  7.33    6.69    8.05  3.61
+      large-v3-turbo     blend   0db    1701 19.37   16.97   22.53 11.57
+      large-v3-turbo    demucs   0db    1701 27.09   23.95   31.38 16.60
+      large-v3-turbo       dfn   0db    1701 30.73   27.19   35.70 18.74
+      large-v3-turbo dfn_lim12   0db    1701 19.28   17.14   22.09 11.32
+      large-v3-turbo       raw   0db    1701 19.23   17.10   21.74 11.13
+      large-v3-turbo        re   0db    1701 21.03   19.50   22.66 12.99
+      large-v3-turbo     blend  10db    1701 11.43    9.61   14.23  5.64
+      large-v3-turbo    demucs  10db    1701 12.84   11.33   14.90  6.61
+      large-v3-turbo       dfn  10db    1701 14.10   12.41   16.03  7.17
+      large-v3-turbo dfn_lim12  10db    1701 11.55    9.67   14.28  5.73
+      large-v3-turbo       raw  10db    1701 10.57    9.61   11.53  5.30
+      large-v3-turbo        re  10db    1701 10.91   10.06   11.74  5.44
+      large-v3-turbo     blend  20db    1701  9.10    8.20   10.06  4.16
+      large-v3-turbo    demucs  20db    1701  9.20    8.40   10.05  4.32
+      large-v3-turbo       dfn  20db    1701  9.89    9.04   10.81  4.68
+      large-v3-turbo dfn_lim12  20db    1701 10.32    8.50   13.11  5.08
+      large-v3-turbo       raw  20db    1701  9.46    8.45   10.55  4.43
+      large-v3-turbo        re  20db    1701 10.12    8.27   13.10  5.04
+      large-v3-turbo     blend   5db    1701 12.02   11.11   12.97  6.28
+      large-v3-turbo    demucs   5db    1701 16.52   15.08   18.33  9.17
+      large-v3-turbo       dfn   5db    1701 18.56   16.83   20.58 10.42
+      large-v3-turbo dfn_lim12   5db    1701 13.05   12.08   14.10  6.81
+      large-v3-turbo       raw   5db    1701 12.52   11.58   13.48  6.50
+      large-v3-turbo        re   5db    1701 13.78   12.76   14.78  7.39
+      large-v3-turbo     blend clean    1701  8.55    7.73    9.41  3.80
+      large-v3-turbo    demucs clean    1701  9.01    7.93   10.49  4.75
+      large-v3-turbo       dfn clean    1701  8.82    8.05    9.61  4.02
+      large-v3-turbo dfn_lim12 clean    1701  9.55    7.75   12.28  4.58
+      large-v3-turbo       raw clean    1701  8.61    7.78    9.49  3.90
+      large-v3-turbo        re clean    1701  9.36    7.98   10.96  4.01
+parakeet-tdt-0.6b-v2     blend   0db    1701 16.78   15.71   17.80  9.89
+parakeet-tdt-0.6b-v2 blend_w10   0db    1701 19.64   18.43   20.78 11.70
+parakeet-tdt-0.6b-v2 blend_w25   0db    1701 17.61   16.52   18.68 10.40
+parakeet-tdt-0.6b-v2 blend_w75   0db    1701 16.68   15.59   17.74  9.67
+parakeet-tdt-0.6b-v2    demucs   0db    1701 22.38   21.08   23.63 13.84
+parakeet-tdt-0.6b-v2       dfn   0db    1701 26.25   24.62   27.76 16.91
+parakeet-tdt-0.6b-v2 dfn_lim12   0db    1701 17.80   16.71   18.87 10.52
+parakeet-tdt-0.6b-v2       raw   0db    1701 16.94   15.86   18.03 10.01
+parakeet-tdt-0.6b-v2        re   0db    1701 20.33   19.05   21.62 12.28
+parakeet-tdt-0.6b-v2     blend  10db    1701 10.89   10.04   11.67  5.25
+parakeet-tdt-0.6b-v2    demucs  10db    1701 12.47   11.60   13.33  6.31
+parakeet-tdt-0.6b-v2       dfn  10db    1701 13.78   12.81   14.69  7.34
+parakeet-tdt-0.6b-v2 dfn_lim12  10db    1701 11.31   10.47   12.10  5.52
+parakeet-tdt-0.6b-v2       raw  10db    1701 10.92   10.09   11.73  5.24
+parakeet-tdt-0.6b-v2        re  10db    1701 11.63   10.80   12.44  5.76
+parakeet-tdt-0.6b-v2     blend  20db    1701  9.64    8.88   10.38  4.41
+parakeet-tdt-0.6b-v2    demucs  20db    1701 10.06    9.26   10.80  4.66
+parakeet-tdt-0.6b-v2       dfn  20db    1701 10.72    9.90   11.50  4.99
+parakeet-tdt-0.6b-v2 dfn_lim12  20db    1701  9.73    8.96   10.45  4.47
+parakeet-tdt-0.6b-v2       raw  20db    1701  9.69    8.89   10.43  4.43
+parakeet-tdt-0.6b-v2        re  20db    1701  9.85    9.05   10.60  4.54
+parakeet-tdt-0.6b-v2     blend   5db    1701 12.72   11.78   13.55  6.66
+parakeet-tdt-0.6b-v2 blend_w10   5db    1701 14.08   13.14   14.99  7.57
+parakeet-tdt-0.6b-v2 blend_w25   5db    1701 13.17   12.23   14.04  6.92
+parakeet-tdt-0.6b-v2 blend_w75   5db    1701 12.64   11.73   13.47  6.58
+parakeet-tdt-0.6b-v2    demucs   5db    1701 15.54   14.54   16.53  8.54
+parakeet-tdt-0.6b-v2       dfn   5db    1701 18.04   16.89   19.22 10.40
+parakeet-tdt-0.6b-v2 dfn_lim12   5db    1701 13.41   12.51   14.31  7.08
+parakeet-tdt-0.6b-v2       raw   5db    1701 12.84   11.91   13.68  6.68
+parakeet-tdt-0.6b-v2        re   5db    1701 14.33   13.41   15.27  7.81
+parakeet-tdt-0.6b-v2     blend clean    1701  9.19    8.43    9.92  4.05
+parakeet-tdt-0.6b-v2    demucs clean    1701  9.32    8.55   10.03  4.10
+parakeet-tdt-0.6b-v2       dfn clean    1701  9.60    8.86   10.34  4.27
+parakeet-tdt-0.6b-v2 dfn_lim12 clean    1701  9.19    8.44    9.90  4.06
+parakeet-tdt-0.6b-v2       raw clean    1701  9.11    8.34    9.83  4.04
+parakeet-tdt-0.6b-v2        re clean    1701  9.11    8.34    9.87  4.07
+               small     blend   0db    1701 26.86   23.33   30.90 16.17
+               small    demucs   0db    1701 39.39   34.56   44.67 23.63
+               small       dfn   0db    1701 40.89   36.80   46.09 27.37
+               small dfn_lim12   0db    1701 27.35   24.25   30.94 15.80
+               small       raw   0db    1701 26.12   23.20   29.87 16.74
+               small        re   0db    1701 29.10   26.41   32.23 18.20
+               small     blend  10db    1701 13.57   12.24   15.23  6.81
+               small    demucs  10db    1701 17.22   15.07   19.90  9.11
+               small       dfn  10db    1701 20.13   17.48   23.52 11.06
+               small dfn_lim12  10db    1701 14.95   13.06   17.16  8.25
+               small       raw  10db    1701 14.54   12.78   16.45  7.84
+               small        re  10db    1701 15.52   13.71   17.51  8.26
+               small     blend  20db    1701 11.59   10.24   13.29  5.53
+               small    demucs  20db    1701 12.17   10.86   13.69  6.06
+               small       dfn  20db    1701 12.02   11.08   13.01  5.75
+               small dfn_lim12  20db    1701 11.04   10.17   11.95  5.09
+               small       raw  20db    1701 11.60   10.29   13.23  5.35
+               small        re  20db    1701 12.22   10.76   14.01  5.98
+               small     blend   5db    1701 18.17   15.88   21.03  9.64
+               small    demucs   5db    1701 22.82   20.82   25.20 13.01
+               small       dfn   5db    1701 25.37   22.60   28.83 15.13
+               small dfn_lim12   5db    1701 18.04   16.14   20.43  9.51
+               small       raw   5db    1701 18.67   15.97   22.16 10.96
+               small        re   5db    1701 21.86   18.68   26.09 11.94
+               small     blend clean    1701 11.24    9.63   13.22  4.92
+               small    demucs clean    1701 12.48   10.06   15.55  5.55
+               small       dfn clean    1701 11.72   10.12   13.68  5.28
+               small dfn_lim12 clean    1701 11.29    9.64   13.31  4.95
+               small       raw clean    1701 11.40    9.75   13.38  5.04
+               small        re clean    1701 10.89    9.65   12.46  4.93
+[04:45:36] wrote /root/memoir/results/wer.csv, wer_by_accent.csv, wer_utts.csv, top_changes.csv
+[04:46:35] wrote /root/memoir/results/wer_ami.csv and wer_ami_utts.csv (120798 scored segments)
+  condition   snr  collar  n_meetings   der  missed  false_alarm  confusion
+      blend  -5db    0.00          16 30.85   20.00         3.47       7.38
+     demucs  -5db    0.00          16 38.46   24.26         2.65      11.55
+        dfn  -5db    0.00          16 45.09   38.45         0.94       5.70
+dfn_embonly  -5db    0.00          16 33.04   18.20         4.60      10.24
+  dfn_lim12  -5db    0.00          16 36.72   27.38         2.33       7.00
+dfn_segonly  -5db    0.00          16 43.92   38.45         0.94       4.53
+         nr  -5db    0.00          16 66.65   38.63         2.86      25.15
+ nr_embonly  -5db    0.00          16 55.81   18.20         4.59      33.02
+ nr_segonly  -5db    0.00          16 48.70   38.63         2.86       7.21
+    nrblend  -5db    0.00          16 32.21   18.76         4.17       9.27
+        raw  -5db    0.00          16 31.78   18.20         4.60       8.98
+      blend   0db    0.00          16 24.24   15.86         3.22       5.16
+  blend_w10   0db    0.00          16 30.93   24.67         1.73       4.53
+  blend_w25   0db    0.00          16 26.54   19.14         2.39       5.01
+  blend_w75   0db    0.00          16 24.67   14.56         3.85       6.26
+     demucs   0db    0.00          16 30.43   20.52         2.40       7.51
+        dfn   0db    0.00          16 37.31   30.84         1.04       5.44
+  dfn_lim12   0db    0.00          16 30.47   23.83         2.05       4.58
+         nr   0db    0.00          16 55.20   28.34         3.20      23.67
+    nrblend   0db    0.00          16 24.30   14.46         4.02       5.82
+        raw   0db    0.00          16 24.14   13.90         4.35       5.90
+      blend  10db    0.00          16 19.72   12.84         2.97       3.91
+     demucs  10db    0.00          16 24.60   17.82         2.28       4.50
+        dfn  10db    0.00          16 31.70   26.56         1.10       4.04
+  dfn_lim12  10db    0.00          16 27.25   22.22         1.70       3.34
+         nr  10db    0.00          16 42.45   19.82         2.98      19.64
+    nrblend  10db    0.00          16 19.77   11.36         3.54       4.87
+        raw  10db    0.00          16 18.74   10.77         3.75       4.22
+      blend   5db    0.00          16 21.81   13.85         3.00       4.95
+  blend_w10   5db    0.00          16 28.86   22.72         1.61       4.53
+  blend_w25   5db    0.00          16 24.42   17.00         2.34       5.09
+  blend_w75   5db    0.00          16 21.76   12.44         3.54       5.78
+     demucs   5db    0.00          16 26.66   18.61         2.34       5.71
+        dfn   5db    0.00          16 33.52   27.87         1.06       4.58
+dfn_embonly   5db    0.00          16 22.46   11.71         3.96       6.79
+  dfn_lim12   5db    0.00          16 29.28   22.58         1.85       4.84
+dfn_segonly   5db    0.00          16 32.58   27.87         1.06       3.64
+         nr   5db    0.00          16 47.58   22.66         3.18      21.74
+ nr_embonly   5db    0.00          16 41.56   11.71         3.96      25.90
+ nr_segonly   5db    0.00          16 31.85   22.66         3.18       6.01
+    nrblend   5db    0.00          16 22.05   12.30         3.74       6.00
+        raw   5db    0.00          16 21.71   11.71         3.96       6.05
+      blend clean    0.00          16 18.39   11.39         2.97       4.03
+     demucs clean    0.00          16 21.53   15.55         2.49       3.49
+        dfn clean    0.00          16 28.78   24.28         1.34       3.16
+dfn_embonly clean    0.00          16 18.07    9.49         3.64       4.94
+  dfn_lim12 clean    0.00          16 27.61   22.06         1.71       3.84
+dfn_segonly clean    0.00          16 29.18   24.28         1.34       3.56
+         nr clean    0.00          16 36.20   17.32         2.65      16.23
+ nr_embonly clean    0.00          16 27.60    9.49         3.64      14.47
+ nr_segonly clean    0.00          16 25.04   17.32         2.65       5.08
+    nrblend clean    0.00          16 17.58   10.25         3.38       3.95
+        raw clean    0.00          16 17.10    9.49         3.64       3.98
+      blend   sdm    0.00          16 21.27   12.85         3.23       5.19
+  blend_w10   sdm    0.00          16 29.64   23.37         1.73       4.53
+  blend_w25   sdm    0.00          16 24.71   17.04         2.43       5.24
+  blend_w75   sdm    0.00          16 20.14   11.68         3.62       4.83
+     demucs   sdm    0.00          16 27.28   19.04         2.52       5.72
+        dfn   sdm    0.00          16 32.70   27.33         1.39       3.99
+dfn_embonly   sdm    0.00          16 23.05   11.12         3.87       8.05
+  dfn_lim12   sdm    0.00          16 28.78   22.86         1.84       4.08
+dfn_segonly   sdm    0.00          16 32.51   27.33         1.39       3.80
+         nr   sdm    0.00          16 54.29   22.82         2.75      28.72
+ nr_embonly   sdm    0.00          16 44.66   11.12         3.87      29.66
+ nr_segonly   sdm    0.00          16 31.19   22.82         2.75       5.63
+    nrblend   sdm    0.00          16 20.37   11.74         3.63       5.00
+        raw   sdm    0.00          16 19.96   11.12         3.87       4.97
+      blend  -5db    0.25          16 23.80   15.49         2.16       6.14
+     demucs  -5db    0.25          16 32.53   19.09         1.94      11.50
+        dfn  -5db    0.25          16 40.04   34.20         0.60       5.24
+dfn_embonly  -5db    0.25          16 26.16   13.98         3.01       9.17
+  dfn_lim12  -5db    0.25          16 30.61   22.91         1.64       6.06
+dfn_segonly  -5db    0.25          16 38.73   34.20         0.60       3.92
+         nr  -5db    0.25          16 63.83   34.15         2.37      27.32
+ nr_embonly  -5db    0.25          16 52.09   13.98         3.01      35.11
+ nr_segonly  -5db    0.25          16 42.99   34.15         2.37       6.48
+    nrblend  -5db    0.25          16 24.85   14.41         2.57       7.88
+        raw  -5db    0.25          16 24.55   13.98         3.01       7.56
+      blend   0db    0.25          16 17.28   11.74         1.80       3.74
+  blend_w10   0db    0.25          16 24.66   20.10         1.08       3.48
+  blend_w25   0db    0.25          16 19.77   14.64         1.37       3.76
+  blend_w75   0db    0.25          16 17.46   10.62         2.21       4.63
+     demucs   0db    0.25          16 23.62   15.42         1.64       6.55
+        dfn   0db    0.25          16 31.89   26.42         0.62       4.84
+  dfn_lim12   0db    0.25          16 24.43   19.68         1.35       3.40
+         nr   0db    0.25          16 51.27   23.57         2.55      25.16
+    nrblend   0db    0.25          16 17.06   10.52         2.30       4.24
+        raw   0db    0.25          16 16.84   10.05         2.56       4.23
+      blend  10db    0.25          16 13.19    9.32         1.51       2.36
+     demucs  10db    0.25          16 17.63   13.22         1.32       3.09
+        dfn  10db    0.25          16 26.15   22.62         0.57       2.96
+  dfn_lim12  10db    0.25          16 21.94   18.83         0.96       2.15
+         nr  10db    0.25          16 37.70   15.28         2.10      20.32
+    nrblend  10db    0.25          16 13.11    8.08         1.85       3.18
+        raw  10db    0.25          16 12.04    7.61         1.94       2.48
+      blend   5db    0.25          16 15.05   10.05         1.57       3.44
+  blend_w10   5db    0.25          16 22.82   18.58         0.91       3.33
+  blend_w25   5db    0.25          16 17.86   12.85         1.27       3.74
+  blend_w75   5db    0.25          16 14.84    8.85         1.88       4.11
+     demucs   5db    0.25          16 19.70   13.79         1.47       4.44
+        dfn   5db    0.25          16 27.89   23.68         0.58       3.64
+dfn_embonly   5db    0.25          16 15.37    8.25         2.12       5.01
+  dfn_lim12   5db    0.25          16 23.60   18.86         1.13       3.60
+dfn_segonly   5db    0.25          16 27.03   23.68         0.58       2.77
+         nr   5db    0.25          16 43.13   17.95         2.40      22.79
+ nr_embonly   5db    0.25          16 36.71    8.25         2.12      26.35
+ nr_segonly   5db    0.25          16 25.26   17.95         2.40       4.91
+    nrblend   5db    0.25          16 15.13    8.74         2.03       4.36
+        raw   5db    0.25          16 14.68    8.25         2.12       4.32
+      blend clean    0.25          16 12.27    8.38         1.44       2.45
+     demucs clean    0.25          16 14.70   11.29         1.30       2.11
+        dfn clean    0.25          16 23.72   21.14         0.66       1.92
+dfn_embonly clean    0.25          16 11.62    6.75         1.82       3.06
+  dfn_lim12 clean    0.25          16 22.69   19.37         0.92       2.40
+dfn_segonly clean    0.25          16 24.16   21.14         0.66       2.36
+         nr clean    0.25          16 31.00   13.13         1.69      16.18
+ nr_embonly clean    0.25          16 21.36    6.75         1.82      12.80
+ nr_segonly clean    0.25          16 18.75   13.13         1.69       3.93
+    nrblend clean    0.25          16 11.37    7.41         1.68       2.28
+        raw clean    0.25          16 10.81    6.75         1.82       2.24
+      blend   sdm    0.25          16 14.73    9.63         1.76       3.34
+  blend_w10   sdm    0.25          16 24.10   20.06         1.03       3.01
+  blend_w25   sdm    0.25          16 18.57   13.72         1.36       3.49
+  blend_w75   sdm    0.25          16 13.53    8.64         1.95       2.94
+     demucs   sdm    0.25          16 20.17   14.59         1.55       4.03
+        dfn   sdm    0.25          16 27.16   23.71         0.86       2.59
+dfn_embonly   sdm    0.25          16 15.96    8.20         2.04       5.71
+  dfn_lim12   sdm    0.25          16 23.33   19.73         1.09       2.51
+dfn_segonly   sdm    0.25          16 27.03   23.71         0.86       2.46
+         nr   sdm    0.25          16 51.34   18.94         2.07      30.33
+ nr_embonly   sdm    0.25          16 40.76    8.20         2.04      30.51
+ nr_segonly   sdm    0.25          16 25.16   18.94         2.07       4.16
+    nrblend   sdm    0.25          16 13.70    8.73         1.95       3.02
+        raw   sdm    0.25          16 13.21    8.20         2.04       2.96
+[05:00:06] wrote /root/memoir/results/der.csv and der_meetings.csv
+condition   snr  collar  n_meetings   der  missed  false_alarm  confusion
+    blend  -5db    0.00          16 40.90   32.60         1.69       6.61
+   demucs  -5db    0.00          16 48.15   33.38         2.12      12.65
+      dfn  -5db    0.00          16 52.10   42.62         0.80       8.68
+dfn_lim12  -5db    0.00          16 48.38   40.16         0.79       7.43
+       nr  -5db    0.00          16 64.61   49.11         1.50      14.00
+  nrblend  -5db    0.00          16 38.85   29.47         2.30       7.07
+      raw  -5db    0.00          16 40.20   28.71         2.44       9.05
+    blend   0db    0.00          16 33.13   27.67         1.85       3.60
+blend_w10   0db    0.00          16 40.78   33.69         0.91       6.18
+blend_w25   0db    0.00          16 37.77   31.51         1.23       5.02
+blend_w75   0db    0.00          16 32.95   25.82         2.17       4.97
+   demucs   0db    0.00          16 42.83   30.04         1.59      11.20
+      dfn   0db    0.00          16 44.40   34.32         1.01       9.07
+dfn_lim12   0db    0.00          16 42.90   35.46         0.68       6.76
+       nr   0db    0.00          16 57.73   41.19         1.70      14.83
+  nrblend   0db    0.00          16 33.00   25.72         2.45       4.83
+      raw   0db    0.00          16 33.42   25.29         2.73       5.40
+    blend  10db    0.00          16 27.25   22.98         2.04       2.23
+   demucs  10db    0.00          16 33.32   26.73         1.54       5.05
+      dfn  10db    0.00          16 35.49   29.40         1.01       5.08
+dfn_lim12  10db    0.00          16 36.26   30.43         0.82       5.01
+       nr  10db    0.00          16 44.24   30.74         1.20      12.29
+  nrblend  10db    0.00          16 25.47   20.72         2.72       2.03
+      raw  10db    0.00          16 26.35   20.63         2.77       2.95
+    blend   5db    0.00          16 30.22   24.89         1.90       3.43
+blend_w10   5db    0.00          16 36.91   30.29         0.99       5.62
+blend_w25   5db    0.00          16 32.91   27.83         1.31       3.77
+blend_w75   5db    0.00          16 30.15   23.41         2.34       4.40
+   demucs   5db    0.00          16 37.24   27.84         1.48       7.91
+      dfn   5db    0.00          16 40.62   30.84         1.00       8.78
+dfn_lim12   5db    0.00          16 39.80   32.84         0.74       6.22
+       nr   5db    0.00          16 49.75   33.36         1.34      15.05
+  nrblend   5db    0.00          16 27.91   22.43         2.42       3.06
+      raw   5db    0.00          16 29.40   22.66         2.76       3.98
+    blend clean    0.00          16 27.04   21.42         2.32       3.29
+   demucs clean    0.00          16 28.24   23.80         1.70       2.74
+      dfn clean    0.00          16 30.83   27.34         1.00       2.49
+dfn_lim12 clean    0.00          16 30.46   26.66         1.08       2.71
+       nr clean    0.00          16 38.84   27.01         1.39      10.44
+  nrblend clean    0.00          16 25.73   19.97         3.05       2.72
+      raw clean    0.00          16 25.52   19.68         3.11       2.73
+    blend   sdm    0.00          16 31.52   20.44         3.66       7.42
+blend_w10   sdm    0.00          16 36.35   25.26         2.00       9.08
+blend_w25   sdm    0.00          16 33.52   22.43         2.72       8.38
+blend_w75   sdm    0.00          16 31.08   19.57         4.21       7.30
+   demucs   sdm    0.00          16 40.08   25.92         2.29      11.86
+      dfn   sdm    0.00          16 41.30   28.53         1.37      11.40
+dfn_lim12   sdm    0.00          16 41.57   30.48         1.20       9.88
+       nr   sdm    0.00          16 52.44   30.94         2.34      19.16
+  nrblend   sdm    0.00          16 32.72   19.44         4.47       8.82
+      raw   sdm    0.00          16 31.45   18.94         4.58       7.93
+    blend  -5db    0.25          16 35.82   28.04         0.90       6.89
+   demucs  -5db    0.25          16 43.82   28.84         1.62      13.36
+      dfn  -5db    0.25          16 47.53   37.96         0.40       9.17
+dfn_lim12  -5db    0.25          16 43.92   35.60         0.49       7.83
+       nr  -5db    0.25          16 61.50   44.86         1.19      15.45
+  nrblend  -5db    0.25          16 33.27   24.88         1.25       7.13
+      raw  -5db    0.25          16 35.07   24.23         1.37       9.47
+    blend   0db    0.25          16 27.96   23.56         1.02       3.38
+blend_w10   0db    0.25          16 35.93   29.09         0.49       6.35
+blend_w25   0db    0.25          16 32.86   27.18         0.66       5.03
+blend_w75   0db    0.25          16 27.91   21.90         1.13       4.88
+   demucs   0db    0.25          16 38.27   25.67         0.96      11.65
+      dfn   0db    0.25          16 39.60   29.39         0.50       9.71
+dfn_lim12   0db    0.25          16 38.43   31.05         0.36       7.02
+       nr   0db    0.25          16 54.19   36.58         1.26      16.36
+  nrblend   0db    0.25          16 27.77   21.82         1.36       4.59
+      raw   0db    0.25          16 28.25   21.45         1.59       5.22
+    blend  10db    0.25          16 22.71   19.88         1.07       1.76
+   demucs  10db    0.25          16 28.48   22.99         0.71       4.78
+      dfn  10db    0.25          16 30.33   24.99         0.36       4.99
+dfn_lim12  10db    0.25          16 32.05   26.76         0.39       4.89
+       nr  10db    0.25          16 39.63   25.88         0.57      13.18
+  nrblend  10db    0.25          16 20.81   17.93         1.40       1.49
+      raw  10db    0.25          16 21.80   17.84         1.41       2.55
+    blend   5db    0.25          16 25.44   21.30         1.02       3.13
+blend_w10   5db    0.25          16 32.23   26.08         0.50       5.64
+blend_w25   5db    0.25          16 28.16   23.99         0.67       3.51
+blend_w75   5db    0.25          16 25.35   20.00         1.25       4.11
+   demucs   5db    0.25          16 32.59   23.80         0.74       8.06
+      dfn   5db    0.25          16 35.89   26.19         0.38       9.32
+dfn_lim12   5db    0.25          16 35.39   28.72         0.38       6.30
+       nr   5db    0.25          16 45.53   28.37         0.76      16.40
+  nrblend   5db    0.25          16 22.98   19.12         1.21       2.65
+      raw   5db    0.25          16 24.71   19.55         1.48       3.68
+    blend clean    0.25          16 23.20   19.22         1.09       2.89
+   demucs clean    0.25          16 23.75   20.73         0.64       2.38
+      dfn clean    0.25          16 26.39   23.82         0.30       2.27
+dfn_lim12 clean    0.25          16 26.78   23.83         0.36       2.59
+       nr clean    0.25          16 35.00   23.09         0.65      11.26
+  nrblend clean    0.25          16 22.01   18.09         1.65       2.27
+      raw clean    0.25          16 21.90   17.95         1.60       2.36
+    blend   sdm    0.25          16 27.69   18.21         2.30       7.18
+blend_w10   sdm    0.25          16 32.29   22.02         1.13       9.15
+blend_w25   sdm    0.25          16 29.69   19.73         1.61       8.34
+blend_w75   sdm    0.25          16 26.98   17.52         2.66       6.81
+   demucs   sdm    0.25          16 35.86   22.39         1.39      12.08
+      dfn   sdm    0.25          16 36.89   24.35         0.68      11.85
+dfn_lim12   sdm    0.25          16 38.17   27.08         0.77      10.32
+       nr   sdm    0.25          16 48.90   26.70         1.85      20.34
+  nrblend   sdm    0.25          16 28.99   17.39         2.86       8.74
+      raw   sdm    0.25          16 27.42   16.97         2.88       7.57
+[05:12:37] wrote /root/memoir/results/der_sortformer.csv and der_sortformer_meetings.csv
+coverage: 274 cells expected, 274 complete, 0 missing, 0 incomplete
+== 2026-11-18 05:12:38 DONE

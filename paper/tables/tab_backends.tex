@@ -1,0 +1,17 @@
+\begin{table}[H]
+  \caption{\CAPTION{tab:backends}}
+  \label{tab:backends}
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.35cm}l>{\raggedright\arraybackslash}p{3.15cm}@{}}
+    \toprule
+    System & Type & Setting \\
+    \midrule
+    Whisper large-v3, turbo, small~\cite{radford2023whisper} & ASR, enc.--dec. & faster-whisper~\cite{faster-whisper} 1.2.1; beam 5, temp.\ 0, no VAD \\
+    Parakeet-TDT 0.6B v2~\cite{xu2023tdt,rekesh2023fastconformer} & ASR, transducer & NeMo 3.0.0; greedy \\
+    pyannote (community-1)~\cite{bredin2023pyannote,plaquet2023powerset} & SD, modular & pyannote.audio 4.0.7 \\
+    Sortformer v2~\cite{park2025sortformer,medennikov2025streaming} & SD, end-to-end & streaming, 30.4\,s chunks \\
+    \bottomrule
+  \end{tabular}
+\end{table}

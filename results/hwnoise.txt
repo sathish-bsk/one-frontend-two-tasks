@@ -1,0 +1,9 @@
+dup check done
+Svarah 0 dB raw  large-v3               old 14.56  new(4080S) 14.61  diff +0.04
+Svarah 0 dB raw  large-v3-turbo         old 19.23  new(4080S) 19.16  diff -0.07
+Svarah 0 dB raw  small                  old 26.12  new(4080S) 26.11  diff -0.02
+Svarah 0 dB raw  parakeet-tdt-0.6b-v2   old 16.94  new(4080S) 16.95  diff +0.01
+AMI far-field raw large-v3               old 33.84  new(4080S) 33.74  diff -0.11
+AMI far-field raw parakeet-tdt-0.6b-v2   old 27.76  new(4080S) 27.76  diff -0.00
+AMI far-field raw rttm                   DER old 19.96  new(4080S) 19.96  diff +0.00
+AMI far-field raw rttm_sortformer        DER old 31.45  new(4080S) 31.01  diff -0.45

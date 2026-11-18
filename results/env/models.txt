@@ -1,0 +1,17 @@
+# Model revisions used on the GPU run (Vast, 13-14 Nov 2026)
+# Hugging Face snapshots (repo  commit):
+ResembleAI/resemble-enhance  4e3510ce4a8391159f665903544c5150bee7b2cb
+Systran/faster-whisper-large-v3  edaa852ec7e145841d8ffdb056a99866b5f0a478
+Systran/faster-whisper-small  536b0662742c02347bc0e980a01041f333bce120
+mobiuslabsgmbh/faster-whisper-large-v3-turbo  0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf
+nvidia/diar_streaming_sortformer_4spk-v2  84edd514b8ef68004c10086918cd62f2148cbd59
+nvidia/parakeet-tdt-0.6b-v2  ae9ad07059c7c739ffaf932226a8fe64ae2620b0
+pyannote/speaker-diarization-community-1  3533c8cf8e369892e6b79ff1bf80f7b0286a54ee
+# Other checkpoints (sha256  file):
+a7761ff99a7d5bb69c16a61b3089469805cf3afd82e128103f0f77e79dfead5f  dns64-a7761ff99a7d5bb6.th
+269fbebdb513aa23cddfbb593542ecc540284a91849ac50516870e1ac78f6edd  models/dnsmos/sig_bak_ovr.onnx
+23b92884f63ccf54bb026014604625ab231657b6480df65db4095c4c171e6003  DeepFilterNet/DeepFilterNet3/checkpoints/model_120.ckpt.best
+415eb925d44990d938fb739f514aa3662c1ec0ea836cff044fa1291b82cb4290  DeepFilterNet/DeepFilterNet3/config.ini
+e94feba66d92ac2e0a3b566cfb96ae500783968219fa4c378e10bd4cdba53fa3  DeepFilterNet/DeepFilterNet3/enhance.log
+# GPU driver
+NVIDIA GeForce RTX 4080, 595.99.02

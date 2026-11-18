@@ -1,0 +1,30 @@
+% !TEX root = ../main.tex
+\section{Introduction}
+\label{sec:intro}
+Meeting-transcription systems often place speech enhancement before both automatic speech recognition (ASR) and
+diarization, since audio that sounds clearer seems obviously better. This question arose
+while building a meeting-transcription system that uses Whisper and pyannote: does one
+enhancement front-end help both ASR and diarization?
+
+Three gaps motivate this study. First, studies of enhancement before ASR are
+ASR-only~\cite{iwamoto2022artifacts,huo2026where,deoliveira2026toogood,chondhekar2025denoising},
+and do not report what the same enhancers do to diarization; the one diarization study
+found that denoising raised speaker confusion~\cite{khan2025classroom}. Second, they mostly
+use native English recordings, while accented speech is less explored~\cite{javed2023svarah}.
+Third, no study shows in which stage of diarization enhancement causes the damage.
+
+We address these gaps with a controlled experiment. First, we gave the output of five
+enhancers (DeepFilterNet3 (DFN3), its gentler 12\,dB variant, Resemble-Enhance (RE), Demucs and
+spectral gating (SG)), and blends of raw and enhanced audio, to two ASR models (Whisper and Parakeet)
+and two diarization models (pyannote and Sortformer). Enhancement made both tasks worse in
+noisy conditions, and diarization was hurt much more, even on clean audio. Second, we tested
+ASR on Indian-accented English (Svarah) at several noise levels, and diarization on AMI
+meetings, including a far-field microphone with real room noise; enhancement damaged both
+tasks on this data too. Third, by giving enhanced audio to only one stage of pyannote at a
+time, we found that DFN3 damages segmentation, so the model starts missing speech,
+while spectral gating also damages the speaker embeddings; Sortformer cannot be split this
+way but shows the same error pattern. Fourth, with at least 50\% raw audio in the blend,
+almost all the damage is removed, but the blend never meaningfully beats raw audio. Audio
+sounds better after enhancement while recognition gets worse, and only the signal-to-artefact ratio (SAR), which measures
+the distortion added by enhancement, ranks the front-ends in the same order as the word error rate (WER).
+

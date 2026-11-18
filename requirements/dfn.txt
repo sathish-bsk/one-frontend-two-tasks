@@ -1,0 +1,9 @@
+# DeepFilterNet3 env. Python 3.11 (no newer wheels). torch/torchaudio 2.8.0 installed first.
+# DeepFilterNet breaks on torch>=2.9 (torchaudio.backend removed, issue #662).
+numpy<2
+deepfilternet==0.5.6
+soundfile
+soxr
+pandas
+pyyaml
+tqdm

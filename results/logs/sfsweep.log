@@ -1,0 +1,1498 @@
+[14:29:22] raw vs dfn lag over 16 files: median +0 samples, range [0, 0] -> /root/memoir/results/blend_lag_ami.csv
+[14:30:23] blend_w25 (raw weight 0.25): wrote 32 files
+[14:30:35] raw vs dfn lag over 16 files: median +0 samples, range [0, 0] -> /root/memoir/results/blend_lag_ami.csv
+[14:31:08] blend_w75 (raw weight 0.75): wrote 32 files
+REBUILD CHECK blend_w25/sdm EN2002a.rttm: RTTM identical
+OneLogger: Setting error_handling_strategy to DISABLE_QUIETLY_AND_REPORT_METRIC_ERROR for rank (rank=0) with OneLogger disabled. To override: explicitly set error_handling_strategy parameter.
+No exporters were provided. This means that no telemetry data will be collected.
+[NeMo W 2026-11-14 14:31:47 modelPT:175] If you intend to do training or fine-tuning, please call the ModelPT.setup_training_data() method and provide a valid configuration file to setup the train data loader.
+    Train config : 
+    manifest_filepath: null
+    sample_rate: 16000
+    num_spks: 4
+    session_len_sec: 90
+    soft_label_thres: 0.5
+    soft_targets: false
+    labels: null
+    batch_size: 4
+    shuffle: true
+    num_workers: 18
+    validation_mode: false
+    use_lhotse: false
+    use_bucketing: false
+    pin_memory: true
+    window_stride: 0.01
+    subsampling_factor: 8
+    
+[NeMo W 2026-11-14 14:31:47 modelPT:182] If you intend to do validation, please call the ModelPT.setup_validation_data() or ModelPT.setup_multiple_validation_data() method and provide a valid configuration file to setup the validation data loader(s). 
+    Validation config : 
+    manifest_filepath: null
+    is_tarred: false
+    tarred_audio_filepaths: null
+    sample_rate: 16000
+    num_spks: 4
+    session_len_sec: 90
+    soft_label_thres: 0.5
+    soft_targets: false
+    labels: null
+    batch_size: 4
+    shuffle: false
+    num_workers: 18
+    validation_mode: true
+    use_lhotse: false
+    use_bucketing: false
+    drop_last: false
+    pin_memory: true
+    window_stride: 0.01
+    subsampling_factor: 8
+    
+[NeMo W 2026-11-14 14:31:47 modelPT:189] Please call the ModelPT.setup_test_data() or ModelPT.setup_multiple_test_data() method and provide a valid configuration file to setup the test data loader(s).
+    Test config : 
+    manifest_filepath: null
+    is_tarred: false
+    tarred_audio_filepaths: null
+    sample_rate: 16000
+    num_spks: 4
+    session_len_sec: 90
+    soft_label_thres: 0.5
+    soft_targets: false
+    labels: null
+    batch_size: 4
+    shuffle: false
+    seq_eval_mode: true
+    num_workers: 18
+    validation_mode: true
+    use_lhotse: false
+    use_bucketing: false
+    drop_last: false
+    pin_memory: true
+    window_stride: 0.01
+    subsampling_factor: 8
+    
+[NeMo I 2026-11-14 14:31:48 save_restore_connector:287] Model SortformerEncLabelModel was successfully restored from /root/.cache/huggingface/hub/models--nvidia--diar_streaming_sortformer_4spk-v2/snapshots/84edd514b8ef68004c10086918cd62f2148cbd59/diar_streaming_sortformer_4spk-v2.nemo.
+[NeMo W 2026-11-14 14:31:48 sortformer_modules:179] spkcache_update_period (300) is less than chunk_len (340). The effective update period will be 340.
+[14:31:48] nvidia/diar_streaming_sortformer_4spk-v2 loaded on cuda (very-high-latency streaming config)
+[NeMo I 2026-11-14 14:31:49 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:31:49 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/79 [00:00<?, ?it/s][A
+Streaming Steps:   1%|▏         | 1/79 [00:00<00:16,  4.87it/s][A
+Streaming Steps:   8%|▊         | 6/79 [00:00<00:03, 22.24it/s][A
+Streaming Steps:  14%|█▍        | 11/79 [00:00<00:02, 31.22it/s][A
+Streaming Steps:  20%|██        | 16/79 [00:00<00:01, 36.43it/s][A
+Streaming Steps:  27%|██▋       | 21/79 [00:00<00:01, 39.68it/s][A
+Streaming Steps:  33%|███▎      | 26/79 [00:00<00:01, 41.76it/s][A
+Streaming Steps:  39%|███▉      | 31/79 [00:00<00:01, 43.11it/s][A
+Streaming Steps:  46%|████▌     | 36/79 [00:00<00:00, 44.04it/s][A
+Streaming Steps:  52%|█████▏    | 41/79 [00:01<00:00, 44.66it/s][A
+Streaming Steps:  58%|█████▊    | 46/79 [00:01<00:00, 45.12it/s][A
+Streaming Steps:  65%|██████▍   | 51/79 [00:01<00:00, 45.42it/s][A
+Streaming Steps:  71%|███████   | 56/79 [00:01<00:00, 45.65it/s][A
+Streaming Steps:  77%|███████▋  | 61/79 [00:01<00:00, 45.78it/s][A
+Streaming Steps:  84%|████████▎ | 66/79 [00:01<00:00, 45.90it/s][A
+Streaming Steps:  90%|████████▉ | 71/79 [00:01<00:00, 46.00it/s][A
+Streaming Steps:  96%|█████████▌| 76/79 [00:01<00:00, 46.06it/s][AStreaming Steps: 100%|██████████| 79/79 [00:01<00:00, 41.52it/s]
+Diarizing: 1it [00:05,  5.78s/it]Diarizing: 1it [00:05,  5.78s/it]
+[14:31:55] blend_w25/5db/EN2002a: 4 speakers, 1384 segments
+[NeMo I 2026-11-14 14:31:56 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:31:56 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/66 [00:00<?, ?it/s][A
+Streaming Steps:   8%|▊         | 5/66 [00:00<00:01, 44.99it/s][A
+Streaming Steps:  15%|█▌        | 10/66 [00:00<00:01, 45.37it/s][A
+Streaming Steps:  23%|██▎       | 15/66 [00:00<00:01, 45.15it/s][A
+Streaming Steps:  30%|███       | 20/66 [00:00<00:01, 45.41it/s][A
+Streaming Steps:  38%|███▊      | 25/66 [00:00<00:00, 45.63it/s][A
+Streaming Steps:  45%|████▌     | 30/66 [00:00<00:00, 45.11it/s][A
+Streaming Steps:  53%|█████▎    | 35/66 [00:00<00:00, 45.34it/s][A
+Streaming Steps:  61%|██████    | 40/66 [00:00<00:00, 45.58it/s][A
+Streaming Steps:  68%|██████▊   | 45/66 [00:00<00:00, 45.74it/s][A
+Streaming Steps:  76%|███████▌  | 50/66 [00:01<00:00, 45.86it/s][A
+Streaming Steps:  83%|████████▎ | 55/66 [00:01<00:00, 45.92it/s][A
+Streaming Steps:  91%|█████████ | 60/66 [00:01<00:00, 46.00it/s][A
+Streaming Steps:  98%|█████████▊| 65/66 [00:01<00:00, 46.02it/s][AStreaming Steps: 100%|██████████| 66/66 [00:01<00:00, 45.62it/s]
+Diarizing: 1it [00:03,  3.79s/it]Diarizing: 1it [00:03,  3.79s/it]
+[14:32:00] blend_w25/5db/EN2002b: 4 speakers, 1008 segments
+[NeMo I 2026-11-14 14:32:02 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:32:02 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/110 [00:00<?, ?it/s][A
+Streaming Steps:   5%|▍         | 5/110 [00:00<00:02, 45.08it/s][A
+Streaming Steps:   9%|▉         | 10/110 [00:00<00:02, 45.65it/s][A
+Streaming Steps:  14%|█▎        | 15/110 [00:00<00:02, 45.96it/s][A
+Streaming Steps:  18%|█▊        | 20/110 [00:00<00:01, 46.11it/s][A
+Streaming Steps:  23%|██▎       | 25/110 [00:00<00:01, 46.17it/s][A
+Streaming Steps:  27%|██▋       | 30/110 [00:00<00:01, 46.16it/s][A
+Streaming Steps:  32%|███▏      | 35/110 [00:00<00:01, 46.22it/s][A
+Streaming Steps:  36%|███▋      | 40/110 [00:00<00:01, 46.20it/s][A
+Streaming Steps:  41%|████      | 45/110 [00:00<00:01, 46.23it/s][A
+Streaming Steps:  45%|████▌     | 50/110 [00:01<00:01, 46.26it/s][A
+Streaming Steps:  50%|█████     | 55/110 [00:01<00:01, 46.29it/s][A
+Streaming Steps:  55%|█████▍    | 60/110 [00:01<00:01, 46.22it/s][A
+Streaming Steps:  59%|█████▉    | 65/110 [00:01<00:00, 46.02it/s][A
+Streaming Steps:  64%|██████▎   | 70/110 [00:01<00:00, 45.62it/s][A
+Streaming Steps:  68%|██████▊   | 75/110 [00:01<00:00, 45.80it/s][A
+Streaming Steps:  73%|███████▎  | 80/110 [00:01<00:00, 45.94it/s][A
+Streaming Steps:  77%|███████▋  | 85/110 [00:01<00:00, 46.05it/s][A
+Streaming Steps:  82%|████████▏ | 90/110 [00:01<00:00, 46.18it/s][A
+Streaming Steps:  86%|████████▋ | 95/110 [00:02<00:00, 46.24it/s][A
+Streaming Steps:  91%|█████████ | 100/110 [00:02<00:00, 46.29it/s][A
+Streaming Steps:  95%|█████████▌| 105/110 [00:02<00:00, 46.29it/s][A
+Streaming Steps: 100%|██████████| 110/110 [00:02<00:00, 46.07it/s][AStreaming Steps: 100%|██████████| 110/110 [00:02<00:00, 46.08it/s]
+Diarizing: 1it [00:06,  6.22s/it]Diarizing: 1it [00:06,  6.22s/it]
+[14:32:09] blend_w25/5db/EN2002c: 4 speakers, 1336 segments
+[NeMo I 2026-11-14 14:32:10 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:32:10 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/82 [00:00<?, ?it/s][A
+Streaming Steps:   6%|▌         | 5/82 [00:00<00:01, 45.06it/s][A
+Streaming Steps:  12%|█▏        | 10/82 [00:00<00:01, 45.63it/s][A
+Streaming Steps:  18%|█▊        | 15/82 [00:00<00:01, 45.90it/s][A
+Streaming Steps:  24%|██▍       | 20/82 [00:00<00:01, 45.99it/s][A
+Streaming Steps:  30%|███       | 25/82 [00:00<00:01, 46.12it/s][A
+Streaming Steps:  37%|███▋      | 30/82 [00:00<00:01, 46.17it/s][A
+Streaming Steps:  43%|████▎     | 35/82 [00:00<00:01, 46.13it/s][A
+Streaming Steps:  49%|████▉     | 40/82 [00:00<00:00, 45.74it/s][A
+Streaming Steps:  55%|█████▍    | 45/82 [00:00<00:00, 45.81it/s][A
+Streaming Steps:  61%|██████    | 50/82 [00:01<00:00, 45.88it/s][A
+Streaming Steps:  67%|██████▋   | 55/82 [00:01<00:00, 45.86it/s][A
+Streaming Steps:  73%|███████▎  | 60/82 [00:01<00:00, 45.93it/s][A
+Streaming Steps:  79%|███████▉  | 65/82 [00:01<00:00, 46.07it/s][A
+Streaming Steps:  85%|████████▌ | 70/82 [00:01<00:00, 46.13it/s][A
+Streaming Steps:  91%|█████████▏| 75/82 [00:01<00:00, 46.16it/s][A
+Streaming Steps:  98%|█████████▊| 80/82 [00:01<00:00, 46.20it/s][AStreaming Steps: 100%|██████████| 82/82 [00:01<00:00, 45.96it/s]
+Diarizing: 1it [00:04,  4.66s/it]Diarizing: 1it [00:04,  4.66s/it]
+[14:32:14] blend_w25/5db/EN2002d: 4 speakers, 1222 segments
+[NeMo I 2026-11-14 14:32:15 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:32:15 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/39 [00:00<?, ?it/s][A
+Streaming Steps:  13%|█▎        | 5/39 [00:00<00:00, 45.03it/s][A
+Streaming Steps:  26%|██▌       | 10/39 [00:00<00:00, 45.66it/s][A
+Streaming Steps:  38%|███▊      | 15/39 [00:00<00:00, 45.88it/s][A
+Streaming Steps:  51%|█████▏    | 20/39 [00:00<00:00, 46.01it/s][A
+Streaming Steps:  64%|██████▍   | 25/39 [00:00<00:00, 45.97it/s][A
+Streaming Steps:  77%|███████▋  | 30/39 [00:00<00:00, 46.06it/s][A
+Streaming Steps:  90%|████████▉ | 35/39 [00:00<00:00, 46.03it/s][AStreaming Steps: 100%|██████████| 39/39 [00:00<00:00, 45.86it/s]
+Diarizing: 1it [00:02,  2.22s/it]Diarizing: 1it [00:02,  2.22s/it]
+[14:32:17] blend_w25/5db/ES2004a: 3 speakers, 266 segments
+[NeMo I 2026-11-14 14:32:18 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:32:18 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/87 [00:00<?, ?it/s][A
+Streaming Steps:   6%|▌         | 5/87 [00:00<00:01, 44.93it/s][A
+Streaming Steps:  11%|█▏        | 10/87 [00:00<00:01, 45.61it/s][A
+Streaming Steps:  17%|█▋        | 15/87 [00:00<00:01, 45.87it/s][A
+Streaming Steps:  23%|██▎       | 20/87 [00:00<00:01, 45.99it/s][A
+Streaming Steps:  29%|██▊       | 25/87 [00:00<00:01, 46.06it/s][A
+Streaming Steps:  34%|███▍      | 30/87 [00:00<00:01, 46.11it/s][A
+Streaming Steps:  40%|████      | 35/87 [00:00<00:01, 46.11it/s][A
+Streaming Steps:  46%|████▌     | 40/87 [00:00<00:01, 46.15it/s][A
+Streaming Steps:  52%|█████▏    | 45/87 [00:00<00:00, 46.16it/s][A
+Streaming Steps:  57%|█████▋    | 50/87 [00:01<00:00, 46.13it/s][A
+Streaming Steps:  63%|██████▎   | 55/87 [00:01<00:00, 46.13it/s][A
+Streaming Steps:  69%|██████▉   | 60/87 [00:01<00:00, 46.15it/s][A
+Streaming Steps:  75%|███████▍  | 65/87 [00:01<00:00, 46.18it/s][A
+Streaming Steps:  80%|████████  | 70/87 [00:01<00:00, 46.21it/s][A
+Streaming Steps:  86%|████████▌ | 75/87 [00:01<00:00, 46.21it/s][A
+Streaming Steps:  92%|█████████▏| 80/87 [00:01<00:00, 45.66it/s][A
+Streaming Steps:  98%|█████████▊| 85/87 [00:01<00:00, 45.59it/s][AStreaming Steps: 100%|██████████| 87/87 [00:01<00:00, 45.91it/s]
+Diarizing: 1it [00:04,  4.94s/it]Diarizing: 1it [00:04,  4.94s/it]
+[14:32:23] blend_w25/5db/ES2004b: 4 speakers, 770 segments
+[NeMo I 2026-11-14 14:32:24 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:32:24 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/86 [00:00<?, ?it/s][A
+Streaming Steps:   6%|▌         | 5/86 [00:00<00:01, 44.99it/s][A
+Streaming Steps:  12%|█▏        | 10/86 [00:00<00:01, 45.64it/s][A
+Streaming Steps:  17%|█▋        | 15/86 [00:00<00:01, 46.01it/s][A
+Streaming Steps:  23%|██▎       | 20/86 [00:00<00:01, 46.29it/s][A
+Streaming Steps:  29%|██▉       | 25/86 [00:00<00:01, 46.47it/s][A
+Streaming Steps:  35%|███▍      | 30/86 [00:00<00:01, 46.57it/s][A
+Streaming Steps:  41%|████      | 35/86 [00:00<00:01, 46.60it/s][A
+Streaming Steps:  47%|████▋     | 40/86 [00:00<00:00, 46.65it/s][A
+Streaming Steps:  52%|█████▏    | 45/86 [00:00<00:00, 46.69it/s][A
+Streaming Steps:  58%|█████▊    | 50/86 [00:01<00:00, 46.70it/s][A
+Streaming Steps:  64%|██████▍   | 55/86 [00:01<00:00, 46.70it/s][A
+Streaming Steps:  70%|██████▉   | 60/86 [00:01<00:00, 46.70it/s][A
+Streaming Steps:  76%|███████▌  | 65/86 [00:01<00:00, 46.71it/s][A
+Streaming Steps:  81%|████████▏ | 70/86 [00:01<00:00, 46.73it/s][A
+Streaming Steps:  87%|████████▋ | 75/86 [00:01<00:00, 46.75it/s][A
+Streaming Steps:  93%|█████████▎| 80/86 [00:01<00:00, 46.74it/s][A
+Streaming Steps:  99%|█████████▉| 85/86 [00:01<00:00, 46.72it/s][AStreaming Steps: 100%|██████████| 86/86 [00:01<00:00, 46.53it/s]
+Diarizing: 1it [00:04,  4.92s/it]Diarizing: 1it [00:04,  4.92s/it]
+[14:32:29] blend_w25/5db/ES2004c: 4 speakers, 802 segments
+[NeMo I 2026-11-14 14:32:30 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:32:30 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/82 [00:00<?, ?it/s][A
+Streaming Steps:   6%|▌         | 5/82 [00:00<00:01, 44.95it/s][A
+Streaming Steps:  12%|█▏        | 10/82 [00:00<00:01, 45.69it/s][A
+Streaming Steps:  18%|█▊        | 15/82 [00:00<00:01, 45.91it/s][A
+Streaming Steps:  24%|██▍       | 20/82 [00:00<00:01, 46.02it/s][A
+Streaming Steps:  30%|███       | 25/82 [00:00<00:01, 46.09it/s][A
+Streaming Steps:  37%|███▋      | 30/82 [00:00<00:01, 46.11it/s][A
+Streaming Steps:  43%|████▎     | 35/82 [00:00<00:01, 46.16it/s][A
+Streaming Steps:  49%|████▉     | 40/82 [00:00<00:00, 46.15it/s][A
+Streaming Steps:  55%|█████▍    | 45/82 [00:00<00:00, 46.20it/s][A
+Streaming Steps:  61%|██████    | 50/82 [00:01<00:00, 46.17it/s][A
+Streaming Steps:  67%|██████▋   | 55/82 [00:01<00:00, 46.19it/s][A
+Streaming Steps:  73%|███████▎  | 60/82 [00:01<00:00, 45.61it/s][A
+Streaming Steps:  79%|███████▉  | 65/82 [00:01<00:00, 45.69it/s][A
+Streaming Steps:  85%|████████▌ | 70/82 [00:01<00:00, 45.87it/s][A
+Streaming Steps:  91%|█████████▏| 75/82 [00:01<00:00, 46.00it/s][A
+Streaming Steps:  98%|█████████▊| 80/82 [00:01<00:00, 46.08it/s][AStreaming Steps: 100%|██████████| 82/82 [00:01<00:00, 45.95it/s]
+Diarizing: 1it [00:04,  4.69s/it]Diarizing: 1it [00:04,  4.70s/it]
+[14:32:35] blend_w25/5db/ES2004d: 4 speakers, 1036 segments
+[NeMo I 2026-11-14 14:32:35 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:32:35 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/31 [00:00<?, ?it/s][A
+Streaming Steps:  16%|█▌        | 5/31 [00:00<00:00, 44.99it/s][A
+Streaming Steps:  32%|███▏      | 10/31 [00:00<00:00, 45.71it/s][A
+Streaming Steps:  48%|████▊     | 15/31 [00:00<00:00, 45.97it/s][A
+Streaming Steps:  65%|██████▍   | 20/31 [00:00<00:00, 46.07it/s][A
+Streaming Steps:  81%|████████  | 25/31 [00:00<00:00, 46.12it/s][A
+Streaming Steps:  97%|█████████▋| 30/31 [00:00<00:00, 46.18it/s][AStreaming Steps: 100%|██████████| 31/31 [00:00<00:00, 45.89it/s]
+Diarizing: 1it [00:01,  1.80s/it]Diarizing: 1it [00:01,  1.80s/it]
+[14:32:37] blend_w25/5db/IS1009a: 4 speakers, 328 segments
+[NeMo I 2026-11-14 14:32:38 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:32:38 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/76 [00:00<?, ?it/s][A
+Streaming Steps:   7%|▋         | 5/76 [00:00<00:01, 44.90it/s][A
+Streaming Steps:  13%|█▎        | 10/76 [00:00<00:01, 45.64it/s][A
+Streaming Steps:  20%|█▉        | 15/76 [00:00<00:01, 45.95it/s][A
+Streaming Steps:  26%|██▋       | 20/76 [00:00<00:01, 46.10it/s][A
+Streaming Steps:  33%|███▎      | 25/76 [00:00<00:01, 46.18it/s][A
+Streaming Steps:  39%|███▉      | 30/76 [00:00<00:00, 46.25it/s][A
+Streaming Steps:  46%|████▌     | 35/76 [00:00<00:00, 46.33it/s][A
+Streaming Steps:  53%|█████▎    | 40/76 [00:00<00:00, 46.35it/s][A
+Streaming Steps:  59%|█████▉    | 45/76 [00:00<00:00, 46.36it/s][A
+Streaming Steps:  66%|██████▌   | 50/76 [00:01<00:00, 46.30it/s][A
+Streaming Steps:  72%|███████▏  | 55/76 [00:01<00:00, 46.29it/s][A
+Streaming Steps:  79%|███████▉  | 60/76 [00:01<00:00, 46.31it/s][A
+Streaming Steps:  86%|████████▌ | 65/76 [00:01<00:00, 46.30it/s][A
+Streaming Steps:  92%|█████████▏| 70/76 [00:01<00:00, 46.27it/s][A
+Streaming Steps:  99%|█████████▊| 75/76 [00:01<00:00, 46.31it/s][AStreaming Steps: 100%|██████████| 76/76 [00:01<00:00, 46.16it/s]
+Diarizing: 1it [00:04,  4.33s/it]Diarizing: 1it [00:04,  4.33s/it]
+[14:32:42] blend_w25/5db/IS1009b: 4 speakers, 486 segments
+[NeMo I 2026-11-14 14:32:43 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:32:43 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/67 [00:00<?, ?it/s][A
+Streaming Steps:   7%|▋         | 5/67 [00:00<00:01, 45.12it/s][A
+Streaming Steps:  15%|█▍        | 10/67 [00:00<00:01, 46.08it/s][A
+Streaming Steps:  22%|██▏       | 15/67 [00:00<00:01, 46.38it/s][A
+Streaming Steps:  30%|██▉       | 20/67 [00:00<00:01, 46.56it/s][A
+Streaming Steps:  37%|███▋      | 25/67 [00:00<00:00, 46.67it/s][A
+Streaming Steps:  45%|████▍     | 30/67 [00:00<00:00, 46.76it/s][A
+Streaming Steps:  52%|█████▏    | 35/67 [00:00<00:00, 46.83it/s][A
+Streaming Steps:  60%|█████▉    | 40/67 [00:00<00:00, 46.85it/s][A
+Streaming Steps:  67%|██████▋   | 45/67 [00:00<00:00, 46.86it/s][A
+Streaming Steps:  75%|███████▍  | 50/67 [00:01<00:00, 46.85it/s][A
+Streaming Steps:  82%|████████▏ | 55/67 [00:01<00:00, 46.85it/s][A
+Streaming Steps:  90%|████████▉ | 60/67 [00:01<00:00, 46.85it/s][A
+Streaming Steps:  97%|█████████▋| 65/67 [00:01<00:00, 46.85it/s][AStreaming Steps: 100%|██████████| 67/67 [00:01<00:00, 46.66it/s]
+Diarizing: 1it [00:03,  3.84s/it]Diarizing: 1it [00:03,  3.84s/it]
+[14:32:47] blend_w25/5db/IS1009c: 4 speakers, 493 segments
+[NeMo I 2026-11-14 14:32:48 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:32:48 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/72 [00:00<?, ?it/s][A
+Streaming Steps:   7%|▋         | 5/72 [00:00<00:01, 45.01it/s][A
+Streaming Steps:  14%|█▍        | 10/72 [00:00<00:01, 44.09it/s][A
+Streaming Steps:  21%|██        | 15/72 [00:00<00:01, 44.73it/s][A
+Streaming Steps:  28%|██▊       | 20/72 [00:00<00:01, 44.65it/s][A
+Streaming Steps:  35%|███▍      | 25/72 [00:00<00:01, 45.12it/s][A
+Streaming Steps:  42%|████▏     | 30/72 [00:00<00:00, 45.46it/s][A
+Streaming Steps:  49%|████▊     | 35/72 [00:00<00:00, 45.73it/s][A
+Streaming Steps:  56%|█████▌    | 40/72 [00:00<00:00, 45.85it/s][A
+Streaming Steps:  62%|██████▎   | 45/72 [00:00<00:00, 45.95it/s][A
+Streaming Steps:  69%|██████▉   | 50/72 [00:01<00:00, 46.02it/s][A
+Streaming Steps:  76%|███████▋  | 55/72 [00:01<00:00, 46.08it/s][A
+Streaming Steps:  83%|████████▎ | 60/72 [00:01<00:00, 45.74it/s][A
+Streaming Steps:  90%|█████████ | 65/72 [00:01<00:00, 45.89it/s][A
+Streaming Steps:  97%|█████████▋| 70/72 [00:01<00:00, 45.92it/s][AStreaming Steps: 100%|██████████| 72/72 [00:01<00:00, 45.57it/s]
+Diarizing: 1it [00:04,  4.13s/it]Diarizing: 1it [00:04,  4.13s/it]
+[14:32:52] blend_w25/5db/IS1009d: 4 speakers, 816 segments
+[NeMo I 2026-11-14 14:32:53 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:32:53 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/56 [00:00<?, ?it/s][A
+Streaming Steps:   9%|▉         | 5/56 [00:00<00:01, 44.95it/s][A
+Streaming Steps:  18%|█▊        | 10/56 [00:00<00:01, 45.66it/s][A
+Streaming Steps:  27%|██▋       | 15/56 [00:00<00:00, 45.89it/s][A
+Streaming Steps:  36%|███▌      | 20/56 [00:00<00:00, 46.02it/s][A
+Streaming Steps:  45%|████▍     | 25/56 [00:00<00:00, 46.09it/s][A
+Streaming Steps:  54%|█████▎    | 30/56 [00:00<00:00, 46.14it/s][A
+Streaming Steps:  62%|██████▎   | 35/56 [00:00<00:00, 46.13it/s][A
+Streaming Steps:  71%|███████▏  | 40/56 [00:00<00:00, 46.11it/s][A
+Streaming Steps:  80%|████████  | 45/56 [00:00<00:00, 46.12it/s][A
+Streaming Steps:  89%|████████▉ | 50/56 [00:01<00:00, 46.13it/s][A
+Streaming Steps:  98%|█████████▊| 55/56 [00:01<00:00, 46.16it/s][AStreaming Steps: 100%|██████████| 56/56 [00:01<00:00, 45.98it/s]
+Diarizing: 1it [00:03,  3.20s/it]Diarizing: 1it [00:03,  3.20s/it]
+[14:32:56] blend_w25/5db/TS3003a: 4 speakers, 466 segments
+[NeMo I 2026-11-14 14:32:57 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:32:57 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/82 [00:00<?, ?it/s][A
+Streaming Steps:   6%|▌         | 5/82 [00:00<00:01, 44.93it/s][A
+Streaming Steps:  12%|█▏        | 10/82 [00:00<00:01, 45.64it/s][A
+Streaming Steps:  18%|█▊        | 15/82 [00:00<00:01, 45.87it/s][A
+Streaming Steps:  24%|██▍       | 20/82 [00:00<00:01, 45.99it/s][A
+Streaming Steps:  30%|███       | 25/82 [00:00<00:01, 45.96it/s][A
+Streaming Steps:  37%|███▋      | 30/82 [00:00<00:01, 45.96it/s][A
+Streaming Steps:  43%|████▎     | 35/82 [00:00<00:01, 46.03it/s][A
+Streaming Steps:  49%|████▉     | 40/82 [00:00<00:00, 46.10it/s][A
+Streaming Steps:  55%|█████▍    | 45/82 [00:00<00:00, 46.14it/s][A
+Streaming Steps:  61%|██████    | 50/82 [00:01<00:00, 46.17it/s][A
+Streaming Steps:  67%|██████▋   | 55/82 [00:01<00:00, 46.18it/s][A
+Streaming Steps:  73%|███████▎  | 60/82 [00:01<00:00, 46.16it/s][A
+Streaming Steps:  79%|███████▉  | 65/82 [00:01<00:00, 46.17it/s][A
+Streaming Steps:  85%|████████▌ | 70/82 [00:01<00:00, 46.15it/s][A
+Streaming Steps:  91%|█████████▏| 75/82 [00:01<00:00, 46.11it/s][A
+Streaming Steps:  98%|█████████▊| 80/82 [00:01<00:00, 46.15it/s][AStreaming Steps: 100%|██████████| 82/82 [00:01<00:00, 46.01it/s]
+Diarizing: 1it [00:04,  4.68s/it]Diarizing: 1it [00:04,  4.68s/it]
+[14:33:01] blend_w25/5db/TS3003b: 4 speakers, 944 segments
+[NeMo I 2026-11-14 14:33:03 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:33:03 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/95 [00:00<?, ?it/s][A
+Streaming Steps:   5%|▌         | 5/95 [00:00<00:02, 44.86it/s][A
+Streaming Steps:  11%|█         | 10/95 [00:00<00:01, 45.51it/s][A
+Streaming Steps:  16%|█▌        | 15/95 [00:00<00:01, 45.62it/s][A
+Streaming Steps:  21%|██        | 20/95 [00:00<00:01, 45.84it/s][A
+Streaming Steps:  26%|██▋       | 25/95 [00:00<00:01, 45.93it/s][A
+Streaming Steps:  32%|███▏      | 30/95 [00:00<00:01, 45.98it/s][A
+Streaming Steps:  37%|███▋      | 35/95 [00:00<00:01, 46.06it/s][A
+Streaming Steps:  42%|████▏     | 40/95 [00:00<00:01, 46.11it/s][A
+Streaming Steps:  47%|████▋     | 45/95 [00:00<00:01, 46.17it/s][A
+Streaming Steps:  53%|█████▎    | 50/95 [00:01<00:00, 46.17it/s][A
+Streaming Steps:  58%|█████▊    | 55/95 [00:01<00:00, 46.20it/s][A
+Streaming Steps:  63%|██████▎   | 60/95 [00:01<00:00, 46.20it/s][A
+Streaming Steps:  68%|██████▊   | 65/95 [00:01<00:00, 46.21it/s][A
+Streaming Steps:  74%|███████▎  | 70/95 [00:01<00:00, 46.16it/s][A
+Streaming Steps:  79%|███████▉  | 75/95 [00:01<00:00, 46.17it/s][A
+Streaming Steps:  84%|████████▍ | 80/95 [00:01<00:00, 46.15it/s][A
+Streaming Steps:  89%|████████▉ | 85/95 [00:01<00:00, 46.15it/s][A
+Streaming Steps:  95%|█████████▍| 90/95 [00:01<00:00, 46.15it/s][A
+Streaming Steps: 100%|██████████| 95/95 [00:02<00:00, 45.88it/s][AStreaming Steps: 100%|██████████| 95/95 [00:02<00:00, 46.02it/s]
+Diarizing: 1it [00:05,  5.44s/it]Diarizing: 1it [00:05,  5.44s/it]
+[14:33:08] blend_w25/5db/TS3003c: 4 speakers, 839 segments
+[NeMo I 2026-11-14 14:33:09 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:33:09 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/97 [00:00<?, ?it/s][A
+Streaming Steps:   5%|▌         | 5/97 [00:00<00:02, 45.14it/s][A
+Streaming Steps:  10%|█         | 10/97 [00:00<00:01, 46.02it/s][A
+Streaming Steps:  15%|█▌        | 15/97 [00:00<00:01, 46.18it/s][A
+Streaming Steps:  21%|██        | 20/97 [00:00<00:01, 46.37it/s][A
+Streaming Steps:  26%|██▌       | 25/97 [00:00<00:01, 46.46it/s][A
+Streaming Steps:  31%|███       | 30/97 [00:00<00:01, 46.43it/s][A
+Streaming Steps:  36%|███▌      | 35/97 [00:00<00:01, 46.50it/s][A
+Streaming Steps:  41%|████      | 40/97 [00:00<00:01, 46.44it/s][A
+Streaming Steps:  46%|████▋     | 45/97 [00:00<00:01, 46.46it/s][A
+Streaming Steps:  52%|█████▏    | 50/97 [00:01<00:01, 46.50it/s][A
+Streaming Steps:  57%|█████▋    | 55/97 [00:01<00:00, 46.51it/s][A
+Streaming Steps:  62%|██████▏   | 60/97 [00:01<00:00, 46.56it/s][A
+Streaming Steps:  67%|██████▋   | 65/97 [00:01<00:00, 46.61it/s][A
+Streaming Steps:  72%|███████▏  | 70/97 [00:01<00:00, 46.62it/s][A
+Streaming Steps:  77%|███████▋  | 75/97 [00:01<00:00, 46.01it/s][A
+Streaming Steps:  82%|████████▏ | 80/97 [00:01<00:00, 46.17it/s][A
+Streaming Steps:  88%|████████▊ | 85/97 [00:01<00:00, 46.32it/s][A
+Streaming Steps:  93%|█████████▎| 90/97 [00:01<00:00, 46.38it/s][A
+Streaming Steps:  98%|█████████▊| 95/97 [00:02<00:00, 46.46it/s][AStreaming Steps: 100%|██████████| 97/97 [00:02<00:00, 46.35it/s]
+Diarizing: 1it [00:05,  5.56s/it]Diarizing: 1it [00:05,  5.56s/it]
+[14:33:15] blend_w25/5db/TS3003d: 4 speakers, 1186 segments
+[NeMo I 2026-11-14 14:33:16 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:33:16 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/79 [00:00<?, ?it/s][A
+Streaming Steps:   6%|▋         | 5/79 [00:00<00:01, 45.05it/s][A
+Streaming Steps:  13%|█▎        | 10/79 [00:00<00:01, 44.39it/s][A
+Streaming Steps:  19%|█▉        | 15/79 [00:00<00:01, 44.27it/s][A
+Streaming Steps:  25%|██▌       | 20/79 [00:00<00:01, 44.43it/s][A
+Streaming Steps:  32%|███▏      | 25/79 [00:00<00:01, 44.92it/s][A
+Streaming Steps:  38%|███▊      | 30/79 [00:00<00:01, 45.31it/s][A
+Streaming Steps:  44%|████▍     | 35/79 [00:00<00:00, 45.57it/s][A
+Streaming Steps:  51%|█████     | 40/79 [00:00<00:00, 45.75it/s][A
+Streaming Steps:  57%|█████▋    | 45/79 [00:00<00:00, 45.88it/s][A
+Streaming Steps:  63%|██████▎   | 50/79 [00:01<00:00, 45.40it/s][A
+Streaming Steps:  70%|██████▉   | 55/79 [00:01<00:00, 44.83it/s][A
+Streaming Steps:  76%|███████▌  | 60/79 [00:01<00:00, 44.49it/s][A
+Streaming Steps:  82%|████████▏ | 65/79 [00:01<00:00, 44.90it/s][A
+Streaming Steps:  89%|████████▊ | 70/79 [00:01<00:00, 45.19it/s][A
+Streaming Steps:  95%|█████████▍| 75/79 [00:01<00:00, 45.51it/s][AStreaming Steps: 100%|██████████| 79/79 [00:01<00:00, 45.24it/s]
+Diarizing: 1it [00:04,  4.56s/it]Diarizing: 1it [00:04,  4.56s/it]
+[14:33:20] blend_w25/sdm/EN2002a: 4 speakers, 1309 segments
+[NeMo I 2026-11-14 14:33:21 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:33:21 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/66 [00:00<?, ?it/s][A
+Streaming Steps:   8%|▊         | 5/66 [00:00<00:01, 45.04it/s][A
+Streaming Steps:  15%|█▌        | 10/66 [00:00<00:01, 45.78it/s][A
+Streaming Steps:  23%|██▎       | 15/66 [00:00<00:01, 45.95it/s][A
+Streaming Steps:  30%|███       | 20/66 [00:00<00:00, 46.14it/s][A
+Streaming Steps:  38%|███▊      | 25/66 [00:00<00:00, 46.24it/s][A
+Streaming Steps:  45%|████▌     | 30/66 [00:00<00:00, 46.29it/s][A
+Streaming Steps:  53%|█████▎    | 35/66 [00:00<00:00, 46.29it/s][A
+Streaming Steps:  61%|██████    | 40/66 [00:00<00:00, 46.28it/s][A
+Streaming Steps:  68%|██████▊   | 45/66 [00:00<00:00, 46.32it/s][A
+Streaming Steps:  76%|███████▌  | 50/66 [00:01<00:00, 46.33it/s][A
+Streaming Steps:  83%|████████▎ | 55/66 [00:01<00:00, 46.34it/s][A
+Streaming Steps:  91%|█████████ | 60/66 [00:01<00:00, 46.18it/s][A
+Streaming Steps:  98%|█████████▊| 65/66 [00:01<00:00, 46.19it/s][AStreaming Steps: 100%|██████████| 66/66 [00:01<00:00, 46.16it/s]
+Diarizing: 1it [00:03,  3.77s/it]Diarizing: 1it [00:03,  3.77s/it]
+[14:33:25] blend_w25/sdm/EN2002b: 4 speakers, 911 segments
+[NeMo I 2026-11-14 14:33:26 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:33:26 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/110 [00:00<?, ?it/s][A
+Streaming Steps:   5%|▍         | 5/110 [00:00<00:02, 44.88it/s][A
+Streaming Steps:   9%|▉         | 10/110 [00:00<00:02, 45.61it/s][A
+Streaming Steps:  14%|█▎        | 15/110 [00:00<00:02, 45.84it/s][A
+Streaming Steps:  18%|█▊        | 20/110 [00:00<00:01, 46.00it/s][A
+Streaming Steps:  23%|██▎       | 25/110 [00:00<00:01, 46.10it/s][A
+Streaming Steps:  27%|██▋       | 30/110 [00:00<00:01, 46.14it/s][A
+Streaming Steps:  32%|███▏      | 35/110 [00:00<00:01, 46.16it/s][A
+Streaming Steps:  36%|███▋      | 40/110 [00:00<00:01, 46.09it/s][A
+Streaming Steps:  41%|████      | 45/110 [00:00<00:01, 46.13it/s][A
+Streaming Steps:  45%|████▌     | 50/110 [00:01<00:01, 46.16it/s][A
+Streaming Steps:  50%|█████     | 55/110 [00:01<00:01, 46.16it/s][A
+Streaming Steps:  55%|█████▍    | 60/110 [00:01<00:01, 46.18it/s][A
+Streaming Steps:  59%|█████▉    | 65/110 [00:01<00:00, 46.18it/s][A
+Streaming Steps:  64%|██████▎   | 70/110 [00:01<00:00, 46.22it/s][A
+Streaming Steps:  68%|██████▊   | 75/110 [00:01<00:00, 46.23it/s][A
+Streaming Steps:  73%|███████▎  | 80/110 [00:01<00:00, 46.20it/s][A
+Streaming Steps:  77%|███████▋  | 85/110 [00:01<00:00, 45.52it/s][A
+Streaming Steps:  82%|████████▏ | 90/110 [00:01<00:00, 45.55it/s][A
+Streaming Steps:  86%|████████▋ | 95/110 [00:02<00:00, 45.70it/s][A
+Streaming Steps:  91%|█████████ | 100/110 [00:02<00:00, 45.86it/s][A
+Streaming Steps:  95%|█████████▌| 105/110 [00:02<00:00, 45.97it/s][A
+Streaming Steps: 100%|██████████| 110/110 [00:02<00:00, 46.23it/s][AStreaming Steps: 100%|██████████| 110/110 [00:02<00:00, 46.02it/s]
+Diarizing: 1it [00:06,  6.29s/it]Diarizing: 1it [00:06,  6.29s/it]
+[14:33:33] blend_w25/sdm/EN2002c: 4 speakers, 1426 segments
+[NeMo I 2026-11-14 14:33:34 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:33:34 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/82 [00:00<?, ?it/s][A
+Streaming Steps:   6%|▌         | 5/82 [00:00<00:01, 44.57it/s][A
+Streaming Steps:  12%|█▏        | 10/82 [00:00<00:01, 45.50it/s][A
+Streaming Steps:  18%|█▊        | 15/82 [00:00<00:01, 45.82it/s][A
+Streaming Steps:  24%|██▍       | 20/82 [00:00<00:01, 46.00it/s][A
+Streaming Steps:  30%|███       | 25/82 [00:00<00:01, 46.10it/s][A
+Streaming Steps:  37%|███▋      | 30/82 [00:00<00:01, 46.14it/s][A
+Streaming Steps:  43%|████▎     | 35/82 [00:00<00:01, 46.11it/s][A
+Streaming Steps:  49%|████▉     | 40/82 [00:00<00:00, 46.10it/s][A
+Streaming Steps:  55%|█████▍    | 45/82 [00:00<00:00, 46.14it/s][A
+Streaming Steps:  61%|██████    | 50/82 [00:01<00:00, 46.15it/s][A
+Streaming Steps:  67%|██████▋   | 55/82 [00:01<00:00, 46.17it/s][A
+Streaming Steps:  73%|███████▎  | 60/82 [00:01<00:00, 46.20it/s][A
+Streaming Steps:  79%|███████▉  | 65/82 [00:01<00:00, 46.20it/s][A
+Streaming Steps:  85%|████████▌ | 70/82 [00:01<00:00, 46.22it/s][A
+Streaming Steps:  91%|█████████▏| 75/82 [00:01<00:00, 46.17it/s][A
+Streaming Steps:  98%|█████████▊| 80/82 [00:01<00:00, 46.16it/s][AStreaming Steps: 100%|██████████| 82/82 [00:01<00:00, 46.12it/s]
+Diarizing: 1it [00:04,  4.68s/it]Diarizing: 1it [00:04,  4.68s/it]
+[14:33:38] blend_w25/sdm/EN2002d: 4 speakers, 1379 segments
+[NeMo I 2026-11-14 14:33:39 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:33:39 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/39 [00:00<?, ?it/s][A
+Streaming Steps:  13%|█▎        | 5/39 [00:00<00:00, 44.92it/s][A
+Streaming Steps:  26%|██▌       | 10/39 [00:00<00:00, 45.60it/s][A
+Streaming Steps:  38%|███▊      | 15/39 [00:00<00:00, 45.83it/s][A
+Streaming Steps:  51%|█████▏    | 20/39 [00:00<00:00, 46.11it/s][A
+Streaming Steps:  64%|██████▍   | 25/39 [00:00<00:00, 46.37it/s][A
+Streaming Steps:  77%|███████▋  | 30/39 [00:00<00:00, 46.50it/s][A
+Streaming Steps:  90%|████████▉ | 35/39 [00:00<00:00, 46.61it/s][AStreaming Steps: 100%|██████████| 39/39 [00:00<00:00, 46.39it/s]
+Diarizing: 1it [00:02,  2.23s/it]Diarizing: 1it [00:02,  2.23s/it]
+[14:33:41] blend_w25/sdm/ES2004a: 4 speakers, 457 segments
+[NeMo I 2026-11-14 14:33:42 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:33:42 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/87 [00:00<?, ?it/s][A
+Streaming Steps:   6%|▌         | 5/87 [00:00<00:01, 44.94it/s][A
+Streaming Steps:  11%|█▏        | 10/87 [00:00<00:01, 45.66it/s][A
+Streaming Steps:  17%|█▋        | 15/87 [00:00<00:01, 45.94it/s][A
+Streaming Steps:  23%|██▎       | 20/87 [00:00<00:01, 45.98it/s][A
+Streaming Steps:  29%|██▊       | 25/87 [00:00<00:01, 46.08it/s][A
+Streaming Steps:  34%|███▍      | 30/87 [00:00<00:01, 46.16it/s][A
+Streaming Steps:  40%|████      | 35/87 [00:00<00:01, 46.20it/s][A
+Streaming Steps:  46%|████▌     | 40/87 [00:00<00:01, 46.24it/s][A
+Streaming Steps:  52%|█████▏    | 45/87 [00:00<00:00, 46.29it/s][A
+Streaming Steps:  57%|█████▋    | 50/87 [00:01<00:00, 46.32it/s][A
+Streaming Steps:  63%|██████▎   | 55/87 [00:01<00:00, 46.32it/s][A
+Streaming Steps:  69%|██████▉   | 60/87 [00:01<00:00, 46.32it/s][A
+Streaming Steps:  75%|███████▍  | 65/87 [00:01<00:00, 46.28it/s][A
+Streaming Steps:  80%|████████  | 70/87 [00:01<00:00, 46.26it/s][A
+Streaming Steps:  86%|████████▌ | 75/87 [00:01<00:00, 46.28it/s][A
+Streaming Steps:  92%|█████████▏| 80/87 [00:01<00:00, 46.29it/s][A
+Streaming Steps:  98%|█████████▊| 85/87 [00:01<00:00, 46.27it/s][AStreaming Steps: 100%|██████████| 87/87 [00:01<00:00, 46.23it/s]
+Diarizing: 1it [00:04,  4.96s/it]Diarizing: 1it [00:04,  4.96s/it]
+[14:33:47] blend_w25/sdm/ES2004b: 4 speakers, 730 segments
+[NeMo I 2026-11-14 14:33:48 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:33:48 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/86 [00:00<?, ?it/s][A
+Streaming Steps:   6%|▌         | 5/86 [00:00<00:01, 45.06it/s][A
+Streaming Steps:  12%|█▏        | 10/86 [00:00<00:01, 45.63it/s][A
+Streaming Steps:  17%|█▋        | 15/86 [00:00<00:01, 45.89it/s][A
+Streaming Steps:  23%|██▎       | 20/86 [00:00<00:01, 45.95it/s][A
+Streaming Steps:  29%|██▉       | 25/86 [00:00<00:01, 46.04it/s][A
+Streaming Steps:  35%|███▍      | 30/86 [00:00<00:01, 46.10it/s][A
+Streaming Steps:  41%|████      | 35/86 [00:00<00:01, 46.12it/s][A
+Streaming Steps:  47%|████▋     | 40/86 [00:00<00:00, 46.15it/s][A
+Streaming Steps:  52%|█████▏    | 45/86 [00:00<00:00, 46.28it/s][A
+Streaming Steps:  58%|█████▊    | 50/86 [00:01<00:00, 46.47it/s][A
+Streaming Steps:  64%|██████▍   | 55/86 [00:01<00:00, 46.58it/s][A
+Streaming Steps:  70%|██████▉   | 60/86 [00:01<00:00, 46.68it/s][A
+Streaming Steps:  76%|███████▌  | 65/86 [00:01<00:00, 46.74it/s][A
+Streaming Steps:  81%|████████▏ | 70/86 [00:01<00:00, 46.48it/s][A
+Streaming Steps:  87%|████████▋ | 75/86 [00:01<00:00, 46.57it/s][A
+Streaming Steps:  93%|█████████▎| 80/86 [00:01<00:00, 46.65it/s][A
+Streaming Steps:  99%|█████████▉| 85/86 [00:01<00:00, 46.73it/s][AStreaming Steps: 100%|██████████| 86/86 [00:01<00:00, 46.40it/s]
+Diarizing: 1it [00:04,  4.91s/it]Diarizing: 1it [00:04,  4.91s/it]
+[14:33:53] blend_w25/sdm/ES2004c: 4 speakers, 838 segments
+[NeMo I 2026-11-14 14:33:54 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:33:54 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/82 [00:00<?, ?it/s][A
+Streaming Steps:   6%|▌         | 5/82 [00:00<00:01, 44.77it/s][A
+Streaming Steps:  12%|█▏        | 10/82 [00:00<00:01, 45.49it/s][A
+Streaming Steps:  18%|█▊        | 15/82 [00:00<00:01, 45.79it/s][A
+Streaming Steps:  24%|██▍       | 20/82 [00:00<00:01, 46.10it/s][A
+Streaming Steps:  30%|███       | 25/82 [00:00<00:01, 46.34it/s][A
+Streaming Steps:  37%|███▋      | 30/82 [00:00<00:01, 46.47it/s][A
+Streaming Steps:  43%|████▎     | 35/82 [00:00<00:01, 46.53it/s][A
+Streaming Steps:  49%|████▉     | 40/82 [00:00<00:00, 46.61it/s][A
+Streaming Steps:  55%|█████▍    | 45/82 [00:00<00:00, 46.66it/s][A
+Streaming Steps:  61%|██████    | 50/82 [00:01<00:00, 46.70it/s][A
+Streaming Steps:  67%|██████▋   | 55/82 [00:01<00:00, 46.75it/s][A
+Streaming Steps:  73%|███████▎  | 60/82 [00:01<00:00, 46.69it/s][A
+Streaming Steps:  79%|███████▉  | 65/82 [00:01<00:00, 46.75it/s][A
+Streaming Steps:  85%|████████▌ | 70/82 [00:01<00:00, 46.80it/s][A
+Streaming Steps:  91%|█████████▏| 75/82 [00:01<00:00, 46.83it/s][A
+Streaming Steps:  98%|█████████▊| 80/82 [00:01<00:00, 46.80it/s][AStreaming Steps: 100%|██████████| 82/82 [00:01<00:00, 46.58it/s]
+Diarizing: 1it [00:04,  4.67s/it]Diarizing: 1it [00:04,  4.67s/it]
+[14:33:59] blend_w25/sdm/ES2004d: 4 speakers, 843 segments
+[NeMo I 2026-11-14 14:33:59 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:33:59 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/31 [00:00<?, ?it/s][A
+Streaming Steps:  16%|█▌        | 5/31 [00:00<00:00, 44.81it/s][A
+Streaming Steps:  32%|███▏      | 10/31 [00:00<00:00, 45.47it/s][A
+Streaming Steps:  48%|████▊     | 15/31 [00:00<00:00, 45.97it/s][A
+Streaming Steps:  65%|██████▍   | 20/31 [00:00<00:00, 46.33it/s][A
+Streaming Steps:  81%|████████  | 25/31 [00:00<00:00, 46.45it/s][A
+Streaming Steps:  97%|█████████▋| 30/31 [00:00<00:00, 46.58it/s][AStreaming Steps: 100%|██████████| 31/31 [00:00<00:00, 46.14it/s]
+Diarizing: 1it [00:01,  1.79s/it]Diarizing: 1it [00:01,  1.79s/it]
+[14:34:01] blend_w25/sdm/IS1009a: 4 speakers, 296 segments
+[NeMo I 2026-11-14 14:34:02 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:34:02 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/76 [00:00<?, ?it/s][A
+Streaming Steps:   7%|▋         | 5/76 [00:00<00:01, 44.81it/s][A
+Streaming Steps:  13%|█▎        | 10/76 [00:00<00:01, 45.60it/s][A
+Streaming Steps:  20%|█▉        | 15/76 [00:00<00:01, 45.88it/s][A
+Streaming Steps:  26%|██▋       | 20/76 [00:00<00:01, 45.93it/s][A
+Streaming Steps:  33%|███▎      | 25/76 [00:00<00:01, 46.06it/s][A
+Streaming Steps:  39%|███▉      | 30/76 [00:00<00:00, 46.12it/s][A
+Streaming Steps:  46%|████▌     | 35/76 [00:00<00:00, 46.17it/s][A
+Streaming Steps:  53%|█████▎    | 40/76 [00:00<00:00, 46.20it/s][A
+Streaming Steps:  59%|█████▉    | 45/76 [00:00<00:00, 45.75it/s][A
+Streaming Steps:  66%|██████▌   | 50/76 [00:01<00:00, 45.79it/s][A
+Streaming Steps:  72%|███████▏  | 55/76 [00:01<00:00, 45.12it/s][A
+Streaming Steps:  79%|███████▉  | 60/76 [00:01<00:00, 45.41it/s][A
+Streaming Steps:  86%|████████▌ | 65/76 [00:01<00:00, 45.59it/s][A
+Streaming Steps:  92%|█████████▏| 70/76 [00:01<00:00, 45.79it/s][A
+Streaming Steps:  99%|█████████▊| 75/76 [00:01<00:00, 45.90it/s][AStreaming Steps: 100%|██████████| 76/76 [00:01<00:00, 45.74it/s]
+Diarizing: 1it [00:04,  4.36s/it]Diarizing: 1it [00:04,  4.36s/it]
+[14:34:06] blend_w25/sdm/IS1009b: 4 speakers, 515 segments
+[NeMo I 2026-11-14 14:34:07 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:34:07 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/67 [00:00<?, ?it/s][A
+Streaming Steps:   7%|▋         | 5/67 [00:00<00:01, 44.83it/s][A
+Streaming Steps:  15%|█▍        | 10/67 [00:00<00:01, 45.35it/s][A
+Streaming Steps:  22%|██▏       | 15/67 [00:00<00:01, 45.73it/s][A
+Streaming Steps:  30%|██▉       | 20/67 [00:00<00:01, 45.92it/s][A
+Streaming Steps:  37%|███▋      | 25/67 [00:00<00:00, 45.99it/s][A
+Streaming Steps:  45%|████▍     | 30/67 [00:00<00:00, 46.01it/s][A
+Streaming Steps:  52%|█████▏    | 35/67 [00:00<00:00, 46.07it/s][A
+Streaming Steps:  60%|█████▉    | 40/67 [00:00<00:00, 46.11it/s][A
+Streaming Steps:  67%|██████▋   | 45/67 [00:00<00:00, 46.08it/s][A
+Streaming Steps:  75%|███████▍  | 50/67 [00:01<00:00, 46.10it/s][A
+Streaming Steps:  82%|████████▏ | 55/67 [00:01<00:00, 46.12it/s][A
+Streaming Steps:  90%|████████▉ | 60/67 [00:01<00:00, 46.24it/s][A
+Streaming Steps:  97%|█████████▋| 65/67 [00:01<00:00, 46.42it/s][AStreaming Steps: 100%|██████████| 67/67 [00:01<00:00, 46.09it/s]
+Diarizing: 1it [00:03,  3.85s/it]Diarizing: 1it [00:03,  3.85s/it]
+[14:34:11] blend_w25/sdm/IS1009c: 4 speakers, 444 segments
+[NeMo I 2026-11-14 14:34:11 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:34:11 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/72 [00:00<?, ?it/s][A
+Streaming Steps:   7%|▋         | 5/72 [00:00<00:01, 45.08it/s][A
+Streaming Steps:  14%|█▍        | 10/72 [00:00<00:01, 45.76it/s][A
+Streaming Steps:  21%|██        | 15/72 [00:00<00:01, 46.01it/s][A
+Streaming Steps:  28%|██▊       | 20/72 [00:00<00:01, 46.16it/s][A
+Streaming Steps:  35%|███▍      | 25/72 [00:00<00:01, 46.24it/s][A
+Streaming Steps:  42%|████▏     | 30/72 [00:00<00:00, 46.31it/s][A
+Streaming Steps:  49%|████▊     | 35/72 [00:00<00:00, 46.38it/s][A
+Streaming Steps:  56%|█████▌    | 40/72 [00:00<00:00, 46.37it/s][A
+Streaming Steps:  62%|██████▎   | 45/72 [00:00<00:00, 46.28it/s][A
+Streaming Steps:  69%|██████▉   | 50/72 [00:01<00:00, 46.35it/s][A
+Streaming Steps:  76%|███████▋  | 55/72 [00:01<00:00, 46.37it/s][A
+Streaming Steps:  83%|████████▎ | 60/72 [00:01<00:00, 46.31it/s][A
+Streaming Steps:  90%|█████████ | 65/72 [00:01<00:00, 45.87it/s][A
+Streaming Steps:  97%|█████████▋| 70/72 [00:01<00:00, 45.68it/s][AStreaming Steps: 100%|██████████| 72/72 [00:01<00:00, 46.01it/s]
+Diarizing: 1it [00:04,  4.12s/it]Diarizing: 1it [00:04,  4.12s/it]
+[14:34:16] blend_w25/sdm/IS1009d: 4 speakers, 713 segments
+[NeMo I 2026-11-14 14:34:16 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:34:16 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/56 [00:00<?, ?it/s][A
+Streaming Steps:   9%|▉         | 5/56 [00:00<00:01, 44.82it/s][A
+Streaming Steps:  18%|█▊        | 10/56 [00:00<00:01, 45.49it/s][A
+Streaming Steps:  27%|██▋       | 15/56 [00:00<00:00, 45.71it/s][A
+Streaming Steps:  36%|███▌      | 20/56 [00:00<00:00, 45.89it/s][A
+Streaming Steps:  45%|████▍     | 25/56 [00:00<00:00, 45.96it/s][A
+Streaming Steps:  54%|█████▎    | 30/56 [00:00<00:00, 45.99it/s][A
+Streaming Steps:  62%|██████▎   | 35/56 [00:00<00:00, 46.05it/s][A
+Streaming Steps:  71%|███████▏  | 40/56 [00:00<00:00, 45.98it/s][A
+Streaming Steps:  80%|████████  | 45/56 [00:00<00:00, 45.52it/s][A
+Streaming Steps:  89%|████████▉ | 50/56 [00:01<00:00, 45.47it/s][A
+Streaming Steps:  98%|█████████▊| 55/56 [00:01<00:00, 45.41it/s][AStreaming Steps: 100%|██████████| 56/56 [00:01<00:00, 45.72it/s]
+Diarizing: 1it [00:03,  3.22s/it]Diarizing: 1it [00:03,  3.22s/it]
+[14:34:19] blend_w25/sdm/TS3003a: 4 speakers, 490 segments
+[NeMo I 2026-11-14 14:34:20 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:34:20 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/82 [00:00<?, ?it/s][A
+Streaming Steps:   6%|▌         | 5/82 [00:00<00:01, 44.76it/s][A
+Streaming Steps:  12%|█▏        | 10/82 [00:00<00:01, 45.29it/s][A
+Streaming Steps:  18%|█▊        | 15/82 [00:00<00:01, 45.54it/s][A
+Streaming Steps:  24%|██▍       | 20/82 [00:00<00:01, 45.74it/s][A
+Streaming Steps:  30%|███       | 25/82 [00:00<00:01, 45.80it/s][A
+Streaming Steps:  37%|███▋      | 30/82 [00:00<00:01, 45.87it/s][A
+Streaming Steps:  43%|████▎     | 35/82 [00:00<00:01, 44.65it/s][A
+Streaming Steps:  49%|████▉     | 40/82 [00:00<00:00, 44.63it/s][A
+Streaming Steps:  55%|█████▍    | 45/82 [00:00<00:00, 44.99it/s][A
+Streaming Steps:  61%|██████    | 50/82 [00:01<00:00, 45.26it/s][A
+Streaming Steps:  67%|██████▋   | 55/82 [00:01<00:00, 45.48it/s][A
+Streaming Steps:  73%|███████▎  | 60/82 [00:01<00:00, 45.52it/s][A
+Streaming Steps:  79%|███████▉  | 65/82 [00:01<00:00, 45.57it/s][A
+Streaming Steps:  85%|████████▌ | 70/82 [00:01<00:00, 45.64it/s][A
+Streaming Steps:  91%|█████████▏| 75/82 [00:01<00:00, 45.73it/s][A
+Streaming Steps:  98%|█████████▊| 80/82 [00:01<00:00, 45.78it/s][AStreaming Steps: 100%|██████████| 82/82 [00:01<00:00, 45.51it/s]
+Diarizing: 1it [00:04,  4.70s/it]Diarizing: 1it [00:04,  4.70s/it]
+[14:34:25] blend_w25/sdm/TS3003b: 4 speakers, 752 segments
+[NeMo I 2026-11-14 14:34:26 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:34:26 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/95 [00:00<?, ?it/s][A
+Streaming Steps:   5%|▌         | 5/95 [00:00<00:02, 44.88it/s][A
+Streaming Steps:  11%|█         | 10/95 [00:00<00:01, 45.58it/s][A
+Streaming Steps:  16%|█▌        | 15/95 [00:00<00:01, 45.85it/s][A
+Streaming Steps:  21%|██        | 20/95 [00:00<00:01, 45.91it/s][A
+Streaming Steps:  26%|██▋       | 25/95 [00:00<00:01, 45.97it/s][A
+Streaming Steps:  32%|███▏      | 30/95 [00:00<00:01, 46.06it/s][A
+Streaming Steps:  37%|███▋      | 35/95 [00:00<00:01, 46.11it/s][A
+Streaming Steps:  42%|████▏     | 40/95 [00:00<00:01, 46.12it/s][A
+Streaming Steps:  47%|████▋     | 45/95 [00:00<00:01, 46.07it/s][A
+Streaming Steps:  53%|█████▎    | 50/95 [00:01<00:00, 46.07it/s][A
+Streaming Steps:  58%|█████▊    | 55/95 [00:01<00:00, 46.07it/s][A
+Streaming Steps:  63%|██████▎   | 60/95 [00:01<00:00, 46.09it/s][A
+Streaming Steps:  68%|██████▊   | 65/95 [00:01<00:00, 46.06it/s][A
+Streaming Steps:  74%|███████▎  | 70/95 [00:01<00:00, 46.08it/s][A
+Streaming Steps:  79%|███████▉  | 75/95 [00:01<00:00, 46.11it/s][A
+Streaming Steps:  84%|████████▍ | 80/95 [00:01<00:00, 46.11it/s][A
+Streaming Steps:  89%|████████▉ | 85/95 [00:01<00:00, 46.14it/s][A
+Streaming Steps:  95%|█████████▍| 90/95 [00:01<00:00, 46.14it/s][A
+Streaming Steps: 100%|██████████| 95/95 [00:02<00:00, 46.32it/s][AStreaming Steps: 100%|██████████| 95/95 [00:02<00:00, 46.08it/s]
+Diarizing: 1it [00:05,  5.42s/it]Diarizing: 1it [00:05,  5.42s/it]
+[14:34:32] blend_w25/sdm/TS3003c: 4 speakers, 800 segments
+[NeMo I 2026-11-14 14:34:33 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:34:33 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/97 [00:00<?, ?it/s][A
+Streaming Steps:   5%|▌         | 5/97 [00:00<00:02, 45.25it/s][A
+Streaming Steps:  10%|█         | 10/97 [00:00<00:01, 45.99it/s][A
+Streaming Steps:  15%|█▌        | 15/97 [00:00<00:01, 46.34it/s][A
+Streaming Steps:  21%|██        | 20/97 [00:00<00:01, 46.46it/s][A
+Streaming Steps:  26%|██▌       | 25/97 [00:00<00:01, 46.50it/s][A
+Streaming Steps:  31%|███       | 30/97 [00:00<00:01, 46.61it/s][A
+Streaming Steps:  36%|███▌      | 35/97 [00:00<00:01, 46.77it/s][A
+Streaming Steps:  41%|████      | 40/97 [00:00<00:01, 46.81it/s][A
+Streaming Steps:  46%|████▋     | 45/97 [00:00<00:01, 46.83it/s][A
+Streaming Steps:  52%|█████▏    | 50/97 [00:01<00:01, 46.89it/s][A
+Streaming Steps:  57%|█████▋    | 55/97 [00:01<00:00, 46.85it/s][A
+Streaming Steps:  62%|██████▏   | 60/97 [00:01<00:00, 46.92it/s][A
+Streaming Steps:  67%|██████▋   | 65/97 [00:01<00:00, 46.95it/s][A
+Streaming Steps:  72%|███████▏  | 70/97 [00:01<00:00, 46.90it/s][A
+Streaming Steps:  77%|███████▋  | 75/97 [00:01<00:00, 46.88it/s][A
+Streaming Steps:  82%|████████▏ | 80/97 [00:01<00:00, 46.87it/s][A
+Streaming Steps:  88%|████████▊ | 85/97 [00:01<00:00, 46.45it/s][A
+Streaming Steps:  93%|█████████▎| 90/97 [00:01<00:00, 46.41it/s][A
+Streaming Steps:  98%|█████████▊| 95/97 [00:02<00:00, 46.50it/s][AStreaming Steps: 100%|██████████| 97/97 [00:02<00:00, 46.68it/s]
+Diarizing: 1it [00:05,  5.51s/it]Diarizing: 1it [00:05,  5.51s/it]
+[14:34:38] blend_w25/sdm/TS3003d: 4 speakers, 1119 segments
+[NeMo I 2026-11-14 14:34:39 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:34:39 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/79 [00:00<?, ?it/s][A
+Streaming Steps:   6%|▋         | 5/79 [00:00<00:01, 45.10it/s][A
+Streaming Steps:  13%|█▎        | 10/79 [00:00<00:01, 45.75it/s][A
+Streaming Steps:  19%|█▉        | 15/79 [00:00<00:01, 46.04it/s][A
+Streaming Steps:  25%|██▌       | 20/79 [00:00<00:01, 46.18it/s][A
+Streaming Steps:  32%|███▏      | 25/79 [00:00<00:01, 46.17it/s][A
+Streaming Steps:  38%|███▊      | 30/79 [00:00<00:01, 46.21it/s][A
+Streaming Steps:  44%|████▍     | 35/79 [00:00<00:00, 46.25it/s][A
+Streaming Steps:  51%|█████     | 40/79 [00:00<00:00, 46.29it/s][A
+Streaming Steps:  57%|█████▋    | 45/79 [00:00<00:00, 46.29it/s][A
+Streaming Steps:  63%|██████▎   | 50/79 [00:01<00:00, 46.28it/s][A
+Streaming Steps:  70%|██████▉   | 55/79 [00:01<00:00, 46.27it/s][A
+Streaming Steps:  76%|███████▌  | 60/79 [00:01<00:00, 46.23it/s][A
+Streaming Steps:  82%|████████▏ | 65/79 [00:01<00:00, 46.20it/s][A
+Streaming Steps:  89%|████████▊ | 70/79 [00:01<00:00, 46.22it/s][A
+Streaming Steps:  95%|█████████▍| 75/79 [00:01<00:00, 46.20it/s][AStreaming Steps: 100%|██████████| 79/79 [00:01<00:00, 46.20it/s]
+Diarizing: 1it [00:04,  4.52s/it]Diarizing: 1it [00:04,  4.52s/it]
+[14:34:44] blend_w75/5db/EN2002a: 4 speakers, 1373 segments
+[NeMo I 2026-11-14 14:34:45 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:34:45 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/66 [00:00<?, ?it/s][A
+Streaming Steps:   8%|▊         | 5/66 [00:00<00:01, 45.00it/s][A
+Streaming Steps:  15%|█▌        | 10/66 [00:00<00:01, 45.67it/s][A
+Streaming Steps:  23%|██▎       | 15/66 [00:00<00:01, 45.85it/s][A
+Streaming Steps:  30%|███       | 20/66 [00:00<00:01, 45.98it/s][A
+Streaming Steps:  38%|███▊      | 25/66 [00:00<00:00, 46.09it/s][A
+Streaming Steps:  45%|████▌     | 30/66 [00:00<00:00, 46.12it/s][A
+Streaming Steps:  53%|█████▎    | 35/66 [00:00<00:00, 46.08it/s][A
+Streaming Steps:  61%|██████    | 40/66 [00:00<00:00, 46.12it/s][A
+Streaming Steps:  68%|██████▊   | 45/66 [00:00<00:00, 46.14it/s][A
+Streaming Steps:  76%|███████▌  | 50/66 [00:01<00:00, 46.15it/s][A
+Streaming Steps:  83%|████████▎ | 55/66 [00:01<00:00, 46.18it/s][A
+Streaming Steps:  91%|█████████ | 60/66 [00:01<00:00, 46.21it/s][A
+Streaming Steps:  98%|█████████▊| 65/66 [00:01<00:00, 46.22it/s][AStreaming Steps: 100%|██████████| 66/66 [00:01<00:00, 46.11it/s]
+Diarizing: 1it [00:03,  3.78s/it]Diarizing: 1it [00:03,  3.78s/it]
+[14:34:48] blend_w75/5db/EN2002b: 4 speakers, 981 segments
+[NeMo I 2026-11-14 14:34:50 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:34:50 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/110 [00:00<?, ?it/s][A
+Streaming Steps:   5%|▍         | 5/110 [00:00<00:02, 44.45it/s][A
+Streaming Steps:   9%|▉         | 10/110 [00:00<00:02, 45.41it/s][A
+Streaming Steps:  14%|█▎        | 15/110 [00:00<00:02, 45.71it/s][A
+Streaming Steps:  18%|█▊        | 20/110 [00:00<00:01, 45.93it/s][A
+Streaming Steps:  23%|██▎       | 25/110 [00:00<00:01, 45.99it/s][A
+Streaming Steps:  27%|██▋       | 30/110 [00:00<00:01, 45.98it/s][A
+Streaming Steps:  32%|███▏      | 35/110 [00:00<00:01, 45.31it/s][A
+Streaming Steps:  36%|███▋      | 40/110 [00:00<00:01, 45.28it/s][A
+Streaming Steps:  41%|████      | 45/110 [00:00<00:01, 44.81it/s][A
+Streaming Steps:  45%|████▌     | 50/110 [00:01<00:01, 45.04it/s][A
+Streaming Steps:  50%|█████     | 55/110 [00:01<00:01, 45.24it/s][A
+Streaming Steps:  55%|█████▍    | 60/110 [00:01<00:01, 45.53it/s][A
+Streaming Steps:  59%|█████▉    | 65/110 [00:01<00:00, 45.71it/s][A
+Streaming Steps:  64%|██████▎   | 70/110 [00:01<00:00, 45.87it/s][A
+Streaming Steps:  68%|██████▊   | 75/110 [00:01<00:00, 45.95it/s][A
+Streaming Steps:  73%|███████▎  | 80/110 [00:01<00:00, 46.07it/s][A
+Streaming Steps:  77%|███████▋  | 85/110 [00:01<00:00, 46.11it/s][A
+Streaming Steps:  82%|████████▏ | 90/110 [00:01<00:00, 46.34it/s][A
+Streaming Steps:  86%|████████▋ | 95/110 [00:02<00:00, 46.48it/s][A
+Streaming Steps:  91%|█████████ | 100/110 [00:02<00:00, 46.53it/s][A
+Streaming Steps:  95%|█████████▌| 105/110 [00:02<00:00, 46.12it/s][A
+Streaming Steps: 100%|██████████| 110/110 [00:02<00:00, 45.82it/s][AStreaming Steps: 100%|██████████| 110/110 [00:02<00:00, 45.76it/s]
+Diarizing: 1it [00:06,  6.31s/it]Diarizing: 1it [00:06,  6.31s/it]
+[14:34:56] blend_w75/5db/EN2002c: 3 speakers, 1268 segments
+[NeMo I 2026-11-14 14:34:57 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:34:57 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/82 [00:00<?, ?it/s][A
+Streaming Steps:   6%|▌         | 5/82 [00:00<00:01, 44.76it/s][A
+Streaming Steps:  12%|█▏        | 10/82 [00:00<00:01, 45.63it/s][A
+Streaming Steps:  18%|█▊        | 15/82 [00:00<00:01, 45.80it/s][A
+Streaming Steps:  24%|██▍       | 20/82 [00:00<00:01, 45.95it/s][A
+Streaming Steps:  30%|███       | 25/82 [00:00<00:01, 45.98it/s][A
+Streaming Steps:  37%|███▋      | 30/82 [00:00<00:01, 46.07it/s][A
+Streaming Steps:  43%|████▎     | 35/82 [00:00<00:01, 46.14it/s][A
+Streaming Steps:  49%|████▉     | 40/82 [00:00<00:00, 46.13it/s][A
+Streaming Steps:  55%|█████▍    | 45/82 [00:00<00:00, 46.14it/s][A
+Streaming Steps:  61%|██████    | 50/82 [00:01<00:00, 46.10it/s][A
+Streaming Steps:  67%|██████▋   | 55/82 [00:01<00:00, 46.12it/s][A
+Streaming Steps:  73%|███████▎  | 60/82 [00:01<00:00, 46.14it/s][A
+Streaming Steps:  79%|███████▉  | 65/82 [00:01<00:00, 46.16it/s][A
+Streaming Steps:  85%|████████▌ | 70/82 [00:01<00:00, 46.17it/s][A
+Streaming Steps:  91%|█████████▏| 75/82 [00:01<00:00, 46.15it/s][A
+Streaming Steps:  98%|█████████▊| 80/82 [00:01<00:00, 46.13it/s][AStreaming Steps: 100%|██████████| 82/82 [00:01<00:00, 46.10it/s]
+Diarizing: 1it [00:04,  4.71s/it]Diarizing: 1it [00:04,  4.71s/it]
+[14:35:02] blend_w75/5db/EN2002d: 4 speakers, 1305 segments
+[NeMo I 2026-11-14 14:35:02 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:35:02 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/39 [00:00<?, ?it/s][A
+Streaming Steps:  13%|█▎        | 5/39 [00:00<00:00, 44.49it/s][A
+Streaming Steps:  26%|██▌       | 10/39 [00:00<00:00, 45.23it/s][A
+Streaming Steps:  38%|███▊      | 15/39 [00:00<00:00, 45.55it/s][A
+Streaming Steps:  51%|█████▏    | 20/39 [00:00<00:00, 45.74it/s][A
+Streaming Steps:  64%|██████▍   | 25/39 [00:00<00:00, 45.81it/s][A
+Streaming Steps:  77%|███████▋  | 30/39 [00:00<00:00, 45.82it/s][A
+Streaming Steps:  90%|████████▉ | 35/39 [00:00<00:00, 45.88it/s][AStreaming Steps: 100%|██████████| 39/39 [00:00<00:00, 45.82it/s]
+Diarizing: 1it [00:02,  2.25s/it]Diarizing: 1it [00:02,  2.25s/it]
+[14:35:04] blend_w75/5db/ES2004a: 3 speakers, 264 segments
+[NeMo I 2026-11-14 14:35:05 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:35:05 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/87 [00:00<?, ?it/s][A
+Streaming Steps:   6%|▌         | 5/87 [00:00<00:01, 44.83it/s][A
+Streaming Steps:  11%|█▏        | 10/87 [00:00<00:01, 45.63it/s][A
+Streaming Steps:  17%|█▋        | 15/87 [00:00<00:01, 45.93it/s][A
+Streaming Steps:  23%|██▎       | 20/87 [00:00<00:01, 45.73it/s][A
+Streaming Steps:  29%|██▊       | 25/87 [00:00<00:01, 45.82it/s][A
+Streaming Steps:  34%|███▍      | 30/87 [00:00<00:01, 45.92it/s][A
+Streaming Steps:  40%|████      | 35/87 [00:00<00:01, 46.05it/s][A
+Streaming Steps:  46%|████▌     | 40/87 [00:00<00:01, 46.13it/s][A
+Streaming Steps:  52%|█████▏    | 45/87 [00:00<00:00, 46.18it/s][A
+Streaming Steps:  57%|█████▋    | 50/87 [00:01<00:00, 46.21it/s][A
+Streaming Steps:  63%|██████▎   | 55/87 [00:01<00:00, 46.22it/s][A
+Streaming Steps:  69%|██████▉   | 60/87 [00:01<00:00, 45.77it/s][A
+Streaming Steps:  75%|███████▍  | 65/87 [00:01<00:00, 45.83it/s][A
+Streaming Steps:  80%|████████  | 70/87 [00:01<00:00, 45.81it/s][A
+Streaming Steps:  86%|████████▌ | 75/87 [00:01<00:00, 45.83it/s][A
+Streaming Steps:  92%|█████████▏| 80/87 [00:01<00:00, 45.84it/s][A
+Streaming Steps:  98%|█████████▊| 85/87 [00:01<00:00, 45.96it/s][AStreaming Steps: 100%|██████████| 87/87 [00:01<00:00, 45.97it/s]
+Diarizing: 1it [00:04,  4.97s/it]Diarizing: 1it [00:04,  4.97s/it]
+[14:35:10] blend_w75/5db/ES2004b: 4 speakers, 757 segments
+[NeMo I 2026-11-14 14:35:11 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:35:11 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/86 [00:00<?, ?it/s][A
+Streaming Steps:   6%|▌         | 5/86 [00:00<00:01, 42.50it/s][A
+Streaming Steps:  12%|█▏        | 10/86 [00:00<00:01, 44.40it/s][A
+Streaming Steps:  17%|█▋        | 15/86 [00:00<00:01, 45.16it/s][A
+Streaming Steps:  23%|██▎       | 20/86 [00:00<00:01, 45.54it/s][A
+Streaming Steps:  29%|██▉       | 25/86 [00:00<00:01, 45.76it/s][A
+Streaming Steps:  35%|███▍      | 30/86 [00:00<00:01, 45.82it/s][A
+Streaming Steps:  41%|████      | 35/86 [00:00<00:01, 45.86it/s][A
+Streaming Steps:  47%|████▋     | 40/86 [00:00<00:01, 45.94it/s][A
+Streaming Steps:  52%|█████▏    | 45/86 [00:00<00:00, 45.95it/s][A
+Streaming Steps:  58%|█████▊    | 50/86 [00:01<00:00, 45.94it/s][A
+Streaming Steps:  64%|██████▍   | 55/86 [00:01<00:00, 45.96it/s][A
+Streaming Steps:  70%|██████▉   | 60/86 [00:01<00:00, 45.99it/s][A
+Streaming Steps:  76%|███████▌  | 65/86 [00:01<00:00, 45.94it/s][A
+Streaming Steps:  81%|████████▏ | 70/86 [00:01<00:00, 45.96it/s][A
+Streaming Steps:  87%|████████▋ | 75/86 [00:01<00:00, 45.67it/s][A
+Streaming Steps:  93%|█████████▎| 80/86 [00:01<00:00, 45.67it/s][A
+Streaming Steps:  99%|█████████▉| 85/86 [00:01<00:00, 45.74it/s][AStreaming Steps: 100%|██████████| 86/86 [00:01<00:00, 45.71it/s]
+Diarizing: 1it [00:04,  4.96s/it]Diarizing: 1it [00:04,  4.96s/it]
+[14:35:16] blend_w75/5db/ES2004c: 4 speakers, 768 segments
+[NeMo I 2026-11-14 14:35:17 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:35:17 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/82 [00:00<?, ?it/s][A
+Streaming Steps:   6%|▌         | 5/82 [00:00<00:01, 45.01it/s][A
+Streaming Steps:  12%|█▏        | 10/82 [00:00<00:01, 45.73it/s][A
+Streaming Steps:  18%|█▊        | 15/82 [00:00<00:01, 46.01it/s][A
+Streaming Steps:  24%|██▍       | 20/82 [00:00<00:01, 45.42it/s][A
+Streaming Steps:  30%|███       | 25/82 [00:00<00:01, 45.60it/s][A
+Streaming Steps:  37%|███▋      | 30/82 [00:00<00:01, 45.73it/s][A
+Streaming Steps:  43%|████▎     | 35/82 [00:00<00:01, 45.90it/s][A
+Streaming Steps:  49%|████▉     | 40/82 [00:00<00:00, 45.93it/s][A
+Streaming Steps:  55%|█████▍    | 45/82 [00:00<00:00, 46.04it/s][A
+Streaming Steps:  61%|██████    | 50/82 [00:01<00:00, 46.09it/s][A
+Streaming Steps:  67%|██████▋   | 55/82 [00:01<00:00, 46.12it/s][A
+Streaming Steps:  73%|███████▎  | 60/82 [00:01<00:00, 46.18it/s][A
+Streaming Steps:  79%|███████▉  | 65/82 [00:01<00:00, 46.23it/s][A
+Streaming Steps:  85%|████████▌ | 70/82 [00:01<00:00, 46.24it/s][A
+Streaming Steps:  91%|█████████▏| 75/82 [00:01<00:00, 46.38it/s][A
+Streaming Steps:  98%|█████████▊| 80/82 [00:01<00:00, 46.51it/s][AStreaming Steps: 100%|██████████| 82/82 [00:01<00:00, 46.12it/s]
+Diarizing: 1it [00:04,  4.69s/it]Diarizing: 1it [00:04,  4.69s/it]
+[14:35:22] blend_w75/5db/ES2004d: 4 speakers, 1046 segments
+[NeMo I 2026-11-14 14:35:22 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:35:22 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/31 [00:00<?, ?it/s][A
+Streaming Steps:  16%|█▌        | 5/31 [00:00<00:00, 44.91it/s][A
+Streaming Steps:  32%|███▏      | 10/31 [00:00<00:00, 45.60it/s][A
+Streaming Steps:  48%|████▊     | 15/31 [00:00<00:00, 46.18it/s][A
+Streaming Steps:  65%|██████▍   | 20/31 [00:00<00:00, 46.50it/s][A
+Streaming Steps:  81%|████████  | 25/31 [00:00<00:00, 46.70it/s][A
+Streaming Steps:  97%|█████████▋| 30/31 [00:00<00:00, 46.33it/s][AStreaming Steps: 100%|██████████| 31/31 [00:00<00:00, 46.29it/s]
+Diarizing: 1it [00:01,  1.79s/it]Diarizing: 1it [00:01,  1.79s/it]
+[14:35:24] blend_w75/5db/IS1009a: 4 speakers, 276 segments
+[NeMo I 2026-11-14 14:35:25 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:35:25 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/76 [00:00<?, ?it/s][A
+Streaming Steps:   7%|▋         | 5/76 [00:00<00:01, 44.82it/s][A
+Streaming Steps:  13%|█▎        | 10/76 [00:00<00:01, 45.60it/s][A
+Streaming Steps:  20%|█▉        | 15/76 [00:00<00:01, 45.94it/s][A
+Streaming Steps:  26%|██▋       | 20/76 [00:00<00:01, 46.07it/s][A
+Streaming Steps:  33%|███▎      | 25/76 [00:00<00:01, 46.17it/s][A
+Streaming Steps:  39%|███▉      | 30/76 [00:00<00:00, 46.23it/s][A
+Streaming Steps:  46%|████▌     | 35/76 [00:00<00:00, 46.29it/s][A
+Streaming Steps:  53%|█████▎    | 40/76 [00:00<00:00, 46.31it/s][A
+Streaming Steps:  59%|█████▉    | 45/76 [00:00<00:00, 46.32it/s][A
+Streaming Steps:  66%|██████▌   | 50/76 [00:01<00:00, 46.28it/s][A
+Streaming Steps:  72%|███████▏  | 55/76 [00:01<00:00, 46.28it/s][A
+Streaming Steps:  79%|███████▉  | 60/76 [00:01<00:00, 46.31it/s][A
+Streaming Steps:  86%|████████▌ | 65/76 [00:01<00:00, 46.30it/s][A
+Streaming Steps:  92%|█████████▏| 70/76 [00:01<00:00, 46.29it/s][A
+Streaming Steps:  99%|█████████▊| 75/76 [00:01<00:00, 46.26it/s][AStreaming Steps: 100%|██████████| 76/76 [00:01<00:00, 46.24it/s]
+Diarizing: 1it [00:04,  4.35s/it]Diarizing: 1it [00:04,  4.35s/it]
+[14:35:29] blend_w75/5db/IS1009b: 4 speakers, 447 segments
+[NeMo I 2026-11-14 14:35:30 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:35:30 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/67 [00:00<?, ?it/s][A
+Streaming Steps:   7%|▋         | 5/67 [00:00<00:01, 44.22it/s][A
+Streaming Steps:  15%|█▍        | 10/67 [00:00<00:01, 44.64it/s][A
+Streaming Steps:  22%|██▏       | 15/67 [00:00<00:01, 45.41it/s][A
+Streaming Steps:  30%|██▉       | 20/67 [00:00<00:01, 45.82it/s][A
+Streaming Steps:  37%|███▋      | 25/67 [00:00<00:00, 46.08it/s][A
+Streaming Steps:  45%|████▍     | 30/67 [00:00<00:00, 46.24it/s][A
+Streaming Steps:  52%|█████▏    | 35/67 [00:00<00:00, 46.30it/s][A
+Streaming Steps:  60%|█████▉    | 40/67 [00:00<00:00, 46.37it/s][A
+Streaming Steps:  67%|██████▋   | 45/67 [00:00<00:00, 46.43it/s][A
+Streaming Steps:  75%|███████▍  | 50/67 [00:01<00:00, 46.50it/s][A
+Streaming Steps:  82%|████████▏ | 55/67 [00:01<00:00, 46.58it/s][A
+Streaming Steps:  90%|████████▉ | 60/67 [00:01<00:00, 46.63it/s][A
+Streaming Steps:  97%|█████████▋| 65/67 [00:01<00:00, 46.69it/s][AStreaming Steps: 100%|██████████| 67/67 [00:01<00:00, 46.29it/s]
+Diarizing: 1it [00:03,  3.85s/it]Diarizing: 1it [00:03,  3.85s/it]
+[14:35:34] blend_w75/5db/IS1009c: 4 speakers, 480 segments
+[NeMo I 2026-11-14 14:35:35 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:35:35 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/72 [00:00<?, ?it/s][A
+Streaming Steps:   7%|▋         | 5/72 [00:00<00:01, 44.86it/s][A
+Streaming Steps:  14%|█▍        | 10/72 [00:00<00:01, 45.60it/s][A
+Streaming Steps:  21%|██        | 15/72 [00:00<00:01, 45.77it/s][A
+Streaming Steps:  28%|██▊       | 20/72 [00:00<00:01, 46.20it/s][A
+Streaming Steps:  35%|███▍      | 25/72 [00:00<00:01, 46.45it/s][A
+Streaming Steps:  42%|████▏     | 30/72 [00:00<00:00, 46.53it/s][A
+Streaming Steps:  49%|████▊     | 35/72 [00:00<00:00, 46.65it/s][A
+Streaming Steps:  56%|█████▌    | 40/72 [00:00<00:00, 46.71it/s][A
+Streaming Steps:  62%|██████▎   | 45/72 [00:00<00:00, 46.76it/s][A
+Streaming Steps:  69%|██████▉   | 50/72 [00:01<00:00, 46.80it/s][A
+Streaming Steps:  76%|███████▋  | 55/72 [00:01<00:00, 46.80it/s][A
+Streaming Steps:  83%|████████▎ | 60/72 [00:01<00:00, 46.81it/s][A
+Streaming Steps:  90%|█████████ | 65/72 [00:01<00:00, 46.75it/s][A
+Streaming Steps:  97%|█████████▋| 70/72 [00:01<00:00, 46.77it/s][AStreaming Steps: 100%|██████████| 72/72 [00:01<00:00, 46.62it/s]
+Diarizing: 1it [00:04,  4.10s/it]Diarizing: 1it [00:04,  4.10s/it]
+[14:35:39] blend_w75/5db/IS1009d: 4 speakers, 714 segments
+[NeMo I 2026-11-14 14:35:40 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:35:40 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/56 [00:00<?, ?it/s][A
+Streaming Steps:   9%|▉         | 5/56 [00:00<00:01, 45.00it/s][A
+Streaming Steps:  18%|█▊        | 10/56 [00:00<00:01, 45.42it/s][A
+Streaming Steps:  27%|██▋       | 15/56 [00:00<00:00, 45.62it/s][A
+Streaming Steps:  36%|███▌      | 20/56 [00:00<00:00, 45.82it/s][A
+Streaming Steps:  45%|████▍     | 25/56 [00:00<00:00, 45.97it/s][A
+Streaming Steps:  54%|█████▎    | 30/56 [00:00<00:00, 46.01it/s][A
+Streaming Steps:  62%|██████▎   | 35/56 [00:00<00:00, 45.45it/s][A
+Streaming Steps:  71%|███████▏  | 40/56 [00:00<00:00, 44.96it/s][A
+Streaming Steps:  80%|████████  | 45/56 [00:00<00:00, 44.84it/s][A
+Streaming Steps:  89%|████████▉ | 50/56 [00:01<00:00, 45.18it/s][A
+Streaming Steps:  98%|█████████▊| 55/56 [00:01<00:00, 45.48it/s][AStreaming Steps: 100%|██████████| 56/56 [00:01<00:00, 45.43it/s]
+Diarizing: 1it [00:03,  3.23s/it]Diarizing: 1it [00:03,  3.23s/it]
+[14:35:43] blend_w75/5db/TS3003a: 4 speakers, 441 segments
+[NeMo I 2026-11-14 14:35:44 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:35:44 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/82 [00:00<?, ?it/s][A
+Streaming Steps:   6%|▌         | 5/82 [00:00<00:01, 44.67it/s][A
+Streaming Steps:  12%|█▏        | 10/82 [00:00<00:01, 45.43it/s][A
+Streaming Steps:  18%|█▊        | 15/82 [00:00<00:01, 45.59it/s][A
+Streaming Steps:  24%|██▍       | 20/82 [00:00<00:01, 45.74it/s][A
+Streaming Steps:  30%|███       | 25/82 [00:00<00:01, 45.92it/s][A
+Streaming Steps:  37%|███▋      | 30/82 [00:00<00:01, 46.18it/s][A
+Streaming Steps:  43%|████▎     | 35/82 [00:00<00:01, 46.34it/s][A
+Streaming Steps:  49%|████▉     | 40/82 [00:00<00:00, 46.49it/s][A
+Streaming Steps:  55%|█████▍    | 45/82 [00:00<00:00, 46.48it/s][A
+Streaming Steps:  61%|██████    | 50/82 [00:01<00:00, 46.55it/s][A
+Streaming Steps:  67%|██████▋   | 55/82 [00:01<00:00, 46.63it/s][A
+Streaming Steps:  73%|███████▎  | 60/82 [00:01<00:00, 46.61it/s][A
+Streaming Steps:  79%|███████▉  | 65/82 [00:01<00:00, 46.62it/s][A
+Streaming Steps:  85%|████████▌ | 70/82 [00:01<00:00, 46.58it/s][A
+Streaming Steps:  91%|█████████▏| 75/82 [00:01<00:00, 46.58it/s][A
+Streaming Steps:  98%|█████████▊| 80/82 [00:01<00:00, 46.65it/s][AStreaming Steps: 100%|██████████| 82/82 [00:01<00:00, 46.40it/s]
+Diarizing: 1it [00:04,  4.67s/it]Diarizing: 1it [00:04,  4.67s/it]
+[14:35:49] blend_w75/5db/TS3003b: 4 speakers, 780 segments
+[NeMo I 2026-11-14 14:35:50 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:35:50 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/95 [00:00<?, ?it/s][A
+Streaming Steps:   5%|▌         | 5/95 [00:00<00:02, 44.79it/s][A
+Streaming Steps:  11%|█         | 10/95 [00:00<00:01, 45.70it/s][A
+Streaming Steps:  16%|█▌        | 15/95 [00:00<00:01, 45.99it/s][A
+Streaming Steps:  21%|██        | 20/95 [00:00<00:01, 46.10it/s][A
+Streaming Steps:  26%|██▋       | 25/95 [00:00<00:01, 46.18it/s][A
+Streaming Steps:  32%|███▏      | 30/95 [00:00<00:01, 46.18it/s][A
+Streaming Steps:  37%|███▋      | 35/95 [00:00<00:01, 46.20it/s][A
+Streaming Steps:  42%|████▏     | 40/95 [00:00<00:01, 46.23it/s][A
+Streaming Steps:  47%|████▋     | 45/95 [00:00<00:01, 46.20it/s][A
+Streaming Steps:  53%|█████▎    | 50/95 [00:01<00:00, 46.26it/s][A
+Streaming Steps:  58%|█████▊    | 55/95 [00:01<00:00, 46.30it/s][A
+Streaming Steps:  63%|██████▎   | 60/95 [00:01<00:00, 46.31it/s][A
+Streaming Steps:  68%|██████▊   | 65/95 [00:01<00:00, 46.30it/s][A
+Streaming Steps:  74%|███████▎  | 70/95 [00:01<00:00, 46.31it/s][A
+Streaming Steps:  79%|███████▉  | 75/95 [00:01<00:00, 46.23it/s][A
+Streaming Steps:  84%|████████▍ | 80/95 [00:01<00:00, 46.24it/s][A
+Streaming Steps:  89%|████████▉ | 85/95 [00:01<00:00, 46.26it/s][A
+Streaming Steps:  95%|█████████▍| 90/95 [00:01<00:00, 46.27it/s][A
+Streaming Steps: 100%|██████████| 95/95 [00:02<00:00, 46.47it/s][AStreaming Steps: 100%|██████████| 95/95 [00:02<00:00, 46.23it/s]
+Diarizing: 1it [00:05,  5.41s/it]Diarizing: 1it [00:05,  5.41s/it]
+[14:35:55] blend_w75/5db/TS3003c: 4 speakers, 618 segments
+[NeMo I 2026-11-14 14:35:56 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:35:56 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/97 [00:00<?, ?it/s][A
+Streaming Steps:   5%|▌         | 5/97 [00:00<00:02, 45.00it/s][A
+Streaming Steps:  10%|█         | 10/97 [00:00<00:01, 45.70it/s][A
+Streaming Steps:  15%|█▌        | 15/97 [00:00<00:01, 45.95it/s][A
+Streaming Steps:  21%|██        | 20/97 [00:00<00:01, 46.15it/s][A
+Streaming Steps:  26%|██▌       | 25/97 [00:00<00:01, 46.19it/s][A
+Streaming Steps:  31%|███       | 30/97 [00:00<00:01, 46.24it/s][A
+Streaming Steps:  36%|███▌      | 35/97 [00:00<00:01, 46.31it/s][A
+Streaming Steps:  41%|████      | 40/97 [00:00<00:01, 45.60it/s][A
+Streaming Steps:  46%|████▋     | 45/97 [00:00<00:01, 46.00it/s][A
+Streaming Steps:  52%|█████▏    | 50/97 [00:01<00:01, 46.21it/s][A
+Streaming Steps:  57%|█████▋    | 55/97 [00:01<00:00, 46.31it/s][A
+Streaming Steps:  62%|██████▏   | 60/97 [00:01<00:00, 46.48it/s][A
+Streaming Steps:  67%|██████▋   | 65/97 [00:01<00:00, 46.61it/s][A
+Streaming Steps:  72%|███████▏  | 70/97 [00:01<00:00, 46.73it/s][A
+Streaming Steps:  77%|███████▋  | 75/97 [00:01<00:00, 46.83it/s][A
+Streaming Steps:  82%|████████▏ | 80/97 [00:01<00:00, 46.82it/s][A
+Streaming Steps:  88%|████████▊ | 85/97 [00:01<00:00, 46.86it/s][A
+Streaming Steps:  93%|█████████▎| 90/97 [00:01<00:00, 46.86it/s][A
+Streaming Steps:  98%|█████████▊| 95/97 [00:02<00:00, 46.86it/s][AStreaming Steps: 100%|██████████| 97/97 [00:02<00:00, 46.48it/s]
+Diarizing: 1it [00:05,  5.52s/it]Diarizing: 1it [00:05,  5.52s/it]
+[14:36:02] blend_w75/5db/TS3003d: 4 speakers, 1110 segments
+[NeMo I 2026-11-14 14:36:03 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:36:03 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/79 [00:00<?, ?it/s][A
+Streaming Steps:   6%|▋         | 5/79 [00:00<00:01, 44.84it/s][A
+Streaming Steps:  13%|█▎        | 10/79 [00:00<00:01, 45.61it/s][A
+Streaming Steps:  19%|█▉        | 15/79 [00:00<00:01, 45.90it/s][A
+Streaming Steps:  25%|██▌       | 20/79 [00:00<00:01, 46.03it/s][A
+Streaming Steps:  32%|███▏      | 25/79 [00:00<00:01, 46.09it/s][A
+Streaming Steps:  38%|███▊      | 30/79 [00:00<00:01, 46.12it/s][A
+Streaming Steps:  44%|████▍     | 35/79 [00:00<00:00, 46.07it/s][A
+Streaming Steps:  51%|█████     | 40/79 [00:00<00:00, 46.08it/s][A
+Streaming Steps:  57%|█████▋    | 45/79 [00:00<00:00, 46.15it/s][A
+Streaming Steps:  63%|██████▎   | 50/79 [00:01<00:00, 46.17it/s][A
+Streaming Steps:  70%|██████▉   | 55/79 [00:01<00:00, 46.18it/s][A
+Streaming Steps:  76%|███████▌  | 60/79 [00:01<00:00, 46.13it/s][A
+Streaming Steps:  82%|████████▏ | 65/79 [00:01<00:00, 46.14it/s][A
+Streaming Steps:  89%|████████▊ | 70/79 [00:01<00:00, 46.14it/s][A
+Streaming Steps:  95%|█████████▍| 75/79 [00:01<00:00, 46.15it/s][AStreaming Steps: 100%|██████████| 79/79 [00:01<00:00, 46.09it/s]
+Diarizing: 1it [00:04,  4.54s/it]Diarizing: 1it [00:04,  4.54s/it]
+[14:36:07] blend_w75/sdm/EN2002a: 4 speakers, 1322 segments
+[NeMo I 2026-11-14 14:36:08 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:36:08 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/66 [00:00<?, ?it/s][A
+Streaming Steps:   8%|▊         | 5/66 [00:00<00:01, 44.95it/s][A
+Streaming Steps:  15%|█▌        | 10/66 [00:00<00:01, 45.65it/s][A
+Streaming Steps:  23%|██▎       | 15/66 [00:00<00:01, 45.91it/s][A
+Streaming Steps:  30%|███       | 20/66 [00:00<00:00, 46.00it/s][A
+Streaming Steps:  38%|███▊      | 25/66 [00:00<00:00, 45.29it/s][A
+Streaming Steps:  45%|████▌     | 30/66 [00:00<00:00, 45.58it/s][A
+Streaming Steps:  53%|█████▎    | 35/66 [00:00<00:00, 45.83it/s][A
+Streaming Steps:  61%|██████    | 40/66 [00:00<00:00, 46.01it/s][A
+Streaming Steps:  68%|██████▊   | 45/66 [00:00<00:00, 46.25it/s][A
+Streaming Steps:  76%|███████▌  | 50/66 [00:01<00:00, 46.41it/s][A
+Streaming Steps:  83%|████████▎ | 55/66 [00:01<00:00, 46.51it/s][A
+Streaming Steps:  91%|█████████ | 60/66 [00:01<00:00, 46.63it/s][A
+Streaming Steps:  98%|█████████▊| 65/66 [00:01<00:00, 46.76it/s][AStreaming Steps: 100%|██████████| 66/66 [00:01<00:00, 46.23it/s]
+Diarizing: 1it [00:03,  3.78s/it]Diarizing: 1it [00:03,  3.78s/it]
+[14:36:12] blend_w75/sdm/EN2002b: 4 speakers, 918 segments
+[NeMo I 2026-11-14 14:36:13 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:36:13 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/110 [00:00<?, ?it/s][A
+Streaming Steps:   5%|▍         | 5/110 [00:00<00:02, 45.01it/s][A
+Streaming Steps:   9%|▉         | 10/110 [00:00<00:02, 45.54it/s][A
+Streaming Steps:  14%|█▎        | 15/110 [00:00<00:02, 45.84it/s][A
+Streaming Steps:  18%|█▊        | 20/110 [00:00<00:01, 46.00it/s][A
+Streaming Steps:  23%|██▎       | 25/110 [00:00<00:01, 46.08it/s][A
+Streaming Steps:  27%|██▋       | 30/110 [00:00<00:01, 46.17it/s][A
+Streaming Steps:  32%|███▏      | 35/110 [00:00<00:01, 46.22it/s][A
+Streaming Steps:  36%|███▋      | 40/110 [00:00<00:01, 46.23it/s][A
+Streaming Steps:  41%|████      | 45/110 [00:00<00:01, 46.20it/s][A
+Streaming Steps:  45%|████▌     | 50/110 [00:01<00:01, 46.24it/s][A
+Streaming Steps:  50%|█████     | 55/110 [00:01<00:01, 46.15it/s][A
+Streaming Steps:  55%|█████▍    | 60/110 [00:01<00:01, 46.01it/s][A
+Streaming Steps:  59%|█████▉    | 65/110 [00:01<00:00, 46.08it/s][A
+Streaming Steps:  64%|██████▎   | 70/110 [00:01<00:00, 46.13it/s][A
+Streaming Steps:  68%|██████▊   | 75/110 [00:01<00:00, 46.14it/s][A
+Streaming Steps:  73%|███████▎  | 80/110 [00:01<00:00, 46.14it/s][A
+Streaming Steps:  77%|███████▋  | 85/110 [00:01<00:00, 46.10it/s][A
+Streaming Steps:  82%|████████▏ | 90/110 [00:01<00:00, 46.12it/s][A
+Streaming Steps:  86%|████████▋ | 95/110 [00:02<00:00, 46.15it/s][A
+Streaming Steps:  91%|█████████ | 100/110 [00:02<00:00, 46.17it/s][A
+Streaming Steps:  95%|█████████▌| 105/110 [00:02<00:00, 46.14it/s][A
+Streaming Steps: 100%|██████████| 110/110 [00:02<00:00, 46.38it/s][AStreaming Steps: 100%|██████████| 110/110 [00:02<00:00, 46.13it/s]
+Diarizing: 1it [00:06,  6.29s/it]Diarizing: 1it [00:06,  6.29s/it]
+[14:36:19] blend_w75/sdm/EN2002c: 4 speakers, 1454 segments
+[NeMo I 2026-11-14 14:36:20 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:36:20 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/82 [00:00<?, ?it/s][A
+Streaming Steps:   6%|▌         | 5/82 [00:00<00:01, 44.75it/s][A
+Streaming Steps:  12%|█▏        | 10/82 [00:00<00:01, 45.49it/s][A
+Streaming Steps:  18%|█▊        | 15/82 [00:00<00:01, 45.78it/s][A
+Streaming Steps:  24%|██▍       | 20/82 [00:00<00:01, 45.94it/s][A
+Streaming Steps:  30%|███       | 25/82 [00:00<00:01, 46.04it/s][A
+Streaming Steps:  37%|███▋      | 30/82 [00:00<00:01, 46.12it/s][A
+Streaming Steps:  43%|████▎     | 35/82 [00:00<00:01, 46.14it/s][A
+Streaming Steps:  49%|████▉     | 40/82 [00:00<00:00, 46.16it/s][A
+Streaming Steps:  55%|█████▍    | 45/82 [00:00<00:00, 46.15it/s][A
+Streaming Steps:  61%|██████    | 50/82 [00:01<00:00, 46.17it/s][A
+Streaming Steps:  67%|██████▋   | 55/82 [00:01<00:00, 46.15it/s][A
+Streaming Steps:  73%|███████▎  | 60/82 [00:01<00:00, 46.17it/s][A
+Streaming Steps:  79%|███████▉  | 65/82 [00:01<00:00, 46.17it/s][A
+Streaming Steps:  85%|████████▌ | 70/82 [00:01<00:00, 46.20it/s][A
+Streaming Steps:  91%|█████████▏| 75/82 [00:01<00:00, 46.16it/s][A
+Streaming Steps:  98%|█████████▊| 80/82 [00:01<00:00, 46.15it/s][AStreaming Steps: 100%|██████████| 82/82 [00:01<00:00, 46.12it/s]
+Diarizing: 1it [00:04,  4.68s/it]Diarizing: 1it [00:04,  4.68s/it]
+[14:36:25] blend_w75/sdm/EN2002d: 4 speakers, 1364 segments
+[NeMo I 2026-11-14 14:36:26 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:36:26 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/39 [00:00<?, ?it/s][A
+Streaming Steps:  13%|█▎        | 5/39 [00:00<00:00, 44.69it/s][A
+Streaming Steps:  26%|██▌       | 10/39 [00:00<00:00, 45.37it/s][A
+Streaming Steps:  38%|███▊      | 15/39 [00:00<00:00, 45.74it/s][A
+Streaming Steps:  51%|█████▏    | 20/39 [00:00<00:00, 45.95it/s][A
+Streaming Steps:  64%|██████▍   | 25/39 [00:00<00:00, 46.07it/s][A
+Streaming Steps:  77%|███████▋  | 30/39 [00:00<00:00, 46.10it/s][A
+Streaming Steps:  90%|████████▉ | 35/39 [00:00<00:00, 46.12it/s][AStreaming Steps: 100%|██████████| 39/39 [00:00<00:00, 46.02it/s]
+Diarizing: 1it [00:02,  2.25s/it]Diarizing: 1it [00:02,  2.25s/it]
+[14:36:28] blend_w75/sdm/ES2004a: 4 speakers, 453 segments
+[NeMo I 2026-11-14 14:36:29 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:36:29 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/87 [00:00<?, ?it/s][A
+Streaming Steps:   6%|▌         | 5/87 [00:00<00:01, 45.12it/s][A
+Streaming Steps:  11%|█▏        | 10/87 [00:00<00:01, 45.91it/s][A
+Streaming Steps:  17%|█▋        | 15/87 [00:00<00:01, 46.21it/s][A
+Streaming Steps:  23%|██▎       | 20/87 [00:00<00:01, 46.35it/s][A
+Streaming Steps:  29%|██▊       | 25/87 [00:00<00:01, 46.46it/s][A
+Streaming Steps:  34%|███▍      | 30/87 [00:00<00:01, 46.50it/s][A
+Streaming Steps:  40%|████      | 35/87 [00:00<00:01, 46.49it/s][A
+Streaming Steps:  46%|████▌     | 40/87 [00:00<00:01, 46.48it/s][A
+Streaming Steps:  52%|█████▏    | 45/87 [00:00<00:00, 46.52it/s][A
+Streaming Steps:  57%|█████▋    | 50/87 [00:01<00:00, 46.54it/s][A
+Streaming Steps:  63%|██████▎   | 55/87 [00:01<00:00, 46.51it/s][A
+Streaming Steps:  69%|██████▉   | 60/87 [00:01<00:00, 46.55it/s][A
+Streaming Steps:  75%|███████▍  | 65/87 [00:01<00:00, 46.51it/s][A
+Streaming Steps:  80%|████████  | 70/87 [00:01<00:00, 46.55it/s][A
+Streaming Steps:  86%|████████▌ | 75/87 [00:01<00:00, 46.54it/s][A
+Streaming Steps:  92%|█████████▏| 80/87 [00:01<00:00, 46.50it/s][A
+Streaming Steps:  98%|█████████▊| 85/87 [00:01<00:00, 46.45it/s][AStreaming Steps: 100%|██████████| 87/87 [00:01<00:00, 46.46it/s]
+Diarizing: 1it [00:04,  4.96s/it]Diarizing: 1it [00:04,  4.96s/it]
+[14:36:34] blend_w75/sdm/ES2004b: 4 speakers, 786 segments
+[NeMo I 2026-11-14 14:36:35 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:36:35 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/86 [00:00<?, ?it/s][A
+Streaming Steps:   6%|▌         | 5/86 [00:00<00:01, 44.90it/s][A
+Streaming Steps:  12%|█▏        | 10/86 [00:00<00:01, 45.61it/s][A
+Streaming Steps:  17%|█▋        | 15/86 [00:00<00:01, 45.83it/s][A
+Streaming Steps:  23%|██▎       | 20/86 [00:00<00:01, 45.96it/s][A
+Streaming Steps:  29%|██▉       | 25/86 [00:00<00:01, 46.01it/s][A
+Streaming Steps:  35%|███▍      | 30/86 [00:00<00:01, 46.06it/s][A
+Streaming Steps:  41%|████      | 35/86 [00:00<00:01, 46.05it/s][A
+Streaming Steps:  47%|████▋     | 40/86 [00:00<00:00, 46.10it/s][A
+Streaming Steps:  52%|█████▏    | 45/86 [00:00<00:00, 46.09it/s][A
+Streaming Steps:  58%|█████▊    | 50/86 [00:01<00:00, 46.13it/s][A
+Streaming Steps:  64%|██████▍   | 55/86 [00:01<00:00, 46.10it/s][A
+Streaming Steps:  70%|██████▉   | 60/86 [00:01<00:00, 46.11it/s][A
+Streaming Steps:  76%|███████▌  | 65/86 [00:01<00:00, 46.13it/s][A
+Streaming Steps:  81%|████████▏ | 70/86 [00:01<00:00, 46.15it/s][A
+Streaming Steps:  87%|████████▋ | 75/86 [00:01<00:00, 46.15it/s][A
+Streaming Steps:  93%|█████████▎| 80/86 [00:01<00:00, 46.12it/s][A
+Streaming Steps:  99%|█████████▉| 85/86 [00:01<00:00, 46.13it/s][AStreaming Steps: 100%|██████████| 86/86 [00:01<00:00, 46.06it/s]
+Diarizing: 1it [00:04,  4.93s/it]Diarizing: 1it [00:04,  4.93s/it]
+[14:36:40] blend_w75/sdm/ES2004c: 4 speakers, 842 segments
+[NeMo I 2026-11-14 14:36:41 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:36:41 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/82 [00:00<?, ?it/s][A
+Streaming Steps:   6%|▌         | 5/82 [00:00<00:01, 44.86it/s][A
+Streaming Steps:  12%|█▏        | 10/82 [00:00<00:01, 45.60it/s][A
+Streaming Steps:  18%|█▊        | 15/82 [00:00<00:01, 45.88it/s][A
+Streaming Steps:  24%|██▍       | 20/82 [00:00<00:01, 46.01it/s][A
+Streaming Steps:  30%|███       | 25/82 [00:00<00:01, 46.07it/s][A
+Streaming Steps:  37%|███▋      | 30/82 [00:00<00:01, 46.13it/s][A
+Streaming Steps:  43%|████▎     | 35/82 [00:00<00:01, 46.16it/s][A
+Streaming Steps:  49%|████▉     | 40/82 [00:00<00:00, 46.18it/s][A
+Streaming Steps:  55%|█████▍    | 45/82 [00:00<00:00, 46.13it/s][A
+Streaming Steps:  61%|██████    | 50/82 [00:01<00:00, 46.18it/s][A
+Streaming Steps:  67%|██████▋   | 55/82 [00:01<00:00, 46.23it/s][A
+Streaming Steps:  73%|███████▎  | 60/82 [00:01<00:00, 46.21it/s][A
+Streaming Steps:  79%|███████▉  | 65/82 [00:01<00:00, 46.24it/s][A
+Streaming Steps:  85%|████████▌ | 70/82 [00:01<00:00, 46.17it/s][A
+Streaming Steps:  91%|█████████▏| 75/82 [00:01<00:00, 46.18it/s][A
+Streaming Steps:  98%|█████████▊| 80/82 [00:01<00:00, 46.20it/s][AStreaming Steps: 100%|██████████| 82/82 [00:01<00:00, 46.14it/s]
+Diarizing: 1it [00:04,  4.69s/it]Diarizing: 1it [00:04,  4.70s/it]
+[14:36:45] blend_w75/sdm/ES2004d: 4 speakers, 870 segments
+[NeMo I 2026-11-14 14:36:46 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:36:46 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/31 [00:00<?, ?it/s][A
+Streaming Steps:  16%|█▌        | 5/31 [00:00<00:00, 44.85it/s][A
+Streaming Steps:  32%|███▏      | 10/31 [00:00<00:00, 45.60it/s][A
+Streaming Steps:  48%|████▊     | 15/31 [00:00<00:00, 45.84it/s][A
+Streaming Steps:  65%|██████▍   | 20/31 [00:00<00:00, 46.02it/s][A
+Streaming Steps:  81%|████████  | 25/31 [00:00<00:00, 46.09it/s][A
+Streaming Steps:  97%|█████████▋| 30/31 [00:00<00:00, 46.10it/s][AStreaming Steps: 100%|██████████| 31/31 [00:00<00:00, 45.98it/s]
+Diarizing: 1it [00:01,  1.79s/it]Diarizing: 1it [00:01,  1.79s/it]
+[14:36:48] blend_w75/sdm/IS1009a: 4 speakers, 286 segments
+[NeMo I 2026-11-14 14:36:48 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:36:48 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/76 [00:00<?, ?it/s][A
+Streaming Steps:   7%|▋         | 5/76 [00:00<00:01, 45.05it/s][A
+Streaming Steps:  13%|█▎        | 10/76 [00:00<00:01, 45.69it/s][A
+Streaming Steps:  20%|█▉        | 15/76 [00:00<00:01, 45.97it/s][A
+Streaming Steps:  26%|██▋       | 20/76 [00:00<00:01, 46.08it/s][A
+Streaming Steps:  33%|███▎      | 25/76 [00:00<00:01, 46.40it/s][A
+Streaming Steps:  39%|███▉      | 30/76 [00:00<00:00, 46.59it/s][A
+Streaming Steps:  46%|████▌     | 35/76 [00:00<00:00, 46.71it/s][A
+Streaming Steps:  53%|█████▎    | 40/76 [00:00<00:00, 46.81it/s][A
+Streaming Steps:  59%|█████▉    | 45/76 [00:00<00:00, 46.88it/s][A
+Streaming Steps:  66%|██████▌   | 50/76 [00:01<00:00, 46.90it/s][A
+Streaming Steps:  72%|███████▏  | 55/76 [00:01<00:00, 46.94it/s][A
+Streaming Steps:  79%|███████▉  | 60/76 [00:01<00:00, 46.60it/s][A
+Streaming Steps:  86%|████████▌ | 65/76 [00:01<00:00, 46.65it/s][A
+Streaming Steps:  92%|█████████▏| 70/76 [00:01<00:00, 46.74it/s][A
+Streaming Steps:  99%|█████████▊| 75/76 [00:01<00:00, 46.80it/s][AStreaming Steps: 100%|██████████| 76/76 [00:01<00:00, 46.66it/s]
+Diarizing: 1it [00:04,  4.33s/it]Diarizing: 1it [00:04,  4.33s/it]
+[14:36:53] blend_w75/sdm/IS1009b: 4 speakers, 478 segments
+[NeMo I 2026-11-14 14:36:54 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:36:54 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/67 [00:00<?, ?it/s][A
+Streaming Steps:   7%|▋         | 5/67 [00:00<00:01, 45.02it/s][A
+Streaming Steps:  15%|█▍        | 10/67 [00:00<00:01, 45.71it/s][A
+Streaming Steps:  22%|██▏       | 15/67 [00:00<00:01, 45.88it/s][A
+Streaming Steps:  30%|██▉       | 20/67 [00:00<00:01, 46.02it/s][A
+Streaming Steps:  37%|███▋      | 25/67 [00:00<00:00, 45.30it/s][A
+Streaming Steps:  45%|████▍     | 30/67 [00:00<00:00, 45.54it/s][A
+Streaming Steps:  52%|█████▏    | 35/67 [00:00<00:00, 45.76it/s][A
+Streaming Steps:  60%|█████▉    | 40/67 [00:00<00:00, 45.92it/s][A
+Streaming Steps:  67%|██████▋   | 45/67 [00:00<00:00, 45.98it/s][A
+Streaming Steps:  75%|███████▍  | 50/67 [00:01<00:00, 46.02it/s][A
+Streaming Steps:  82%|████████▏ | 55/67 [00:01<00:00, 46.10it/s][A
+Streaming Steps:  90%|████████▉ | 60/67 [00:01<00:00, 46.07it/s][A
+Streaming Steps:  97%|█████████▋| 65/67 [00:01<00:00, 46.13it/s][AStreaming Steps: 100%|██████████| 67/67 [00:01<00:00, 45.92it/s]
+Diarizing: 1it [00:03,  3.86s/it]Diarizing: 1it [00:03,  3.86s/it]
+[14:36:57] blend_w75/sdm/IS1009c: 4 speakers, 432 segments
+[NeMo I 2026-11-14 14:36:58 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:36:58 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/72 [00:00<?, ?it/s][A
+Streaming Steps:   7%|▋         | 5/72 [00:00<00:01, 43.39it/s][A
+Streaming Steps:  14%|█▍        | 10/72 [00:00<00:01, 45.08it/s][A
+Streaming Steps:  21%|██        | 15/72 [00:00<00:01, 45.68it/s][A
+Streaming Steps:  28%|██▊       | 20/72 [00:00<00:01, 45.36it/s][A
+Streaming Steps:  35%|███▍      | 25/72 [00:00<00:01, 45.61it/s][A
+Streaming Steps:  42%|████▏     | 30/72 [00:00<00:00, 45.86it/s][A
+Streaming Steps:  49%|████▊     | 35/72 [00:00<00:00, 46.13it/s][A
+Streaming Steps:  56%|█████▌    | 40/72 [00:00<00:00, 46.27it/s][A
+Streaming Steps:  62%|██████▎   | 45/72 [00:00<00:00, 46.41it/s][A
+Streaming Steps:  69%|██████▉   | 50/72 [00:01<00:00, 46.51it/s][A
+Streaming Steps:  76%|███████▋  | 55/72 [00:01<00:00, 46.55it/s][A
+Streaming Steps:  83%|████████▎ | 60/72 [00:01<00:00, 46.46it/s][A
+Streaming Steps:  90%|█████████ | 65/72 [00:01<00:00, 46.54it/s][A
+Streaming Steps:  97%|█████████▋| 70/72 [00:01<00:00, 46.51it/s][AStreaming Steps: 100%|██████████| 72/72 [00:01<00:00, 46.21it/s]
+Diarizing: 1it [00:04,  4.13s/it]Diarizing: 1it [00:04,  4.13s/it]
+[14:37:02] blend_w75/sdm/IS1009d: 4 speakers, 707 segments
+[NeMo I 2026-11-14 14:37:03 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:37:03 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/56 [00:00<?, ?it/s][A
+Streaming Steps:   9%|▉         | 5/56 [00:00<00:01, 44.85it/s][A
+Streaming Steps:  18%|█▊        | 10/56 [00:00<00:01, 45.52it/s][A
+Streaming Steps:  27%|██▋       | 15/56 [00:00<00:00, 45.78it/s][A
+Streaming Steps:  36%|███▌      | 20/56 [00:00<00:00, 45.95it/s][A
+Streaming Steps:  45%|████▍     | 25/56 [00:00<00:00, 46.01it/s][A
+Streaming Steps:  54%|█████▎    | 30/56 [00:00<00:00, 46.08it/s][A
+Streaming Steps:  62%|██████▎   | 35/56 [00:00<00:00, 46.11it/s][A
+Streaming Steps:  71%|███████▏  | 40/56 [00:00<00:00, 46.14it/s][A
+Streaming Steps:  80%|████████  | 45/56 [00:00<00:00, 46.14it/s][A
+Streaming Steps:  89%|████████▉ | 50/56 [00:01<00:00, 46.17it/s][A
+Streaming Steps:  98%|█████████▊| 55/56 [00:01<00:00, 46.19it/s][AStreaming Steps: 100%|██████████| 56/56 [00:01<00:00, 46.10it/s]
+Diarizing: 1it [00:03,  3.20s/it]Diarizing: 1it [00:03,  3.20s/it]
+[14:37:06] blend_w75/sdm/TS3003a: 4 speakers, 515 segments
+[NeMo I 2026-11-14 14:37:07 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:37:07 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/82 [00:00<?, ?it/s][A
+Streaming Steps:   6%|▌         | 5/82 [00:00<00:01, 44.91it/s][A
+Streaming Steps:  12%|█▏        | 10/82 [00:00<00:01, 45.64it/s][A
+Streaming Steps:  18%|█▊        | 15/82 [00:00<00:01, 45.88it/s][A
+Streaming Steps:  24%|██▍       | 20/82 [00:00<00:01, 46.04it/s][A
+Streaming Steps:  30%|███       | 25/82 [00:00<00:01, 46.11it/s][A
+Streaming Steps:  37%|███▋      | 30/82 [00:00<00:01, 46.07it/s][A
+Streaming Steps:  43%|████▎     | 35/82 [00:00<00:01, 46.12it/s][A
+Streaming Steps:  49%|████▉     | 40/82 [00:00<00:00, 46.13it/s][A
+Streaming Steps:  55%|█████▍    | 45/82 [00:00<00:00, 46.17it/s][A
+Streaming Steps:  61%|██████    | 50/82 [00:01<00:00, 46.11it/s][A
+Streaming Steps:  67%|██████▋   | 55/82 [00:01<00:00, 46.04it/s][A
+Streaming Steps:  73%|███████▎  | 60/82 [00:01<00:00, 46.11it/s][A
+Streaming Steps:  79%|███████▉  | 65/82 [00:01<00:00, 46.27it/s][A
+Streaming Steps:  85%|████████▌ | 70/82 [00:01<00:00, 46.39it/s][A
+Streaming Steps:  91%|█████████▏| 75/82 [00:01<00:00, 46.43it/s][A
+Streaming Steps:  98%|█████████▊| 80/82 [00:01<00:00, 46.51it/s][AStreaming Steps: 100%|██████████| 82/82 [00:01<00:00, 46.24it/s]
+Diarizing: 1it [00:04,  4.68s/it]Diarizing: 1it [00:04,  4.68s/it]
+[14:37:12] blend_w75/sdm/TS3003b: 4 speakers, 757 segments
+[NeMo I 2026-11-14 14:37:13 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:37:13 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/95 [00:00<?, ?it/s][A
+Streaming Steps:   5%|▌         | 5/95 [00:00<00:02, 44.93it/s][A
+Streaming Steps:  11%|█         | 10/95 [00:00<00:01, 45.70it/s][A
+Streaming Steps:  16%|█▌        | 15/95 [00:00<00:01, 45.97it/s][A
+Streaming Steps:  21%|██        | 20/95 [00:00<00:01, 46.06it/s][A
+Streaming Steps:  26%|██▋       | 25/95 [00:00<00:01, 46.13it/s][A
+Streaming Steps:  32%|███▏      | 30/95 [00:00<00:01, 46.17it/s][A
+Streaming Steps:  37%|███▋      | 35/95 [00:00<00:01, 46.20it/s][A
+Streaming Steps:  42%|████▏     | 40/95 [00:00<00:01, 46.24it/s][A
+Streaming Steps:  47%|████▋     | 45/95 [00:00<00:01, 46.28it/s][A
+Streaming Steps:  53%|█████▎    | 50/95 [00:01<00:00, 46.29it/s][A
+Streaming Steps:  58%|█████▊    | 55/95 [00:01<00:00, 46.28it/s][A
+Streaming Steps:  63%|██████▎   | 60/95 [00:01<00:00, 46.28it/s][A
+Streaming Steps:  68%|██████▊   | 65/95 [00:01<00:00, 46.25it/s][A
+Streaming Steps:  74%|███████▎  | 70/95 [00:01<00:00, 46.25it/s][A
+Streaming Steps:  79%|███████▉  | 75/95 [00:01<00:00, 45.60it/s][A
+Streaming Steps:  84%|████████▍ | 80/95 [00:01<00:00, 45.65it/s][A
+Streaming Steps:  89%|████████▉ | 85/95 [00:01<00:00, 45.73it/s][A
+Streaming Steps:  95%|█████████▍| 90/95 [00:01<00:00, 45.79it/s][A
+Streaming Steps: 100%|██████████| 95/95 [00:02<00:00, 46.06it/s][AStreaming Steps: 100%|██████████| 95/95 [00:02<00:00, 46.04it/s]
+Diarizing: 1it [00:05,  5.45s/it]Diarizing: 1it [00:05,  5.45s/it]
+[14:37:19] blend_w75/sdm/TS3003c: 4 speakers, 803 segments
+[NeMo I 2026-11-14 14:37:20 vad_utils:89] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-11-14 14:37:20 dataloader:881] The following configuration keys are ignored by Lhotse dataloader: session_len_sec,num_spks,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/97 [00:00<?, ?it/s][A
+Streaming Steps:   5%|▌         | 5/97 [00:00<00:02, 45.20it/s][A
+Streaming Steps:  10%|█         | 10/97 [00:00<00:01, 45.89it/s][A
+Streaming Steps:  15%|█▌        | 15/97 [00:00<00:01, 46.07it/s][A
+Streaming Steps:  21%|██        | 20/97 [00:00<00:01, 46.26it/s][A
+Streaming Steps:  26%|██▌       | 25/97 [00:00<00:01, 46.40it/s][A
+Streaming Steps:  31%|███       | 30/97 [00:00<00:01, 46.46it/s][A
+Streaming Steps:  36%|███▌      | 35/97 [00:00<00:01, 46.42it/s][A
+Streaming Steps:  41%|████      | 40/97 [00:00<00:01, 46.45it/s][A
+Streaming Steps:  46%|████▋     | 45/97 [00:00<00:01, 46.43it/s][A
+Streaming Steps:  52%|█████▏    | 50/97 [00:01<00:01, 45.42it/s][A
+Streaming Steps:  57%|█████▋    | 55/97 [00:01<00:00, 45.67it/s][A
+Streaming Steps:  62%|██████▏   | 60/97 [00:01<00:00, 45.92it/s][A
+Streaming Steps:  67%|██████▋   | 65/97 [00:01<00:00, 46.09it/s][A
+Streaming Steps:  72%|███████▏  | 70/97 [00:01<00:00, 46.18it/s][A
+Streaming Steps:  77%|███████▋  | 75/97 [00:01<00:00, 46.28it/s][A
+Streaming Steps:  82%|████████▏ | 80/97 [00:01<00:00, 46.38it/s][A
+Streaming Steps:  88%|████████▊ | 85/97 [00:01<00:00, 46.42it/s][A
+Streaming Steps:  93%|█████████▎| 90/97 [00:01<00:00, 46.44it/s][A
+Streaming Steps:  98%|█████████▊| 95/97 [00:02<00:00, 46.48it/s][AStreaming Steps: 100%|██████████| 97/97 [00:02<00:00, 46.26it/s]
+Diarizing: 1it [00:05,  5.53s/it]Diarizing: 1it [00:05,  5.53s/it]
+[14:37:25] blend_w75/sdm/TS3003d: 4 speakers, 1117 segments
+condition   snr  collar  n_meetings   der  missed  false_alarm  confusion
+    blend  -5db    0.00          16 40.90   32.60         1.69       6.61
+      dfn  -5db    0.00          16 52.10   42.62         0.80       8.68
+       nr  -5db    0.00          16 64.61   49.11         1.50      14.00
+      raw  -5db    0.00          16 40.20   28.71         2.44       9.05
+    blend   0db    0.00          16 33.13   27.67         1.85       3.60
+      dfn   0db    0.00          16 44.40   34.32         1.01       9.07
+       nr   0db    0.00          16 57.73   41.19         1.70      14.83
+      raw   0db    0.00          16 33.42   25.29         2.73       5.40
+    blend  10db    0.00          16 27.25   22.98         2.04       2.23
+   demucs  10db    0.00          16 33.32   26.73         1.54       5.05
+      dfn  10db    0.00          16 35.49   29.40         1.01       5.08
+dfn_lim12  10db    0.00          16 36.26   30.43         0.82       5.01
+       nr  10db    0.00          16 44.24   30.74         1.20      12.29
+      raw  10db    0.00          16 26.35   20.63         2.77       2.95
+    blend   5db    0.00          16 30.22   24.89         1.90       3.43
+blend_w25   5db    0.00          16 32.91   27.83         1.31       3.77
+blend_w75   5db    0.00          16 30.15   23.41         2.34       4.40
+   demucs   5db    0.00          16 37.24   27.84         1.48       7.91
+      dfn   5db    0.00          16 40.62   30.84         1.00       8.78
+dfn_lim12   5db    0.00          16 39.80   32.84         0.74       6.22
+       nr   5db    0.00          16 49.75   33.36         1.34      15.05
+      raw   5db    0.00          16 29.40   22.66         2.76       3.98
+    blend clean    0.00          16 27.04   21.42         2.32       3.29
+   demucs clean    0.00          16 28.24   23.80         1.70       2.74
+      dfn clean    0.00          16 30.83   27.34         1.00       2.49
+dfn_lim12 clean    0.00          16 30.46   26.66         1.08       2.71
+       nr clean    0.00          16 38.84   27.01         1.39      10.44
+      raw clean    0.00          16 25.52   19.68         3.11       2.73
+    blend   sdm    0.00          16 31.52   20.44         3.66       7.42
+blend_w25   sdm    0.00          16 33.52   22.43         2.72       8.38
+blend_w75   sdm    0.00          16 31.08   19.57         4.21       7.30
+   demucs   sdm    0.00          16 40.08   25.92         2.29      11.86
+      dfn   sdm    0.00          16 41.30   28.53         1.37      11.40
+dfn_lim12   sdm    0.00          16 41.57   30.48         1.20       9.88
+       nr   sdm    0.00          16 52.44   30.94         2.34      19.16
+      raw   sdm    0.00          16 31.45   18.94         4.58       7.93
+    blend  -5db    0.25          16 35.82   28.04         0.90       6.89
+      dfn  -5db    0.25          16 47.53   37.96         0.40       9.17
+       nr  -5db    0.25          16 61.50   44.86         1.19      15.45
+      raw  -5db    0.25          16 35.07   24.23         1.37       9.47
+    blend   0db    0.25          16 27.96   23.56         1.02       3.38
+      dfn   0db    0.25          16 39.60   29.39         0.50       9.71
+       nr   0db    0.25          16 54.19   36.58         1.26      16.36
+      raw   0db    0.25          16 28.25   21.45         1.59       5.22
+    blend  10db    0.25          16 22.71   19.88         1.07       1.76
+   demucs  10db    0.25          16 28.48   22.99         0.71       4.78
+      dfn  10db    0.25          16 30.33   24.99         0.36       4.99
+dfn_lim12  10db    0.25          16 32.05   26.76         0.39       4.89
+       nr  10db    0.25          16 39.63   25.88         0.57      13.18
+      raw  10db    0.25          16 21.80   17.84         1.41       2.55
+    blend   5db    0.25          16 25.44   21.30         1.02       3.13
+blend_w25   5db    0.25          16 28.16   23.99         0.67       3.51
+blend_w75   5db    0.25          16 25.35   20.00         1.25       4.11
+   demucs   5db    0.25          16 32.59   23.80         0.74       8.06
+      dfn   5db    0.25          16 35.89   26.19         0.38       9.32
+dfn_lim12   5db    0.25          16 35.39   28.72         0.38       6.30
+       nr   5db    0.25          16 45.53   28.37         0.76      16.40
+      raw   5db    0.25          16 24.71   19.55         1.48       3.68
+    blend clean    0.25          16 23.20   19.22         1.09       2.89
+   demucs clean    0.25          16 23.75   20.73         0.64       2.38
+      dfn clean    0.25          16 26.39   23.82         0.30       2.27
+dfn_lim12 clean    0.25          16 26.78   23.83         0.36       2.59
+       nr clean    0.25          16 35.00   23.09         0.65      11.26
+      raw clean    0.25          16 21.90   17.95         1.60       2.36
+    blend   sdm    0.25          16 27.69   18.21         2.30       7.18
+blend_w25   sdm    0.25          16 29.69   19.73         1.61       8.34
+blend_w75   sdm    0.25          16 26.98   17.52         2.66       6.81
+   demucs   sdm    0.25          16 35.86   22.39         1.39      12.08
+      dfn   sdm    0.25          16 36.89   24.35         0.68      11.85
+dfn_lim12   sdm    0.25          16 38.17   27.08         0.77      10.32
+       nr   sdm    0.25          16 48.90   26.70         1.85      20.34
+      raw   sdm    0.25          16 27.42   16.97         2.88       7.57
+[14:42:36] wrote /root/memoir/results/der_sortformer.csv and der_sortformer_meetings.csv
+[14:42:37] wrote /root/memoir/results/tables/table1_wer.tex
+[14:42:37] wrote /root/memoir/results/figures/fig1_wer_vs_snr.pdf/.png
+[14:42:37] wrote /root/memoir/results/tables/table2_der.tex
+                          files   audio_h  wall_h  rtf_median  rtf_p95  rtf_max  rtf_total
+step                                                                                      
+asr_large-v3              51030   75.1166  6.5042      0.0922   0.5264  44.0199     0.0866
+asr_large-v3-turbo        42525   62.5972  4.6523      0.0778   0.5000  13.6490     0.0743
+asr_parakeet-tdt-0.6b-v2  51030   75.1166  0.2590      0.0044   0.0417   0.1394     0.0034
+asr_small                 42525   62.5972  2.0520      0.0313   0.1874  15.8634     0.0328
+diarize                     512  289.9906  5.6899      0.0200   0.0272   0.0288     0.0196
+diarize_sortformer          576  326.2396  1.4637      0.0043   0.0061   0.0071     0.0045
+diarize_split               258  146.1858  2.9376      0.0201   0.0215   0.0218     0.0201
+enhance_demucs_ami           64   36.2489  0.1156      0.0032   0.0036   0.0037     0.0032
+enhance_demucs_svarah     17010   25.0389  0.0956      0.0036   0.0285   0.3583     0.0038
+enhance_dfn_ami              96   54.3732  1.5094      0.0198   0.0536   0.0555     0.0278
+enhance_dfn_lim12_ami        80   45.3112  0.9017      0.0214   0.0224   0.0231     0.0199
+enhance_dfn_lim12_svarah  17010   25.0389  0.5804      0.0245   0.0690   0.3071     0.0232
+enhance_dfn_svarah         8505   12.5194  0.2853      0.0233   0.0664   0.2937     0.0228
+enhance_nr_ami               96   54.3732  1.4373      0.0267   0.0322   0.0351     0.0264
+enhance_re_svarah          8505   12.5194  0.2527      0.0197   0.1699   1.4032     0.0202
+[14:42:38] wrote /root/memoir/results/tables/rtf.csv

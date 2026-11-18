@@ -1,0 +1,31 @@
+\begin{tabular}{llrrrrr}
+\toprule
+Model & Front-end & Clean & 20 dB & 10 dB & 5 dB & 0 dB \\
+\midrule
+large-v3 & Raw & \textbf{7.2} & 7.8 & \textbf{9.0} & \textbf{10.6} & 14.6 \\
+ & DeepFilterNet3 & 7.6$^\dagger$ & 8.5$^\dagger$ & 11.3$^\dagger$ & 16.0$^\dagger$ & 24.5$^\dagger$ \\
+ & Resemble-Enhance & 7.3 & 8.1 & 9.4 & 11.9$^\dagger$ & 19.0$^\dagger$ \\
+ & Blend 50/50 & 7.4 & \textbf{7.7} & 9.1 & 10.7 & \textbf{14.5} \\
+ & DFN3, 12 dB limit & 7.4 & 8.0$^\dagger$ & 9.4 & 11.3$^\dagger$ & 15.6$^\dagger$ \\
+ & Demucs (DNS64) & 7.6$^\dagger$ & 8.5$^\dagger$ & 10.9$^\dagger$ & 14.1$^\dagger$ & 21.4$^\dagger$ \\
+\midrule
+large-v3-turbo & Raw & 8.6 & 9.5 & \textbf{10.6} & 12.5 & \textbf{19.2} \\
+ & DeepFilterNet3 & 8.8 & 9.9 & 14.1$^\dagger$ & 18.6$^\dagger$ & 30.7$^\dagger$ \\
+ & Resemble-Enhance & 9.4 & 10.1 & 10.9 & 13.8$^\dagger$ & 21.0 \\
+ & Blend 50/50 & \textbf{8.6} & \textbf{9.1} & 11.4 & \textbf{12.0}$^\dagger$ & 19.4 \\
+ & DFN3, 12 dB limit & 9.6 & 10.3 & 11.5 & 13.1 & 19.3 \\
+\midrule
+small & Raw & 11.4 & 11.6 & 14.5 & 18.7 & \textbf{26.1} \\
+ & DeepFilterNet3 & 11.7 & 12.0 & 20.1$^\dagger$ & 25.4$^\dagger$ & 40.9$^\dagger$ \\
+ & Resemble-Enhance & \textbf{10.9} & 12.2 & 15.5 & 21.9 & 29.1 \\
+ & Blend 50/50 & 11.2 & 11.6 & \textbf{13.6} & 18.2 & 26.9 \\
+ & DFN3, 12 dB limit & 11.3 & \textbf{11.0} & 14.9 & \textbf{18.0} & 27.4 \\
+\midrule
+parakeet-tdt-0.6b-v2 & Raw & \textbf{9.1} & 9.7 & 10.9 & 12.8 & 16.9 \\
+ & DeepFilterNet3 & 9.6$^\dagger$ & 10.7$^\dagger$ & 13.8$^\dagger$ & 18.0$^\dagger$ & 26.2$^\dagger$ \\
+ & Resemble-Enhance & 9.1 & 9.8 & 11.6$^\dagger$ & 14.3$^\dagger$ & 20.3$^\dagger$ \\
+ & Blend 50/50 & 9.2 & \textbf{9.6} & \textbf{10.9} & \textbf{12.7} & \textbf{16.8} \\
+ & DFN3, 12 dB limit & 9.2 & 9.7 & 11.3$^\dagger$ & 13.4$^\dagger$ & 17.8$^\dagger$ \\
+ & Demucs (DNS64) & 9.3$^\dagger$ & 10.1$^\dagger$ & 12.5$^\dagger$ & 15.5$^\dagger$ & 22.4$^\dagger$ \\
+\bottomrule
+\end{tabular}

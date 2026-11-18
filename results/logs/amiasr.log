@@ -1,0 +1,55 @@
+[01:20:15] large-v3 raw/sdm: 7490 segments (0 already done)
+[01:33:56]   EN2002a done
+[01:45:09]   EN2002b done
+[02:04:50]   EN2002c done
+[02:17:31]   EN2002d done
+[02:22:16]   ES2004a done
+[02:30:30]   ES2004b done
+[02:37:55]   ES2004c done
+[02:44:00]   ES2004d done
+[02:45:57]   IS1009a done
+[02:51:04]   IS1009b done
+[02:54:22]   IS1009c done
+[02:59:00]   IS1009d done
+[03:01:26]   TS3003a done
+[03:05:34]   TS3003b done
+[03:09:24]   TS3003c done
+[03:15:13]   TS3003d done
+[03:15:13]   done in 6897 s, RTF 0.209
+[03:15:13] large-v3 dfn/sdm: 7490 segments (0 already done)
+[03:23:08]   EN2002a done
+[03:27:59]   EN2002b done
+[03:34:16]   EN2002c done
+[03:39:32]   EN2002d done
+[03:41:31]   ES2004a done
+[03:45:36]   ES2004b done
+[03:49:51]   ES2004c done
+[03:54:01]   ES2004d done
+[03:55:21]   IS1009a done
+[03:58:44]   IS1009b done
+[04:01:09]   IS1009c done
+[04:04:23]   IS1009d done
+[04:06:05]   TS3003a done
+[04:09:01]   TS3003b done
+[04:11:40]   TS3003c done
+[04:15:53]   TS3003d done
+[04:15:53]   done in 3641 s, RTF 0.110
+[04:15:53] large-v3 blend/sdm: 7490 segments (0 already done)
+[04:21:33]   EN2002a done
+[04:25:38]   EN2002b done
+[04:32:15]   EN2002c done
+[04:40:27]   EN2002d done
+[04:44:18]   ES2004a done
+[04:51:14]   ES2004b done
+[04:58:27]   ES2004c done
+[05:04:11]   ES2004d done
+[05:05:51]   IS1009a done
+[05:10:03]   IS1009b done
+[05:12:55]   IS1009c done
+[05:17:06]   IS1009d done
+[05:19:17]   TS3003a done
+[05:22:42]   TS3003b done
+[05:25:53]   TS3003c done
+[05:30:54]   TS3003d done
+[05:30:54]   done in 4501 s, RTF 0.136
+[05:31:23] wrote /root/memoir/results/wer_ami.csv and wer_ami_utts.csv (33555 scored segments)

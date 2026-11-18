@@ -1,0 +1,290 @@
+[00:45:41] raw vs dfn lag over 20 files: median +0 samples, range [0, 0] -> /root/memoir/results/blend_lag_svarah.csv
+[00:50:12] blend_w10 (raw weight 0.1): wrote 5103 files
+[00:50:25] raw vs dfn lag over 20 files: median +0 samples, range [0, 0] -> /root/memoir/results/blend_lag_svarah.csv
+[00:54:56] blend_w25 (raw weight 0.25): wrote 5103 files
+[00:55:10] raw vs dfn lag over 20 files: median +0 samples, range [0, 0] -> /root/memoir/results/blend_lag_svarah.csv
+[00:56:19] blend_w75 (raw weight 0.75): wrote 5103 files
+[00:56:37] raw vs dfn lag over 16 files: median +0 samples, range [0, 0] -> /root/memoir/results/blend_lag_ami.csv
+[00:58:07] blend_w25 (raw weight 0.25): wrote 32 files
+[00:58:39] raw vs dfn lag over 16 files: median +0 samples, range [0, 0] -> /root/memoir/results/blend_lag_ami.csv
+[00:59:57] blend_w75 (raw weight 0.75): wrote 32 files
+[01:00:08] loading large-v3 on cuda (float16)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/memoir/src/asr.py", line 100, in <module>
+    main()
+  File "/root/memoir/src/asr.py", line 56, in main
+    model = WhisperModel(args.model, device=device, compute_type=compute_type)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-main/lib/python3.11/site-packages/faster_whisper/transcribe.py", line 689, in __init__
+    self.model = ctranslate2.models.Whisper(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: CUDA failed with error out of memory
+=== restart Sat Nov 14 01:02:20 UTC 2026
+[01:02:24] raw vs dfn lag over 20 files: median +0 samples, range [0, 0] -> /root/memoir/results/blend_lag_svarah.csv
+[01:02:25] blend_w10 (raw weight 0.1): wrote 0 files
+[01:02:31] raw vs dfn lag over 20 files: median +0 samples, range [0, 0] -> /root/memoir/results/blend_lag_svarah.csv
+[01:02:31] blend_w25 (raw weight 0.25): wrote 0 files
+[01:02:37] raw vs dfn lag over 20 files: median +0 samples, range [0, 0] -> /root/memoir/results/blend_lag_svarah.csv
+[01:02:38] blend_w75 (raw weight 0.75): wrote 0 files
+[01:03:12] raw vs dfn lag over 16 files: median +0 samples, range [0, 0] -> /root/memoir/results/blend_lag_ami.csv
+[01:03:12] blend_w25 (raw weight 0.25): wrote 0 files
+[01:03:40] raw vs dfn lag over 16 files: median +0 samples, range [0, 0] -> /root/memoir/results/blend_lag_ami.csv
+[01:03:40] blend_w75 (raw weight 0.75): wrote 0 files
+[01:03:47] loading large-v3 on cuda (float16)
+[01:03:58] large-v3 blend_w10/0db: 1701 files (0 already done)
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/core/io.py:48: UserWarning: 
+torchcodec is not installed correctly so built-in audio decoding will fail. Solutions are:
+* use audio preloaded in-memory as a {'waveform': (channel, time) torch.Tensor, 'sample_rate': int} dictionary;
+* fix torchcodec installation. Error message was:
+
+libnvrtc.so.13: cannot open shared object file: No such file or directory
+  warnings.warn(
+[01:04:21] pipeline pyannote/speaker-diarization-community-1 on cuda
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/utils/reproducibility.py:74: ReproducibilityWarning: TensorFloat-32 (TF32) has been disabled as it might lead to reproducibility issues and lower accuracy.
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+See https://github.com/pyannote/pyannote-audio/issues/1370 for more details.
+
+  warnings.warn(
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/models/blocks/pooling.py:103: UserWarning: std(): degrees of freedom is <= 0. Correction should be strictly less than the reduction factor (input numel divided by output numel). (Triggered internally at /pytorch/aten/src/ATen/native/ReduceOps.cpp:1839.)
+  std = sequences.std(dim=-1, correction=1)
+[01:07:37] blend_w25/5db/EN2002a: 4 speakers
+[01:10:20] blend_w25/5db/EN2002b: 4 speakers
+[01:14:58] blend_w25/5db/EN2002c: 3 speakers
+[01:18:29] blend_w25/5db/EN2002d: 3 speakers
+[01:20:02] blend_w25/5db/ES2004a: 2 speakers
+[01:23:38] blend_w25/5db/ES2004b: 5 speakers
+[01:27:12] blend_w25/5db/ES2004c: 4 speakers
+[01:29:40] blend_w25/5db/ES2004d: 5 speakers
+[01:31:15] blend_w25/5db/IS1009a: 4 speakers
+[01:34:30]   done in 1832 s, RTF 0.203
+[01:34:30] large-v3 blend_w10/5db: 1701 files (0 already done)
+[01:34:49] blend_w25/5db/IS1009b: 5 speakers
+[01:37:59] blend_w25/5db/IS1009c: 4 speakers
+[01:41:34] blend_w25/5db/IS1009d: 4 speakers
+[01:43:42] blend_w25/5db/TS3003a: 4 speakers
+[01:44:43] blend_w25/5db/TS3003b: 4 speakers
+[01:45:40] blend_w25/5db/TS3003c: 4 speakers
+[01:46:30] blend_w25/5db/TS3003d: 4 speakers
+[01:47:11] blend_w25/sdm/EN2002a: 4 speakers
+[01:47:44] blend_w25/sdm/EN2002b: 5 speakers
+[01:48:57] blend_w25/sdm/EN2002c: 3 speakers
+[01:49:58] blend_w25/sdm/EN2002d: 4 speakers
+=== sweep2 Sat Nov 14 01:50:50 UTC 2026
+[01:50:53] loading large-v3 on cuda (float16)
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/core/io.py:48: UserWarning: 
+torchcodec is not installed correctly so built-in audio decoding will fail. Solutions are:
+* use audio preloaded in-memory as a {'waveform': (channel, time) torch.Tensor, 'sample_rate': int} dictionary;
+* fix torchcodec installation. Error message was:
+
+libnvrtc.so.13: cannot open shared object file: No such file or directory
+  warnings.warn(
+[01:51:02] large-v3 blend_w10/5db: 938 files (763 already done)
+[01:51:03] pipeline pyannote/speaker-diarization-community-1 on cuda
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/utils/reproducibility.py:74: ReproducibilityWarning: TensorFloat-32 (TF32) has been disabled as it might lead to reproducibility issues and lower accuracy.
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+See https://github.com/pyannote/pyannote-audio/issues/1370 for more details.
+
+  warnings.warn(
+/root/memoir/.venv-main/lib/python3.11/site-packages/pyannote/audio/models/blocks/pooling.py:103: UserWarning: std(): degrees of freedom is <= 0. Correction should be strictly less than the reduction factor (input numel divided by output numel). (Triggered internally at /pytorch/aten/src/ATen/native/ReduceOps.cpp:1839.)
+  std = sequences.std(dim=-1, correction=1)
+[01:51:32] blend_w25/sdm/ES2004a: 4 speakers
+[01:52:35] blend_w25/sdm/ES2004b: 6 speakers
+[01:53:39] blend_w25/sdm/ES2004c: 4 speakers
+[01:54:39] blend_w25/sdm/ES2004d: 4 speakers
+[01:55:01] blend_w25/sdm/IS1009a: 5 speakers
+[01:55:53] blend_w25/sdm/IS1009b: 5 speakers
+[01:56:42] blend_w25/sdm/IS1009c: 4 speakers
+[01:57:37] blend_w25/sdm/IS1009d: 5 speakers
+[01:58:18] blend_w25/sdm/TS3003a: 3 speakers
+[01:59:18] blend_w25/sdm/TS3003b: 4 speakers
+[02:00:27] blend_w25/sdm/TS3003c: 4 speakers
+[02:01:41] blend_w25/sdm/TS3003d: 4 speakers
+[02:02:39] blend_w75/5db/EN2002a: 4 speakers
+[02:03:28] blend_w75/5db/EN2002b: 4 speakers
+[02:07:34] blend_w75/5db/EN2002c: 3 speakers
+[02:08:12]   done in 1030 s, RTF 0.248
+[02:08:12] large-v3 blend_w25/0db: 1701 files (0 already done)
+[02:10:58] blend_w75/5db/EN2002d: 3 speakers
+[02:12:34] blend_w75/5db/ES2004a: 2 speakers
+[02:15:21] blend_w75/5db/ES2004b: 5 speakers
+[02:16:24] blend_w75/5db/ES2004c: 4 speakers
+[02:17:53] blend_w75/5db/ES2004d: 5 speakers
+[02:19:26] blend_w75/5db/IS1009a: 4 speakers
+[02:21:26] blend_w75/5db/IS1009b: 5 speakers
+[02:22:02] blend_w75/5db/IS1009c: 4 speakers
+[02:22:40] blend_w75/5db/IS1009d: 4 speakers
+[02:23:10] blend_w75/5db/TS3003a: 4 speakers
+[02:23:53] blend_w75/5db/TS3003b: 4 speakers
+[02:24:42] blend_w75/5db/TS3003c: 4 speakers
+[02:25:30] blend_w75/5db/TS3003d: 4 speakers
+[02:26:12] blend_w75/sdm/EN2002a: 4 speakers
+[02:26:47] blend_w75/sdm/EN2002b: 4 speakers
+[02:27:45] blend_w75/sdm/EN2002c: 3 speakers
+[02:28:30] blend_w75/sdm/EN2002d: 4 speakers
+[02:28:49] blend_w75/sdm/ES2004a: 4 speakers
+[02:29:35] blend_w75/sdm/ES2004b: 6 speakers
+[02:30:20] blend_w75/sdm/ES2004c: 4 speakers
+[02:31:03] blend_w75/sdm/ES2004d: 4 speakers
+[02:31:20] blend_w75/sdm/IS1009a: 4 speakers
+[02:32:00] blend_w75/sdm/IS1009b: 5 speakers
+[02:32:35] blend_w75/sdm/IS1009c: 4 speakers
+[02:33:12] blend_w75/sdm/IS1009d: 4 speakers
+[02:33:42] blend_w75/sdm/TS3003a: 2 speakers
+[02:34:25] blend_w75/sdm/TS3003b: 4 speakers
+[02:34:28]   done in 1576 s, RTF 0.175
+[02:34:28] large-v3 blend_w25/5db: 1701 files (0 already done)
+[02:35:12] blend_w75/sdm/TS3003c: 4 speakers
+[02:36:03] blend_w75/sdm/TS3003d: 4 speakers
+[02:51:44]   done in 1035 s, RTF 0.115
+[02:51:44] large-v3 blend_w75/0db: 1701 files (0 already done)
+[03:08:39]   done in 1016 s, RTF 0.113
+[03:08:39] large-v3 blend_w75/5db: 1701 files (0 already done)
+[03:25:58]   done in 1039 s, RTF 0.115
+         model condition   snr  n_utts   wer  wer_lo  wer_hi   cer
+      large-v3     blend   0db    1701 14.51   13.47   15.52  8.67
+      large-v3 blend_w10   0db    1701 17.55   16.33   18.72 10.51
+      large-v3 blend_w25   0db    1701 15.44   14.38   16.54  9.24
+      large-v3 blend_w75   0db    1701 14.49   13.47   15.61  8.66
+      large-v3       dfn   0db    1701 24.49   22.31   27.04 15.51
+      large-v3 dfn_lim12   0db    1701 15.62   14.54   16.71  9.30
+      large-v3       raw   0db    1701 14.56   13.48   15.64  8.73
+      large-v3        re   0db    1701 19.02   17.01   21.49 11.54
+      large-v3     blend  10db    1701  9.08    8.34    9.87  4.59
+      large-v3       dfn  10db    1701 11.28   10.45   12.10  6.24
+      large-v3 dfn_lim12  10db    1701  9.39    8.48   10.41  5.00
+      large-v3       raw  10db    1701  9.01    8.24    9.87  4.61
+      large-v3        re  10db    1701  9.44    8.70   10.23  4.93
+      large-v3     blend  20db    1701  7.72    7.03    8.46  3.73
+      large-v3       dfn  20db    1701  8.49    7.78    9.26  4.33
+      large-v3 dfn_lim12  20db    1701  8.03    7.31    8.83  3.93
+      large-v3       raw  20db    1701  7.77    7.08    8.49  3.77
+      large-v3        re  20db    1701  8.08    7.37    8.79  4.01
+      large-v3     blend   5db    1701 10.73    9.93   11.63  5.78
+      large-v3 blend_w10   5db    1701 11.94   11.07   12.80  6.67
+      large-v3 blend_w25   5db    1701 11.22   10.40   12.10  6.18
+      large-v3 blend_w75   5db    1701 10.45    9.66   11.28  5.70
+      large-v3       dfn   5db    1701 16.05   14.25   18.44  9.54
+      large-v3 dfn_lim12   5db    1701 11.26   10.39   12.12  6.18
+      large-v3       raw   5db    1701 10.55    9.71   11.42  5.80
+      large-v3        re   5db    1701 11.93   11.08   12.76  6.56
+      large-v3     blend clean    1701  7.37    6.68    8.12  3.56
+      large-v3       dfn clean    1701  7.62    6.95    8.38  3.72
+      large-v3 dfn_lim12 clean    1701  7.37    6.67    8.14  3.51
+      large-v3       raw clean    1701  7.20    6.54    7.89  3.42
+      large-v3        re clean    1701  7.33    6.69    8.05  3.61
+large-v3-turbo     blend   0db    1701 19.37   16.97   22.53 11.57
+large-v3-turbo       dfn   0db    1701 30.73   27.19   35.70 18.74
+large-v3-turbo dfn_lim12   0db    1701 19.28   17.14   22.09 11.32
+large-v3-turbo       raw   0db    1701 19.23   17.10   21.74 11.13
+large-v3-turbo        re   0db    1701 21.03   19.50   22.66 12.99
+large-v3-turbo     blend  10db    1701 11.43    9.61   14.23  5.64
+large-v3-turbo       dfn  10db    1701 14.10   12.41   16.03  7.17
+large-v3-turbo dfn_lim12  10db    1701 11.55    9.67   14.28  5.73
+large-v3-turbo       raw  10db    1701 10.57    9.61   11.53  5.30
+large-v3-turbo        re  10db    1701 10.91   10.06   11.74  5.44
+large-v3-turbo     blend  20db    1701  9.10    8.20   10.06  4.16
+large-v3-turbo       dfn  20db    1701  9.89    9.04   10.81  4.68
+large-v3-turbo dfn_lim12  20db    1701 10.32    8.50   13.11  5.08
+large-v3-turbo       raw  20db    1701  9.46    8.45   10.55  4.43
+large-v3-turbo        re  20db    1701 10.12    8.27   13.10  5.04
+large-v3-turbo     blend   5db    1701 12.02   11.11   12.97  6.28
+large-v3-turbo       dfn   5db    1701 18.56   16.83   20.58 10.42
+large-v3-turbo dfn_lim12   5db    1701 13.05   12.08   14.10  6.81
+large-v3-turbo       raw   5db    1701 12.52   11.58   13.48  6.50
+large-v3-turbo        re   5db    1701 13.78   12.76   14.78  7.39
+large-v3-turbo     blend clean    1701  8.55    7.73    9.41  3.80
+large-v3-turbo       dfn clean    1701  8.82    8.05    9.61  4.02
+large-v3-turbo dfn_lim12 clean    1701  9.55    7.75   12.28  4.58
+large-v3-turbo       raw clean    1701  8.61    7.78    9.49  3.90
+large-v3-turbo        re clean    1701  9.36    7.98   10.96  4.01
+         small     blend   0db    1701 26.86   23.33   30.90 16.17
+         small       dfn   0db    1701 40.89   36.80   46.09 27.37
+         small dfn_lim12   0db    1701 27.35   24.25   30.94 15.80
+         small       raw   0db    1701 26.12   23.20   29.87 16.74
+         small        re   0db    1701 29.10   26.41   32.23 18.20
+         small     blend  10db    1701 13.57   12.24   15.23  6.81
+         small       dfn  10db    1701 20.13   17.48   23.52 11.06
+         small dfn_lim12  10db    1701 14.95   13.06   17.16  8.25
+         small       raw  10db    1701 14.54   12.78   16.45  7.84
+         small        re  10db    1701 15.52   13.71   17.51  8.26
+         small     blend  20db    1701 11.59   10.24   13.29  5.53
+         small       dfn  20db    1701 12.02   11.08   13.01  5.75
+         small dfn_lim12  20db    1701 11.04   10.17   11.95  5.09
+         small       raw  20db    1701 11.60   10.29   13.23  5.35
+         small        re  20db    1701 12.22   10.76   14.01  5.98
+         small     blend   5db    1701 18.17   15.88   21.03  9.64
+         small       dfn   5db    1701 25.37   22.60   28.83 15.13
+         small dfn_lim12   5db    1701 18.04   16.14   20.43  9.51
+         small       raw   5db    1701 18.67   15.97   22.16 10.96
+         small        re   5db    1701 21.86   18.68   26.09 11.94
+         small     blend clean    1701 11.24    9.63   13.22  4.92
+         small       dfn clean    1701 11.72   10.12   13.68  5.28
+         small dfn_lim12 clean    1701 11.29    9.64   13.31  4.95
+         small       raw clean    1701 11.40    9.75   13.38  5.04
+         small        re clean    1701 10.89    9.65   12.46  4.93
+[03:26:52] wrote /root/memoir/results/wer.csv, wer_by_accent.csv, wer_utts.csv, top_changes.csv
+condition   snr  collar  n_meetings   der  missed  false_alarm  confusion
+    blend  10db    0.00          16 19.72   12.84         2.97       3.91
+      dfn  10db    0.00          16 31.70   26.56         1.10       4.04
+dfn_lim12  10db    0.00          16 27.25   22.22         1.70       3.34
+      raw  10db    0.00          16 18.74   10.77         3.75       4.22
+    blend   5db    0.00          16 21.81   13.85         3.00       4.95
+blend_w25   5db    0.00          16 24.42   17.00         2.34       5.09
+blend_w75   5db    0.00          16 21.76   12.44         3.54       5.78
+      dfn   5db    0.00          16 33.52   27.87         1.06       4.58
+dfn_lim12   5db    0.00          16 29.28   22.58         1.85       4.84
+      raw   5db    0.00          16 21.71   11.71         3.96       6.05
+    blend clean    0.00          16 18.39   11.39         2.97       4.03
+      dfn clean    0.00          16 28.78   24.28         1.34       3.16
+dfn_lim12 clean    0.00          16 27.61   22.06         1.71       3.84
+      raw clean    0.00          16 17.10    9.49         3.64       3.98
+    blend   sdm    0.00          16 21.27   12.85         3.23       5.19
+blend_w25   sdm    0.00          16 24.71   17.04         2.43       5.24
+blend_w75   sdm    0.00          16 20.14   11.68         3.62       4.83
+      dfn   sdm    0.00          16 32.70   27.33         1.39       3.99
+dfn_lim12   sdm    0.00          16 28.78   22.86         1.84       4.08
+      raw   sdm    0.00          16 19.96   11.12         3.87       4.97
+    blend  10db    0.25          16 13.19    9.32         1.51       2.36
+      dfn  10db    0.25          16 26.15   22.62         0.57       2.96
+dfn_lim12  10db    0.25          16 21.94   18.83         0.96       2.15
+      raw  10db    0.25          16 12.04    7.61         1.94       2.48
+    blend   5db    0.25          16 15.05   10.05         1.57       3.44
+blend_w25   5db    0.25          16 17.86   12.85         1.27       3.74
+blend_w75   5db    0.25          16 14.84    8.85         1.88       4.11
+      dfn   5db    0.25          16 27.89   23.68         0.58       3.64
+dfn_lim12   5db    0.25          16 23.60   18.86         1.13       3.60
+      raw   5db    0.25          16 14.68    8.25         2.12       4.32
+    blend clean    0.25          16 12.27    8.38         1.44       2.45
+      dfn clean    0.25          16 23.72   21.14         0.66       1.92
+dfn_lim12 clean    0.25          16 22.69   19.37         0.92       2.40
+      raw clean    0.25          16 10.81    6.75         1.82       2.24
+    blend   sdm    0.25          16 14.73    9.63         1.76       3.34
+blend_w25   sdm    0.25          16 18.57   13.72         1.36       3.49
+blend_w75   sdm    0.25          16 13.53    8.64         1.95       2.94
+      dfn   sdm    0.25          16 27.16   23.71         0.86       2.59
+dfn_lim12   sdm    0.25          16 23.33   19.73         1.09       2.51
+      raw   sdm    0.25          16 13.21    8.20         2.04       2.96
+[03:30:46] wrote /root/memoir/results/der.csv and der_meetings.csv
+[03:30:46] wrote /root/memoir/results/tables/table1_wer.tex
+[03:30:47] wrote /root/memoir/results/figures/fig1_wer_vs_snr.pdf/.png
+[03:30:47] wrote /root/memoir/results/tables/table2_der.tex
+                          files   audio_h  wall_h  rtf_median  rtf_p95  rtf_max  rtf_total
+step                                                                                      
+asr_large-v3              52731   77.6205  7.8226      0.1096   0.6089  44.0199     0.1008
+asr_large-v3-turbo        42525   62.5972  4.6523      0.0778   0.5000  13.6490     0.0743
+asr_small                 42525   62.5972  2.0520      0.0313   0.1874  15.8634     0.0328
+diarize                     256  144.9954  3.2679      0.0219   0.0276   0.0288     0.0225
+enhance_dfn_ami              64   36.2489  0.7159      0.0196   0.0206   0.0211     0.0198
+enhance_dfn_lim12_ami        64   36.2489  0.7833      0.0215   0.0224   0.0231     0.0216
+enhance_dfn_lim12_svarah   8505   12.5194  0.3716      0.0310   0.0887   0.3071     0.0297
+enhance_dfn_svarah         8505   12.5194  0.2853      0.0233   0.0664   0.2937     0.0228
+enhance_re_svarah          8505   12.5194  0.2527      0.0197   0.1699   1.4032     0.0202
+[03:30:47] wrote /root/memoir/results/tables/rtf.csv

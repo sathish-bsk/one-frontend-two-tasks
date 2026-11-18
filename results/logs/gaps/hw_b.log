@@ -1,0 +1,9 @@
+[03:13:36] loading large-v3 on cuda (float16)
+[03:13:42] large-v3 raw/0db: 1701 files (0 already done)
+[03:43:03]   done in 1760 s, RTF 0.195
+[03:43:06] loading large-v3-turbo on cuda (float16)
+[03:43:10] large-v3-turbo raw/0db: 1701 files (0 already done)
+[03:59:52]   done in 1002 s, RTF 0.111
+[03:59:55] loading small on cuda (float16)
+[03:59:59] small raw/0db: 1701 files (0 already done)
+[04:15:02]   done in 903 s, RTF 0.100

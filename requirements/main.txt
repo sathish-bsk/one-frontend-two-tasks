@@ -1,0 +1,18 @@
+# Main env: ASR, diarization, mixing, blending, scoring, plots. Python 3.11.
+# torch/torchaudio 2.8.0 are installed first from the CPU or CUDA index (see Dockerfile / setup_vast.sh).
+faster-whisper==1.2.1
+pyannote.audio==4.0.7
+pyannote.metrics
+jiwer==4.0.0
+whisper-normalizer==1.0.0
+datasets
+huggingface_hub
+soundfile
+soxr
+pyloudnorm==0.1.1
+numpy
+pandas
+pyyaml
+matplotlib
+tqdm
+pytest

@@ -1,0 +1,560 @@
+[13:17:21] raw vs dfn lag over 20 files: median +0 samples, range [0, 0] -> /root/memoir/results/blend_lag_svarah.csv
+OneLogger: Setting error_handling_strategy to DISABLE_QUIETLY_AND_REPORT_METRIC_ERROR for rank (rank=0) with OneLogger disabled. To override: explicitly set error_handling_strategy parameter.
+No exporters were provided. This means that no telemetry data will be collected.
+[NeMo I 2026-11-14 13:17:26 mixins:194] Tokenizer SentencePieceTokenizer initialized with 1024 tokens
+[NeMo W 2026-11-14 13:17:26 modelPT:175] If you intend to do training or fine-tuning, please call the ModelPT.setup_training_data() method and provide a valid configuration file to setup the train data loader.
+    Train config : 
+    use_lhotse: true
+    skip_missing_manifest_entries: true
+    input_cfg: null
+    tarred_audio_filepaths: null
+    manifest_filepath: null
+    sample_rate: 16000
+    shuffle: true
+    num_workers: 2
+    pin_memory: true
+    max_duration: 40.0
+    min_duration: 0.1
+    text_field: answer
+    batch_duration: null
+    use_bucketing: true
+    bucket_duration_bins: null
+    bucket_batch_size: null
+    num_buckets: 30
+    bucket_buffer_size: 20000
+    shuffle_buffer_size: 10000
+    
+[NeMo W 2026-11-14 13:17:26 modelPT:182] If you intend to do validation, please call the ModelPT.setup_validation_data() or ModelPT.setup_multiple_validation_data() method and provide a valid configuration file to setup the validation data loader(s). 
+    Validation config : 
+    use_lhotse: true
+    manifest_filepath: null
+    sample_rate: 16000
+    batch_size: 16
+    shuffle: false
+    max_duration: 40.0
+    min_duration: 0.1
+    num_workers: 2
+    pin_memory: true
+    text_field: answer
+    
+[NeMo I 2026-11-14 13:17:28 rnnt_models:226] Using RNNT Loss : tdt
+    Loss tdt_kwargs: {'fastemit_lambda': 0.0, 'clamp': -1.0, 'durations': [0, 1, 2, 3, 4], 'sigma': 0.02, 'omega': 0.1}
+[NeMo I 2026-11-14 13:17:28 rnnt_models:226] Using RNNT Loss : tdt
+    Loss tdt_kwargs: {'fastemit_lambda': 0.0, 'clamp': -1.0, 'durations': [0, 1, 2, 3, 4], 'sigma': 0.02, 'omega': 0.1}
+[NeMo I 2026-11-14 13:17:28 rnnt_models:226] Using RNNT Loss : tdt
+    Loss tdt_kwargs: {'fastemit_lambda': 0.0, 'clamp': -1.0, 'durations': [0, 1, 2, 3, 4], 'sigma': 0.02, 'omega': 0.1}
+[NeMo I 2026-11-14 13:17:29 save_restore_connector:287] Model EncDecRNNTBPEModel was successfully restored from /root/.cache/huggingface/hub/models--nvidia--parakeet-tdt-0.6b-v2/snapshots/ae9ad07059c7c739ffaf932226a8fe64ae2620b0/parakeet-tdt-0.6b-v2.nemo.
+[13:17:29] nvidia/parakeet-tdt-0.6b-v2 loaded on cuda
+[13:17:29] parakeet-tdt-0.6b-v2 raw/clean: 1701 files (0 already done)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/memoir/src/asr_parakeet.py", line 82, in <module>
+    main()
+  File "/root/memoir/src/asr_parakeet.py", line 73, in main
+    hyps = model.transcribe(xs, batch_size=len(xs), verbose=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/nemo/collections/asr/models/rnnt_models.py", line 317, in transcribe
+    return super().transcribe(
+           ^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/nemo/collections/asr/parts/mixins/transcription.py", line 298, in transcribe
+    for processed_outputs in generator:
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/nemo/collections/asr/parts/mixins/transcription.py", line 398, in transcribe_generator
+    processed_outputs = self._transcribe_output_processing(model_outputs, transcribe_cfg)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/nemo/collections/asr/models/rnnt_models.py", line 956, in _transcribe_output_processing
+    hyp = self.decoding.rnnt_decoder_predictions_tensor(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/nemo/collections/asr/parts/submodules/rnnt_decoding.py", line 743, in rnnt_decoder_predictions_tensor
+    hypotheses_list = self.decoding(
+                      ^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/nemo/collections/asr/parts/submodules/rnnt_greedy_decoding.py", line 201, in __call__
+    return self.forward(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/nemo/core/classes/common.py", line 1381, in wrapped_call
+    outputs = wrapped(*args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/nemo/collections/asr/parts/submodules/rnnt_greedy_decoding.py", line 2930, in forward
+    hypotheses = self._greedy_decode(
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/nemo/collections/asr/parts/submodules/rnnt_greedy_decoding.py", line 2993, in _greedy_decode_blank_as_pad_loop_labels
+    hyps = rnnt_utils.batched_hyps_to_hypotheses(batched_hyps, batch_size=x.shape[0])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/memoir/.venv-nemo/lib/python3.11/site-packages/nemo/collections/asr/parts/utils/rnnt_utils.py", line 315, in batched_hyps_to_hypotheses
+    scores = batched_hyps.scores.cpu()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+=== restart Sat Nov 14 13:19:19 UTC 2026
+[13:19:20] raw vs dfn lag over 20 files: median +0 samples, range [0, 0] -> /root/memoir/results/blend_lag_svarah.csv
+OneLogger: Setting error_handling_strategy to DISABLE_QUIETLY_AND_REPORT_METRIC_ERROR for rank (rank=0) with OneLogger disabled. To override: explicitly set error_handling_strategy parameter.
+No exporters were provided. This means that no telemetry data will be collected.
+[NeMo I 2026-11-14 13:19:25 mixins:194] Tokenizer SentencePieceTokenizer initialized with 1024 tokens
+[NeMo W 2026-11-14 13:19:25 modelPT:175] If you intend to do training or fine-tuning, please call the ModelPT.setup_training_data() method and provide a valid configuration file to setup the train data loader.
+    Train config : 
+    use_lhotse: true
+    skip_missing_manifest_entries: true
+    input_cfg: null
+    tarred_audio_filepaths: null
+    manifest_filepath: null
+    sample_rate: 16000
+    shuffle: true
+    num_workers: 2
+    pin_memory: true
+    max_duration: 40.0
+    min_duration: 0.1
+    text_field: answer
+    batch_duration: null
+    use_bucketing: true
+    bucket_duration_bins: null
+    bucket_batch_size: null
+    num_buckets: 30
+    bucket_buffer_size: 20000
+    shuffle_buffer_size: 10000
+    
+[NeMo W 2026-11-14 13:19:25 modelPT:182] If you intend to do validation, please call the ModelPT.setup_validation_data() or ModelPT.setup_multiple_validation_data() method and provide a valid configuration file to setup the validation data loader(s). 
+    Validation config : 
+    use_lhotse: true
+    manifest_filepath: null
+    sample_rate: 16000
+    batch_size: 16
+    shuffle: false
+    max_duration: 40.0
+    min_duration: 0.1
+    num_workers: 2
+    pin_memory: true
+    text_field: answer
+    
+[NeMo I 2026-11-14 13:19:27 rnnt_models:226] Using RNNT Loss : tdt
+    Loss tdt_kwargs: {'fastemit_lambda': 0.0, 'clamp': -1.0, 'durations': [0, 1, 2, 3, 4], 'sigma': 0.02, 'omega': 0.1}
+[NeMo I 2026-11-14 13:19:27 rnnt_models:226] Using RNNT Loss : tdt
+    Loss tdt_kwargs: {'fastemit_lambda': 0.0, 'clamp': -1.0, 'durations': [0, 1, 2, 3, 4], 'sigma': 0.02, 'omega': 0.1}
+[NeMo I 2026-11-14 13:19:27 rnnt_models:226] Using RNNT Loss : tdt
+    Loss tdt_kwargs: {'fastemit_lambda': 0.0, 'clamp': -1.0, 'durations': [0, 1, 2, 3, 4], 'sigma': 0.02, 'omega': 0.1}
+[NeMo I 2026-11-14 13:19:29 save_restore_connector:287] Model EncDecRNNTBPEModel was successfully restored from /root/.cache/huggingface/hub/models--nvidia--parakeet-tdt-0.6b-v2/snapshots/ae9ad07059c7c739ffaf932226a8fe64ae2620b0/parakeet-tdt-0.6b-v2.nemo.
+[NeMo I 2026-11-14 13:19:29 rnnt_models:226] Using RNNT Loss : tdt
+    Loss tdt_kwargs: {'fastemit_lambda': 0.0, 'clamp': -1.0, 'durations': [0, 1, 2, 3, 4], 'sigma': 0.02, 'omega': 0.1}
+[NeMo I 2026-11-14 13:19:29 rnnt_bpe_models:436] Changed decoding strategy to 
+    model_type: tdt
+    strategy: greedy_batch
+    compute_hypothesis_token_set: false
+    preserve_alignments: null
+    tdt_include_token_duration: null
+    confidence_cfg:
+      preserve_frame_confidence: false
+      preserve_token_confidence: false
+      preserve_word_confidence: false
+      exclude_blank: true
+      aggregation: min
+      tdt_include_duration: false
+      method_cfg:
+        name: entropy
+        entropy_type: tsallis
+        alpha: 0.33
+        entropy_norm: exp
+        temperature: DEPRECATED
+    fused_batch_size: null
+    compute_timestamps: null
+    compute_langs: false
+    word_seperator: ' '
+    segment_seperators:
+    - .
+    - '!'
+    - '?'
+    segment_gap_threshold: null
+    rnnt_timestamp_type: all
+    greedy:
+      max_symbols_per_step: 10
+      preserve_alignments: false
+      preserve_frame_confidence: false
+      tdt_include_token_duration: false
+      tdt_include_duration_confidence: false
+      confidence_method_cfg:
+        name: entropy
+        entropy_type: tsallis
+        alpha: 0.33
+        entropy_norm: exp
+        temperature: DEPRECATED
+      loop_labels: true
+      use_cuda_graph_decoder: false
+      ngram_lm_model: null
+      ngram_lm_alpha: 0.0
+      boosting_tree:
+        model_path: null
+        key_phrases_file: null
+        key_phrases_list: null
+        key_phrase_items_list: null
+        context_score: 1.0
+        depth_scaling: 2.0
+        unk_score: 0.0
+        final_eos_score: 1.0
+        score_per_phrase: 0.0
+        source_lang: en
+        use_triton: true
+        uniform_weights: false
+        use_bpe_dropout: false
+        num_of_transcriptions: 5
+        bpe_alpha: 0.3
+      boosting_tree_alpha: 0.0
+      enable_per_stream_biasing: false
+      max_symbols: 10
+    beam:
+      beam_size: 2
+      search_type: default
+      score_norm: true
+      return_best_hypothesis: false
+      tsd_max_sym_exp_per_step: 50
+      alsd_max_target_len: 2.0
+      nsc_max_timesteps_expansion: 1
+      nsc_prefix_alpha: 1
+      maes_num_steps: 2
+      maes_prefix_alpha: 1
+      maes_expansion_gamma: 2.3
+      maes_expansion_beta: 2
+      language_model: null
+      softmax_temperature: 1.0
+      preserve_alignments: false
+      ngram_lm_model: null
+      ngram_lm_alpha: 0.0
+      boosting_tree:
+        model_path: null
+        key_phrases_file: null
+        key_phrases_list: null
+        key_phrase_items_list: null
+        context_score: 1.0
+        depth_scaling: 2.0
+        unk_score: 0.0
+        final_eos_score: 1.0
+        score_per_phrase: 0.0
+        source_lang: en
+        use_triton: true
+        uniform_weights: false
+        use_bpe_dropout: false
+        num_of_transcriptions: 5
+        bpe_alpha: 0.3
+      boosting_tree_alpha: 0.0
+      hat_subtract_ilm: false
+      hat_ilm_weight: 0.0
+      max_symbols_per_step: 10
+      blank_lm_score_mode: LM_WEIGHTED_FULL
+      pruning_mode: LATE
+      allow_cuda_graphs: true
+      tsd_max_sym_exp: 50
+    temperature: 1.0
+    durations:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    big_blank_durations: []
+    strip_lang_tags: false
+    lang_tag_pattern: null
+    
+[13:19:29] nvidia/parakeet-tdt-0.6b-v2 loaded on cuda (greedy TDT, CUDA graphs off)
+[13:19:29] parakeet-tdt-0.6b-v2 raw/clean: 1701 files (0 already done)
+[13:20:03] parakeet-tdt-0.6b-v2 raw/20db: 1701 files (0 already done)
+[13:20:37] parakeet-tdt-0.6b-v2 raw/10db: 1701 files (0 already done)
+[13:20:52] blend (raw weight 0.5): wrote 5828 files
+[13:21:11] parakeet-tdt-0.6b-v2 raw/5db: 1701 files (0 already done)
+[13:21:44] parakeet-tdt-0.6b-v2 raw/0db: 1701 files (0 already done)
+[13:22:19] parakeet-tdt-0.6b-v2 dfn/clean: 1701 files (0 already done)
+[13:22:52] parakeet-tdt-0.6b-v2 dfn/20db: 1701 files (0 already done)
+[13:23:26] parakeet-tdt-0.6b-v2 dfn/10db: 1701 files (0 already done)
+[13:24:00] parakeet-tdt-0.6b-v2 dfn/5db: 1701 files (0 already done)
+[13:24:34] parakeet-tdt-0.6b-v2 dfn/0db: 1701 files (0 already done)
+[13:25:09] parakeet-tdt-0.6b-v2 re/clean: 1701 files (0 already done)
+[13:25:48] parakeet-tdt-0.6b-v2 re/20db: 1701 files (0 already done)
+[13:26:50] parakeet-tdt-0.6b-v2 re/10db: 1701 files (0 already done)
+[13:27:27] parakeet-tdt-0.6b-v2 re/5db: 1701 files (0 already done)
+[13:28:05] parakeet-tdt-0.6b-v2 re/0db: 1701 files (0 already done)
+OneLogger: Setting error_handling_strategy to DISABLE_QUIETLY_AND_REPORT_METRIC_ERROR for rank (rank=0) with OneLogger disabled. To override: explicitly set error_handling_strategy parameter.
+No exporters were provided. This means that no telemetry data will be collected.
+[NeMo I 2026-11-14 13:29:11 mixins:194] Tokenizer SentencePieceTokenizer initialized with 1024 tokens
+[NeMo W 2026-11-14 13:29:12 modelPT:175] If you intend to do training or fine-tuning, please call the ModelPT.setup_training_data() method and provide a valid configuration file to setup the train data loader.
+    Train config : 
+    use_lhotse: true
+    skip_missing_manifest_entries: true
+    input_cfg: null
+    tarred_audio_filepaths: null
+    manifest_filepath: null
+    sample_rate: 16000
+    shuffle: true
+    num_workers: 2
+    pin_memory: true
+    max_duration: 40.0
+    min_duration: 0.1
+    text_field: answer
+    batch_duration: null
+    use_bucketing: true
+    bucket_duration_bins: null
+    bucket_batch_size: null
+    num_buckets: 30
+    bucket_buffer_size: 20000
+    shuffle_buffer_size: 10000
+    
+[NeMo W 2026-11-14 13:29:12 modelPT:182] If you intend to do validation, please call the ModelPT.setup_validation_data() or ModelPT.setup_multiple_validation_data() method and provide a valid configuration file to setup the validation data loader(s). 
+    Validation config : 
+    use_lhotse: true
+    manifest_filepath: null
+    sample_rate: 16000
+    batch_size: 16
+    shuffle: false
+    max_duration: 40.0
+    min_duration: 0.1
+    num_workers: 2
+    pin_memory: true
+    text_field: answer
+    
+[NeMo I 2026-11-14 13:29:14 rnnt_models:226] Using RNNT Loss : tdt
+    Loss tdt_kwargs: {'fastemit_lambda': 0.0, 'clamp': -1.0, 'durations': [0, 1, 2, 3, 4], 'sigma': 0.02, 'omega': 0.1}
+[NeMo I 2026-11-14 13:29:14 rnnt_models:226] Using RNNT Loss : tdt
+    Loss tdt_kwargs: {'fastemit_lambda': 0.0, 'clamp': -1.0, 'durations': [0, 1, 2, 3, 4], 'sigma': 0.02, 'omega': 0.1}
+[NeMo I 2026-11-14 13:29:14 rnnt_models:226] Using RNNT Loss : tdt
+    Loss tdt_kwargs: {'fastemit_lambda': 0.0, 'clamp': -1.0, 'durations': [0, 1, 2, 3, 4], 'sigma': 0.02, 'omega': 0.1}
+[NeMo I 2026-11-14 13:29:15 save_restore_connector:287] Model EncDecRNNTBPEModel was successfully restored from /root/.cache/huggingface/hub/models--nvidia--parakeet-tdt-0.6b-v2/snapshots/ae9ad07059c7c739ffaf932226a8fe64ae2620b0/parakeet-tdt-0.6b-v2.nemo.
+[NeMo I 2026-11-14 13:29:15 rnnt_models:226] Using RNNT Loss : tdt
+    Loss tdt_kwargs: {'fastemit_lambda': 0.0, 'clamp': -1.0, 'durations': [0, 1, 2, 3, 4], 'sigma': 0.02, 'omega': 0.1}
+[NeMo I 2026-11-14 13:29:15 rnnt_bpe_models:436] Changed decoding strategy to 
+    model_type: tdt
+    strategy: greedy_batch
+    compute_hypothesis_token_set: false
+    preserve_alignments: null
+    tdt_include_token_duration: null
+    confidence_cfg:
+      preserve_frame_confidence: false
+      preserve_token_confidence: false
+      preserve_word_confidence: false
+      exclude_blank: true
+      aggregation: min
+      tdt_include_duration: false
+      method_cfg:
+        name: entropy
+        entropy_type: tsallis
+        alpha: 0.33
+        entropy_norm: exp
+        temperature: DEPRECATED
+    fused_batch_size: null
+    compute_timestamps: null
+    compute_langs: false
+    word_seperator: ' '
+    segment_seperators:
+    - .
+    - '!'
+    - '?'
+    segment_gap_threshold: null
+    rnnt_timestamp_type: all
+    greedy:
+      max_symbols_per_step: 10
+      preserve_alignments: false
+      preserve_frame_confidence: false
+      tdt_include_token_duration: false
+      tdt_include_duration_confidence: false
+      confidence_method_cfg:
+        name: entropy
+        entropy_type: tsallis
+        alpha: 0.33
+        entropy_norm: exp
+        temperature: DEPRECATED
+      loop_labels: true
+      use_cuda_graph_decoder: false
+      ngram_lm_model: null
+      ngram_lm_alpha: 0.0
+      boosting_tree:
+        model_path: null
+        key_phrases_file: null
+        key_phrases_list: null
+        key_phrase_items_list: null
+        context_score: 1.0
+        depth_scaling: 2.0
+        unk_score: 0.0
+        final_eos_score: 1.0
+        score_per_phrase: 0.0
+        source_lang: en
+        use_triton: true
+        uniform_weights: false
+        use_bpe_dropout: false
+        num_of_transcriptions: 5
+        bpe_alpha: 0.3
+      boosting_tree_alpha: 0.0
+      enable_per_stream_biasing: false
+      max_symbols: 10
+    beam:
+      beam_size: 2
+      search_type: default
+      score_norm: true
+      return_best_hypothesis: false
+      tsd_max_sym_exp_per_step: 50
+      alsd_max_target_len: 2.0
+      nsc_max_timesteps_expansion: 1
+      nsc_prefix_alpha: 1
+      maes_num_steps: 2
+      maes_prefix_alpha: 1
+      maes_expansion_gamma: 2.3
+      maes_expansion_beta: 2
+      language_model: null
+      softmax_temperature: 1.0
+      preserve_alignments: false
+      ngram_lm_model: null
+      ngram_lm_alpha: 0.0
+      boosting_tree:
+        model_path: null
+        key_phrases_file: null
+        key_phrases_list: null
+        key_phrase_items_list: null
+        context_score: 1.0
+        depth_scaling: 2.0
+        unk_score: 0.0
+        final_eos_score: 1.0
+        score_per_phrase: 0.0
+        source_lang: en
+        use_triton: true
+        uniform_weights: false
+        use_bpe_dropout: false
+        num_of_transcriptions: 5
+        bpe_alpha: 0.3
+      boosting_tree_alpha: 0.0
+      hat_subtract_ilm: false
+      hat_ilm_weight: 0.0
+      max_symbols_per_step: 10
+      blank_lm_score_mode: LM_WEIGHTED_FULL
+      pruning_mode: LATE
+      allow_cuda_graphs: true
+      tsd_max_sym_exp: 50
+    temperature: 1.0
+    durations:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    big_blank_durations: []
+    strip_lang_tags: false
+    lang_tag_pattern: null
+    
+[13:29:15] nvidia/parakeet-tdt-0.6b-v2 loaded on cuda (greedy TDT, CUDA graphs off)
+[13:29:15] parakeet-tdt-0.6b-v2 blend/clean: 1701 files (0 already done)
+[13:29:50] parakeet-tdt-0.6b-v2 blend/20db: 1701 files (0 already done)
+[13:30:23] parakeet-tdt-0.6b-v2 blend/10db: 1701 files (0 already done)
+[13:30:57] parakeet-tdt-0.6b-v2 blend/5db: 1701 files (0 already done)
+[13:31:31] parakeet-tdt-0.6b-v2 blend/0db: 1701 files (0 already done)
+               model condition   snr  n_utts   wer  wer_lo  wer_hi   cer
+            large-v3     blend   0db    1701 14.51   13.47   15.52  8.67
+            large-v3 blend_w10   0db    1701 17.55   16.33   18.72 10.51
+            large-v3 blend_w25   0db    1701 15.44   14.38   16.54  9.24
+            large-v3 blend_w75   0db    1701 14.49   13.47   15.61  8.66
+            large-v3    demucs   0db    1701 21.45   19.91   23.10 13.24
+            large-v3       dfn   0db    1701 24.49   22.31   27.04 15.51
+            large-v3 dfn_lim12   0db    1701 15.62   14.54   16.71  9.30
+            large-v3       raw   0db    1701 14.56   13.48   15.64  8.73
+            large-v3        re   0db    1701 19.02   17.01   21.49 11.54
+            large-v3     blend  10db    1701  9.08    8.34    9.87  4.59
+            large-v3    demucs  10db    1701 10.90   10.05   11.75  5.96
+            large-v3       dfn  10db    1701 11.28   10.45   12.10  6.24
+            large-v3 dfn_lim12  10db    1701  9.39    8.48   10.41  5.00
+            large-v3       raw  10db    1701  9.01    8.24    9.87  4.61
+            large-v3        re  10db    1701  9.44    8.70   10.23  4.93
+            large-v3     blend  20db    1701  7.72    7.03    8.46  3.73
+            large-v3    demucs  20db    1701  8.54    7.82    9.34  4.17
+            large-v3       dfn  20db    1701  8.49    7.78    9.26  4.33
+            large-v3 dfn_lim12  20db    1701  8.03    7.31    8.83  3.93
+            large-v3       raw  20db    1701  7.77    7.08    8.49  3.77
+            large-v3        re  20db    1701  8.08    7.37    8.79  4.01
+            large-v3     blend   5db    1701 10.73    9.93   11.63  5.78
+            large-v3 blend_w10   5db    1701 11.94   11.07   12.80  6.67
+            large-v3 blend_w25   5db    1701 11.22   10.40   12.10  6.18
+            large-v3 blend_w75   5db    1701 10.45    9.66   11.28  5.70
+            large-v3    demucs   5db    1701 14.13   13.08   15.19  7.87
+            large-v3       dfn   5db    1701 16.05   14.25   18.44  9.54
+            large-v3 dfn_lim12   5db    1701 11.26   10.39   12.12  6.18
+            large-v3       raw   5db    1701 10.55    9.71   11.42  5.80
+            large-v3        re   5db    1701 11.93   11.08   12.76  6.56
+            large-v3     blend clean    1701  7.37    6.68    8.12  3.56
+            large-v3    demucs clean    1701  7.63    6.95    8.40  3.66
+            large-v3       dfn clean    1701  7.62    6.95    8.38  3.72
+            large-v3 dfn_lim12 clean    1701  7.37    6.67    8.14  3.51
+            large-v3       raw clean    1701  7.20    6.54    7.89  3.42
+            large-v3        re clean    1701  7.33    6.69    8.05  3.61
+      large-v3-turbo     blend   0db    1701 19.37   16.97   22.53 11.57
+      large-v3-turbo       dfn   0db    1701 30.73   27.19   35.70 18.74
+      large-v3-turbo dfn_lim12   0db    1701 19.28   17.14   22.09 11.32
+      large-v3-turbo       raw   0db    1701 19.23   17.10   21.74 11.13
+      large-v3-turbo        re   0db    1701 21.03   19.50   22.66 12.99
+      large-v3-turbo     blend  10db    1701 11.43    9.61   14.23  5.64
+      large-v3-turbo       dfn  10db    1701 14.10   12.41   16.03  7.17
+      large-v3-turbo dfn_lim12  10db    1701 11.55    9.67   14.28  5.73
+      large-v3-turbo       raw  10db    1701 10.57    9.61   11.53  5.30
+      large-v3-turbo        re  10db    1701 10.91   10.06   11.74  5.44
+      large-v3-turbo     blend  20db    1701  9.10    8.20   10.06  4.16
+      large-v3-turbo       dfn  20db    1701  9.89    9.04   10.81  4.68
+      large-v3-turbo dfn_lim12  20db    1701 10.32    8.50   13.11  5.08
+      large-v3-turbo       raw  20db    1701  9.46    8.45   10.55  4.43
+      large-v3-turbo        re  20db    1701 10.12    8.27   13.10  5.04
+      large-v3-turbo     blend   5db    1701 12.02   11.11   12.97  6.28
+      large-v3-turbo       dfn   5db    1701 18.56   16.83   20.58 10.42
+      large-v3-turbo dfn_lim12   5db    1701 13.05   12.08   14.10  6.81
+      large-v3-turbo       raw   5db    1701 12.52   11.58   13.48  6.50
+      large-v3-turbo        re   5db    1701 13.78   12.76   14.78  7.39
+      large-v3-turbo     blend clean    1701  8.55    7.73    9.41  3.80
+      large-v3-turbo       dfn clean    1701  8.82    8.05    9.61  4.02
+      large-v3-turbo dfn_lim12 clean    1701  9.55    7.75   12.28  4.58
+      large-v3-turbo       raw clean    1701  8.61    7.78    9.49  3.90
+      large-v3-turbo        re clean    1701  9.36    7.98   10.96  4.01
+parakeet-tdt-0.6b-v2     blend   0db    1701 16.78   15.71   17.80  9.89
+parakeet-tdt-0.6b-v2       dfn   0db    1701 26.25   24.62   27.76 16.91
+parakeet-tdt-0.6b-v2       raw   0db    1701 16.94   15.86   18.03 10.01
+parakeet-tdt-0.6b-v2        re   0db    1701 20.33   19.05   21.62 12.28
+parakeet-tdt-0.6b-v2     blend  10db    1701 10.89   10.04   11.67  5.25
+parakeet-tdt-0.6b-v2       dfn  10db    1701 13.78   12.81   14.69  7.34
+parakeet-tdt-0.6b-v2       raw  10db    1701 10.92   10.09   11.73  5.24
+parakeet-tdt-0.6b-v2        re  10db    1701 11.63   10.80   12.44  5.76
+parakeet-tdt-0.6b-v2     blend  20db    1701  9.64    8.88   10.38  4.41
+parakeet-tdt-0.6b-v2       dfn  20db    1701 10.72    9.90   11.50  4.99
+parakeet-tdt-0.6b-v2       raw  20db    1701  9.69    8.89   10.43  4.43
+parakeet-tdt-0.6b-v2        re  20db    1701  9.85    9.05   10.60  4.54
+parakeet-tdt-0.6b-v2     blend   5db    1701 12.72   11.78   13.55  6.66
+parakeet-tdt-0.6b-v2       dfn   5db    1701 18.04   16.89   19.22 10.40
+parakeet-tdt-0.6b-v2       raw   5db    1701 12.84   11.91   13.68  6.68
+parakeet-tdt-0.6b-v2        re   5db    1701 14.33   13.41   15.27  7.81
+parakeet-tdt-0.6b-v2     blend clean    1701  9.19    8.43    9.92  4.05
+parakeet-tdt-0.6b-v2       dfn clean    1701  9.60    8.86   10.34  4.27
+parakeet-tdt-0.6b-v2       raw clean    1701  9.11    8.34    9.83  4.04
+parakeet-tdt-0.6b-v2        re clean    1701  9.11    8.34    9.87  4.07
+               small     blend   0db    1701 26.86   23.33   30.90 16.17
+               small       dfn   0db    1701 40.89   36.80   46.09 27.37
+               small dfn_lim12   0db    1701 27.35   24.25   30.94 15.80
+               small       raw   0db    1701 26.12   23.20   29.87 16.74
+               small        re   0db    1701 29.10   26.41   32.23 18.20
+               small     blend  10db    1701 13.57   12.24   15.23  6.81
+               small       dfn  10db    1701 20.13   17.48   23.52 11.06
+               small dfn_lim12  10db    1701 14.95   13.06   17.16  8.25
+               small       raw  10db    1701 14.54   12.78   16.45  7.84
+               small        re  10db    1701 15.52   13.71   17.51  8.26
+               small     blend  20db    1701 11.59   10.24   13.29  5.53
+               small       dfn  20db    1701 12.02   11.08   13.01  5.75
+               small dfn_lim12  20db    1701 11.04   10.17   11.95  5.09
+               small       raw  20db    1701 11.60   10.29   13.23  5.35
+               small        re  20db    1701 12.22   10.76   14.01  5.98
+               small     blend   5db    1701 18.17   15.88   21.03  9.64
+               small       dfn   5db    1701 25.37   22.60   28.83 15.13
+               small dfn_lim12   5db    1701 18.04   16.14   20.43  9.51
+               small       raw   5db    1701 18.67   15.97   22.16 10.96
+               small        re   5db    1701 21.86   18.68   26.09 11.94
+               small     blend clean    1701 11.24    9.63   13.22  4.92
+               small       dfn clean    1701 11.72   10.12   13.68  5.28
+               small dfn_lim12 clean    1701 11.29    9.64   13.31  4.95
+               small       raw clean    1701 11.40    9.75   13.38  5.04
+               small        re clean    1701 10.89    9.65   12.46  4.93
+[13:32:49] wrote /root/memoir/results/wer.csv, wer_by_accent.csv, wer_utts.csv, top_changes.csv

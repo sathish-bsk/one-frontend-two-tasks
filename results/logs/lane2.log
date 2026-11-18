@@ -1,0 +1,41 @@
+[17:20:33] loading large-v3-turbo on cuda (float16)
+[17:20:38] large-v3-turbo dfn/clean: 1701 files (0 already done)
+[17:39:40]   done in 1142 s, RTF 0.127
+[17:39:40] large-v3-turbo dfn/20db: 1701 files (0 already done)
+[17:58:52]   done in 1152 s, RTF 0.128
+[17:58:52] large-v3-turbo dfn/10db: 1701 files (0 already done)
+[18:26:24]   done in 1652 s, RTF 0.183
+[18:26:24] large-v3-turbo dfn/5db: 1701 files (0 already done)
+[18:56:44]   done in 1820 s, RTF 0.202
+[18:56:44] large-v3-turbo dfn/0db: 1701 files (0 already done)
+[19:17:41]   done in 1257 s, RTF 0.139
+[19:17:41] large-v3-turbo re/clean: 1701 files (0 already done)
+[19:34:12]   done in 991 s, RTF 0.110
+[19:34:12] large-v3-turbo re/20db: 1701 files (0 already done)
+[19:47:46]   done in 815 s, RTF 0.090
+[19:47:47] large-v3-turbo re/10db: 1701 files (0 already done)
+[19:55:37]   done in 470 s, RTF 0.052
+[19:55:37] large-v3-turbo re/5db: 1701 files (0 already done)
+[20:03:30]   done in 473 s, RTF 0.052
+[20:03:30] large-v3-turbo re/0db: 1701 files (0 already done)
+[20:11:20]   done in 471 s, RTF 0.052
+[20:11:20] large-v3-turbo blend/clean: 1701 files (0 already done)
+[20:19:04]   done in 464 s, RTF 0.051
+[20:19:04] large-v3-turbo blend/20db: 1701 files (0 already done)
+[20:26:56]   done in 471 s, RTF 0.052
+[20:26:56] large-v3-turbo blend/10db: 1701 files (0 already done)
+[20:34:46]   done in 471 s, RTF 0.052
+[20:34:46] large-v3-turbo blend/5db: 1701 files (0 already done)
+[20:42:30]   done in 463 s, RTF 0.051
+[20:42:30] large-v3-turbo blend/0db: 1701 files (0 already done)
+[20:50:24]   done in 474 s, RTF 0.053
+[20:50:24] large-v3-turbo dfn_lim12/clean: 1701 files (0 already done)
+[20:58:09]   done in 466 s, RTF 0.052
+[20:58:09] large-v3-turbo dfn_lim12/20db: 1701 files (0 already done)
+[21:05:58]   done in 469 s, RTF 0.052
+[21:05:58] large-v3-turbo dfn_lim12/10db: 1701 files (0 already done)
+[21:13:36]   done in 459 s, RTF 0.051
+[21:13:36] large-v3-turbo dfn_lim12/5db: 1701 files (0 already done)
+[21:21:18]   done in 462 s, RTF 0.051
+[21:21:18] large-v3-turbo dfn_lim12/0db: 1701 files (0 already done)
+[21:29:04]   done in 466 s, RTF 0.052

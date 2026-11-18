@@ -1,0 +1,61 @@
+\documentclass[cameraready]{Interspeech}
+
+\usepackage{array}
+\usepackage{float}
+\usepackage{placeins}
+
+\newcommand{\sigW}{\textsuperscript{$\blacktriangle$}}
+\newcommand{\sigB}{\textsuperscript{$\triangledown$}}
+\input{captions}
+\input{numbers}
+
+\title{One Front-End, Two Tasks: How Speech Enhancement Affects ASR on Noisy Indian-Accented
+       English and Speaker Diarization in Meetings}
+\author{Sathish Kumar}{Balasubramani}
+\address{
+    Independent Researcher, Tamil Nadu, India
+}
+\email{sathishkumarbsk1993@gmail.com}
+\keywords{speech enhancement, speech recognition, speaker diarization, noise robustness, accented speech}
+
+\raggedbottom
+\makeatletter
+\providecommand{\bstctlcite}[1]{\@bsphack\if@filesw\immediate\write\@auxout{\string\citation{#1}}\fi\@esphack}
+\makeatother
+\begin{document}
+\bstctlcite{IEEEexample:BSTcontrol}
+\maketitle
+
+\begin{abstract}
+Speech enhancement is often placed before both automatic speech recognition (ASR) and diarization in meeting systems, on
+the assumption that enhanced audio helps both tasks. We tested this assumption with five
+enhancers and blends of raw and enhanced audio, using two ASR models (Whisper, Parakeet) on
+Indian-accented English and two diarizers (pyannote, Sortformer) on AMI meetings. No enhancer
+helped: most made both tasks worse, and diarization even more so. For example, DeepFilterNet3
+raised Whisper's word error rate at 0\,dB from \WERwhRawZero\% to \WERwhDfnZero\%, and
+pyannote's diarization error rate on clean audio from \DERpaRawClean\% to \DERpaDfnClean\%. In
+pyannote, enhancement mainly damaged the segmentation stage. Blending at least 50\% raw audio
+with the enhanced audio removed almost all of the damage. Enhancement makes audio sound better,
+but not better for these models.
+\end{abstract}
+
+\input{sections/intro}
+\input{sections/related}
+\input{sections/setup}
+\input{sections/results}
+\input{sections/discussion}
+\input{sections/conclusion}
+
+\FloatBarrier
+\section{Generative AI Use Disclosure}
+An AI assistant (Claude, Anthropic) was used during this work. It wrote and debugged the
+experiment code and data-processing scripts under the author's direction, prepared the \LaTeX{}
+formatting, helped search for related literature, which the author reviewed and approved. The author wrote the text of the paper;
+the assistant edited it for grammar and clarity. The author made all decisions about the
+study design and the interpretation of the results, checked every reported number and
+reference, and takes full responsibility for the content.
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}
