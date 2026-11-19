@@ -108,7 +108,7 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     np.savez_compressed(OUT / "embeddings.npz", emb=np.asarray(embs, dtype=np.float32))
     pd.DataFrame(rows).to_csv(OUT / "segments.csv", index=False)
-    print(f"wrote {len(rows)} embeddings -> {OUT}")
+    print(f"wrote {len(rows)} embeddings -> speaker_id_eval/out")
 
 
 if __name__ == "__main__":

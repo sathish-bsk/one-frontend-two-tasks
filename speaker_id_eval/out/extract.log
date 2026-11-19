@@ -14,4 +14,4 @@ TS3003a: 27 segments
 TS3003b: 71 segments
 TS3003c: 75 segments
 TS3003d: 73 segments
-wrote 3180 embeddings -> /Users/bsk/Documents/Personal/memoir-findings/speaker_id_eval/out
+wrote 3180 embeddings -> speaker_id_eval/out
