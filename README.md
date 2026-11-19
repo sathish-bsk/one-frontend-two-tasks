@@ -3,7 +3,8 @@
 Code, configurations and per-item results for the preprint
 
 > **One Front-End, Two Tasks: How Speech Enhancement Affects ASR on Noisy Indian-Accented English and Speaker
-> Diarization in Meetings.** Sathish Kumar Balasubramani, 2026. arXiv link: to be added.
+> Diarization in Meetings.** Sathish Kumar Balasubramani, 2026. Preprint, Zenodo.
+> https://doi.org/10.5281/zenodo.24363180
 
 The study asks whether one speech-enhancement front-end helps both automatic speech recognition (ASR) and speaker
 diarization. It does not: no enhancer improved either task, most made both worse, and diarization was hurt more
@@ -93,4 +94,14 @@ under CC BY 4.0; the reference transcripts and system outputs included in `data/
 
 ## Citation
 
-To be added when the preprint is on arXiv.
+```bibtex
+@misc{balasubramani2026onefrontend,
+  author    = {Sathish Kumar Balasubramani},
+  title     = {One Front-End, Two Tasks: How Speech Enhancement Affects ASR on Noisy Indian-Accented English
+               and Speaker Diarization in Meetings},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24363180},
+  note      = {Preprint}
+}
+```
