@@ -9,22 +9,25 @@ ARX = {
  "javed2023svarah": ("2305.15760", "inproceedings", {"booktitle": "Proc. Interspeech", "pages": "5087--5091"}, True),
  "snyder2015musan": ("1510.08484", "misc", {"howpublished": "arXiv:1510.08484"}, True),
  "schroeter2023deepfilternet": ("2305.08227", "inproceedings", {"booktitle": "Proc. Interspeech (Show and Tell)", "pages": "2008--2009", "author": "Hendrik Schr{\\\"o}ter and Alberto N. Escalante-B. and Tobias Rosenkranz and Andreas Maier"}, True),  # author order as in the ISCA Archive
- "defossez2020demucs": ("2006.12847", "inproceedings", {"booktitle": "Proc. Interspeech", "year": "2020", "pages": "3291--3295"}, True),
- "sainburg2024noisereduce": ("2412.17851", "misc", {"howpublished": "arXiv:2412.17851"}, True),
+ "defossez2020demucs": ("2006.12847", "inproceedings", {"booktitle": "Proc. Interspeech", "year": "2020", "pages": "3291--3295", "author": "Alexandre D{\\'e}fossez and Gabriel Synnaeve and Yossi Adi"}, True),
+ "sainburg2024noisereduce": ("2412.17851", "article", {"journal": "Scientific Reports", "year": "2025", "volume": "15", "pages": "30905", "title": "{Domain general noise reduction for time series signals with Noisereduce}"}, True),  # Crossref doi 10.1038/s41598-025-13108-x
  "radford2023whisper": ("2212.04356", "inproceedings", {"booktitle": "Proc. International Conference on Machine Learning (ICML)", "year": "2023", "series": "PMLR", "volume": "202", "pages": "28492--28518"}, True),
  "xu2023tdt": ("2304.06795", "inproceedings", {"booktitle": "Proc. International Conference on Machine Learning (ICML)", "series": "PMLR", "volume": "202", "pages": "38462--38484"}, True),
- "rekesh2023fastconformer": ("2305.05084", "inproceedings", {"booktitle": "Proc. IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)"}, True),
+ "rekesh2023fastconformer": ("2305.05084", "inproceedings", {"booktitle": "Proc. IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)", "year": "2023", "pages": "1--8"}, True),  # Crossref doi 10.1109/ASRU57964.2023.10389701
  "sekoyan2025canary": ("2509.14128", "misc", {"howpublished": "arXiv:2509.14128"}, True),
- "park2025sortformer": ("2409.06656", "inproceedings", {"booktitle": "Proc. International Conference on Machine Learning (ICML)", "year": "2025"}, True),
- "medennikov2025streaming": ("2507.18446", "inproceedings", {"booktitle": "Proc. Interspeech"}, True),
+ "park2025sortformer": ("2409.06656", "inproceedings", {"booktitle": "Proc. International Conference on Machine Learning (ICML)", "year": "2025", "series": "PMLR", "volume": "267", "pages": "48153--48169"}, True),
+ "medennikov2025streaming": ("2507.18446", "inproceedings", {"booktitle": "Proc. Interspeech", "year": "2025", "pages": "5238--5242"}, True),
  "plaquet2023powerset": ("2310.13025", "inproceedings", {"booktitle": "Proc. Interspeech", "pages": "3222--3226"}, True),
  "huo2026where": ("2607.11157", "misc", {"howpublished": "arXiv:2607.11157"}, True),
+ "islam2026samaudio": ("2603.04710", "misc", {"howpublished": "arXiv:2603.04710"}, True),
+ "wang2024bridge": ("2406.12699", "misc", {"howpublished": "arXiv:2406.12699"}, True),
+ "cui2025bridge": ("2501.02452", "inproceedings", {"booktitle": "Proc. IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)", "year": "2025"}, True),  # arXiv journal ref ICASSP 2025
  "iwamoto2022artifacts": ("2201.06685", "inproceedings", {"booktitle": "Proc. Interspeech", "year": "2022", "pages": "5418--5422"}, True),  # ISCA archive iwamoto22_interspeech
  "sato2022enhance": ("2201.03881", "inproceedings", {"booktitle": "Proc. IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)", "pages": "6287--6291"}, True),  # arXiv journal ref
- "khan2025classroom": ("2505.10879", "inproceedings", {"booktitle": "Proc. International Conference on Educational Data Mining (EDM)", "year": "2025"}, True),  # EDM 2025 short paper 199
+ "khan2025classroom": ("2505.10879", "inproceedings", {"booktitle": "Proc. International Conference on Educational Data Mining (EDM)", "year": "2025", "pages": "473--481"}, True),  # EDM 2025 short paper 199
  "chondhekar2025denoising": ("2512.17562", "misc", {"howpublished": "arXiv:2512.17562"}, True),
- "li2026observation": ("2602.20967", "inproceedings", {"booktitle": "Proc. Interspeech"}, True),
- "deoliveira2026toogood": ("2605.12107", "misc", {"howpublished": "arXiv:2605.12107"}, True),
+ "li2026observation": ("2602.20967", "inproceedings", {"booktitle": "Proc. Interspeech", "year": "2026", "pages": "3138--3143"}, True),
+ "deoliveira2026toogood": ("2605.12107", "inproceedings", {"booktitle": "Proc. Interspeech", "year": "2026", "pages": "2567--2572", "title": "{Too Good to Be True: A Study on Modern Automatic Speech Recognition Systems for the Evaluation of Speech Enhancement}"}, True),  # ISCA oliveira26b_interspeech
  "baranski2025hallucinations": ("2501.11378", "inproceedings", {"booktitle": "Proc. IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)"}, True),
  "wang2025calmwhisper": ("2505.12969", "inproceedings", {"booktitle": "Proc. Interspeech"}, True),
  "leroux2019sisdr": ("1811.02508", "inproceedings", {"booktitle": "Proc. IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)", "year": "2019", "pages": "626--630", "title": "{SDR -- Half-baked or Well Done?}", "author": "Jonathan {Le Roux} and Scott Wisdom and Hakan Erdogan and John R. Hershey"}, True),
@@ -61,7 +64,6 @@ MANUAL = r"""
   author    = {Maximilian Bisani and Hermann Ney},
   title     = {Bootstrap Estimates for Confidence Intervals in {ASR} Performance Evaluation},
   booktitle = {Proc. IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
-  volume    = {1},
   pages     = {I-409--I-412},
   year      = {2004}
 }
@@ -78,7 +80,6 @@ MANUAL = r"""
   author    = {Antony W. Rix and John G. Beerends and Michael P. Hollier and Andries P. Hekstra},
   title     = {Perceptual Evaluation of Speech Quality ({PESQ}) -- A New Method for Speech Quality Assessment of Telephone Networks and Codecs},
   booktitle = {Proc. IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
-  volume    = {2},
   pages     = {749--752},
   year      = {2001}
 }
@@ -100,11 +101,19 @@ MANUAL = r"""
 }
 % Published version of arXiv 2204.12092 ("Mask scalar prediction ..."), cited by its IEEE SLT 2022 title
 % (aminer / IEEE SLT 2022 listing; workshop held Jan 2023, proceedings 2023).
+@inproceedings{sun2018dihard,
+  author    = {Lei Sun and Jun Du and Chao Jiang and Xueyang Zhang and Shan He and Bing Yin and Chin-Hui Lee},
+  title     = {{Speaker Diarization with Enhancing Speech for the First DIHARD Challenge}},
+  booktitle = {Proc. Interspeech},
+  year      = {2018},
+  pages     = {2793--2797}
+}
 @inproceedings{narayanan2022maskscalar,
   author    = {Arun Narayanan and James Walker and Sankaran Panchapagesan and Nathan Howard and Yuma Koizumi},
-  title     = {Learning Mask Scalars for Improved Robust Automatic Speech Recognition},
+  title     = {{Learning Mask Scalars for Improved Robust Automatic Speech Recognition}},
   booktitle = {Proc. IEEE Spoken Language Technology Workshop (SLT)},
-  year      = {2023}
+  year      = {2023},
+  pages     = {317--323}
 }
 % Software (no paper). Versions as used in the experiments (results/env/pip-*.txt).
 @misc{faster-whisper,
@@ -169,7 +178,7 @@ SHORT = {
 # IEEEtran control entry: more than 3 authors -> first author et al.
 CTL = """@IEEEtranBSTCTL{IEEEexample:BSTcontrol,
   CTLuse_forced_etal       = {yes},
-  CTLmax_names_forced_etal = {3},
+  CTLmax_names_forced_etal = {2},
   CTLnames_show_etal       = {1}
 }
 """

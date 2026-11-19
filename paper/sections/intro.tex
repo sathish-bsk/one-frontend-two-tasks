@@ -2,16 +2,17 @@
 \section{Introduction}
 \label{sec:intro}
 Meeting-transcription systems often place speech enhancement before both automatic speech recognition (ASR) and
-diarization, since audio that sounds clearer seems obviously better. This question arose
+diarization, since audio that sounds clearer seems obviously better. The question arose
 while building a meeting-transcription system that uses Whisper and pyannote: does one
 enhancement front-end help both ASR and diarization?
 
 Three gaps motivate this study. First, studies of enhancement before ASR are
 ASR-only~\cite{iwamoto2022artifacts,huo2026where,deoliveira2026toogood,chondhekar2025denoising},
-and do not report what the same enhancers do to diarization; the one diarization study
-found that denoising raised speaker confusion~\cite{khan2025classroom}. Second, they mostly
+and do not report what the same enhancers do to diarization; the few diarization studies
+disagree: denoising improved diarization in DIHARD~\cite{sun2018dihard} but raised speaker
+confusion in classrooms~\cite{khan2025classroom}. Second, they mostly
 use native English recordings, while accented speech is less explored~\cite{javed2023svarah}.
-Third, no study shows in which stage of diarization enhancement causes the damage.
+Third, to our knowledge, no study shows in which stage of diarization the damage from enhancement occurs.
 
 We address these gaps with a controlled experiment. First, we gave the output of five
 enhancers (DeepFilterNet3 (DFN3), its gentler 12\,dB variant, Resemble-Enhance (RE), Demucs and

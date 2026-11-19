@@ -3,18 +3,20 @@
 \label{sec:results}
 
 \subsection{Speech recognition}
+\vspace{-\intextsep}
 \input{tables/tab_wer}
-Every enhancer significantly increases WER at 5 and 0\,dB for both models, and the
+Every enhancer significantly increases WER at 5 and 0\,dB for both models (except Whisper
+with DFN3-12dB at 0\,dB), and the
 damage grows as the noise gets louder (Table~\ref{tab:wer}). At 0\,dB, DFN3 raises
 Whisper's WER from \WERwhRawZero\% to \WERwhDfnZero\% and Parakeet's from
-\WERpkRawZero\% to \WERpkDfnZero\%. On clean audio the damage is small, but still
-significant for DFN3 and Demucs. Whisper and Parakeet are two different
-architectures, and both show the same pattern. The 50\% blend is never
+\WERpkRawZero\% to \WERpkDfnZero\%. On clean audio the damage is small, but
+significant only for DFN3 with Parakeet. Whisper and Parakeet are two different
+architectures, and both show the same pattern. In Table~\ref{tab:wer}, the 50\% blend is never
 significantly different from raw; it is examined in Section~\ref{sec:blend}.
 Fig.~\ref{fig:wer} shows the same trend for Whisper across all noise levels, and DFN3 and
 Demucs also significantly increase WER for both ASR models on AMI far-field audio
 (Table~\ref{tab:amiwer}) and for the smaller Whisper models at 10, 5 and 0\,dB
-(Table~\ref{tab:whispersizes}).
+(Table~\ref{tab:whispersizes}; Demucs with Whisper small only at 0\,dB).
 \begin{figure}[H]
   \centering
   \includegraphics[width=\columnwidth]{figures/fig1_wer_vs_snr.pdf}
@@ -22,20 +24,21 @@ Demucs also significantly increase WER for both ASR models on AMI far-field audi
   \label{fig:wer}
 \end{figure}
 \input{tables/tab_amiwer}
-\input{tables/tab_whispersizes}
 
 \subsection{Speaker diarization}
-Every enhancer is significantly worse than raw in every condition, for both
-diarizers (Table~\ref{tab:der}). Diarization is hurt much more than ASR, even on
-clean audio. SG is the most damaging and Demucs the least damaging enhancer for both
-diarizers (except pyannote at $-5$\,dB, where DFN3-12dB is the least damaging), but both are still significantly worse than raw, whereas the 50\% blend
+Every enhancer is significantly worse than raw in almost every condition, for both
+diarizers (Table~\ref{tab:der}). Diarization is hurt much more than ASR: on the same far-field
+audio, DFN3 raises Whisper's WER only from \WERwhAmiRawFar\% to \WERwhAmiDfnFar\%
+(Table~\ref{tab:amiwer}), far less than the DER increases below. SG is the most damaging and Demucs the least damaging enhancer for both
+diarizers (except pyannote at $-5$\,dB, where DFN3-12dB is the least damaging), but both are still worse than raw, whereas the 50\% blend
 stays close to raw. On clean audio, DFN3 raises pyannote's DER from \DERpaRawClean\%
-to \DERpaDfnClean\%, while Whisper's WER only rises from \WERwhRawClean\% to
-\WERwhDfnClean\%. On the far-field channel, DFN3 raises DER from \DERpaRawFar\% to
+to \DERpaDfnClean\%. On the far-field channel, DFN3 raises DER from \DERpaRawFar\% to
 \DERpaDfnFar\% for pyannote and from \DERsfRawFar\% to \DERsfDfnFar\% for Sortformer,
 and at $-5$\,dB SG raises pyannote's DER from \DERpaRawMinusFive\% to \DERpaNrMinusFive\%.
 
+\input{tables/tab_whispersizes}
 \subsection{Where the damage occurs}
+\vspace{-\intextsep}
 \input{tables/tab_split}
 Since pyannote has two stages, segmentation (is someone speaking?) and speaker
 embeddings (whose voice?), we can find in which stage the damage occurs. We gave the
@@ -45,7 +48,8 @@ the other two levels follow the same pattern. For DFN3, the damage occurs mainly
 the segmentation stage: on clean audio, enhancing only the segmentation input gives a
 DER of \DERpaSegOnlyClean\%, close to \DERpaDfnClean\% when both stages are enhanced,
 while enhancing only the embedding input gives \DERpaEmbOnlyClean\% (raw:
-\DERpaRawClean\%). The extra error is missed speech (\MISSpaRawClean\%$\to$\MISSpaDfnClean\%).
+\DERpaRawClean\%). The extra error is missed speech (\MISSpaRawClean\%$\to$\MISSpaDfnClean\%), and this holds with a
+0.25\,s collar (\MISSpaRawCleanCollar\%$\to$\MISSpaDfnCleanCollar\%).
 For SG, the damage occurs at both stages: enhancing only the embedding input raises
 speaker confusion from \CONFpaRawClean\% to \CONFpaNrEmbOnlyClean\% on clean audio and
 from \CONFpaRawMinusFive\% to \CONFpaNrEmbOnlyMinusFive\% at $-5$\,dB. Sortformer
@@ -58,6 +62,7 @@ confusion stays at \CONFsfDfnClean--\CONFsfRawClean\%, and SG raises confusion f
 
 \subsection{Blending and quality metrics}
 \label{sec:blend}
+\vspace{-\intextsep}
 \input{tables/tab_blend}
 Enhancing the audio damages both ASR and diarization, so we tested whether mixing
 raw audio back into the DFN3 output stops the damage, and how much raw audio is
@@ -69,14 +74,11 @@ the 50\% blend is still significantly worse than raw (\DERpaBlendFar\% vs \DERpa
 DER and \WERpkAmiBlendFar\% vs \WERpkAmiRawFar\% WER), and only the 75\% blend matches it
 (\DERpaBlendSevFiveFar\% and \WERpkAmiBlendSevFiveFar\%); pyannote's 50\% blend is also significantly worse on clean audio and at 10\,dB (Table~\ref{tab:der}). The 50\% blend of raw and SG audio
 also removes almost all of SG's damage: on clean audio, pyannote's DER falls from
-\DERpaNrClean\% with SG to \DERpaNrblendClean\% (raw: \DERpaRawClean\%). Finally, no blend meaningfully beats raw audio: the few
-significant gains are at most \BlendBestGain\ points (Parakeet with 75\% raw,
-Whisper turbo with 50\% raw in Table~\ref{tab:whispersizes}, and Sortformer with the SG blend
-at 10\,dB in Table~\ref{tab:der}).
+\DERpaNrClean\% with SG to \DERpaNrblendClean\% (raw: \DERpaRawClean\%). Finally, no blend significantly beats raw audio.
 
 \input{tables/tab_quality}
 Quality metrics disagree with the task metrics (Table~\ref{tab:quality}). Every
-enhancer increases the quality of the audio as measured by the quality metrics, yet
+enhancer improves all four quality metrics, yet
 WER gets worse. SAR is the exception: it is the
 only metric on which the 50\% blend scores better than DFN3, and it ranks the
 front-ends in the same order as WER. This suggests that the distortion added by

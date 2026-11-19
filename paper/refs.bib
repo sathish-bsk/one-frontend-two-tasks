@@ -1,6 +1,6 @@
 @IEEEtranBSTCTL{IEEEexample:BSTcontrol,
   CTLuse_forced_etal       = {yes},
-  CTLmax_names_forced_etal = {3},
+  CTLmax_names_forced_etal = {2},
   CTLnames_show_etal       = {1}
 }
 
@@ -31,18 +31,20 @@
 }
 
 @inproceedings{defossez2020demucs,
-  author      = {Alexandre Defossez and Gabriel Synnaeve and Yossi Adi},
+  author      = {Alexandre D{\'e}fossez and Gabriel Synnaeve and Yossi Adi},
   title       = {{Real Time Speech Enhancement in the Waveform Domain}},
   year        = {2020},
   booktitle   = {Proc. Interspeech},
   pages       = {3291--3295}
 }
 
-@misc{sainburg2024noisereduce,
+@article{sainburg2024noisereduce,
   author      = {Tim Sainburg and Asaf Zorea},
-  title       = {{Noisereduce: Domain General Noise Reduction for Time Series Signals}},
-  year        = {2024},
-  howpublished= {arXiv:2412.17851}
+  title       = {{Domain general noise reduction for time series signals with Noisereduce}},
+  year        = {2025},
+  journal     = {Scientific Reports},
+  volume      = {15},
+  pages       = {30905}
 }
 
 @inproceedings{radford2023whisper,
@@ -69,7 +71,8 @@
   author      = {Dima Rekesh and Nithin Rao Koluguri and Samuel Kriman and Somshubra Majumdar and Vahid Noroozi and He Huang and Oleksii Hrinchuk and Krishna Puvvada and Ankur Kumar and Jagadeesh Balam and Boris Ginsburg},
   title       = {{Fast Conformer with Linearly Scalable Attention for Efficient Speech Recognition}},
   year        = {2023},
-  booktitle   = {Proc. ASRU}
+  booktitle   = {Proc. ASRU},
+  pages       = {1--8}
 }
 
 @misc{sekoyan2025canary,
@@ -83,14 +86,18 @@
   author      = {Taejin Park and Ivan Medennikov and Kunal Dhawan and Weiqing Wang and He Huang and Nithin Rao Koluguri and Krishna C. Puvvada and Jagadeesh Balam and Boris Ginsburg},
   title       = {{Sortformer: A Novel Approach for Permutation-Resolved Speaker Supervision in Speech-to-Text Systems}},
   year        = {2025},
-  booktitle   = {Proc. ICML}
+  booktitle   = {Proc. ICML},
+  series      = {PMLR},
+  volume      = {267},
+  pages       = {48153--48169}
 }
 
 @inproceedings{medennikov2025streaming,
   author      = {Ivan Medennikov and Taejin Park and Weiqing Wang and He Huang and Kunal Dhawan and Jinhan Wang and Jagadeesh Balam and Boris Ginsburg},
   title       = {{Streaming Sortformer: Speaker Cache-Based Online Speaker Diarization with Arrival-Time Ordering}},
   year        = {2025},
-  booktitle   = {Proc. Interspeech}
+  booktitle   = {Proc. Interspeech},
+  pages       = {5238--5242}
 }
 
 @inproceedings{plaquet2023powerset,
@@ -106,6 +113,27 @@
   title       = {{Where Speech Enhancement Hurts Recognition: An Inference Time Polar Projection Diagnosis}},
   year        = {2026},
   howpublished= {arXiv:2607.11157}
+}
+
+@misc{islam2026samaudio,
+  author      = {Akif Islam and Raufun Nahar and Md. Ekramul Hamid},
+  title       = {{When Audio Separation Hurts Zero-Shot ASR: Evaluating SAM-Audio with Whisper on Bengali and English Speech}},
+  year        = {2026},
+  howpublished= {arXiv:2603.04710}
+}
+
+@misc{wang2024bridge,
+  author      = {Kuan-Chen Wang and You-Jin Li and Wei-Lun Chen and Yu-Wen Chen and Yi-Ching Wang and Ping-Cheng Yeh and Chao Zhang and Yu Tsao},
+  title       = {{Bridging the Gap: Integrating Pre-trained Speech Enhancement and Recognition Models for Robust Speech Recognition}},
+  year        = {2024},
+  howpublished= {arXiv:2406.12699}
+}
+
+@inproceedings{cui2025bridge,
+  author      = {Zhongjian Cui and Chenrui Cui and Tianrui Wang and Mengnan He and Hao Shi and Meng Ge and Caixia Gong and Longbiao Wang and Jianwu Dang},
+  title       = {{Reducing the Gap Between Pretrained Speech Enhancement and Recognition Models Using a Real Speech-Trained Bridging Module}},
+  year        = {2025},
+  booktitle   = {Proc. ICASSP}
 }
 
 @inproceedings{iwamoto2022artifacts,
@@ -128,7 +156,8 @@
   author      = {Ali Sartaz Khan and Tolulope Ogunremi and Ahmed Adel Attia and Dorottya Demszky},
   title       = {{Multi-Stage Speaker Diarization for Noisy Classrooms}},
   year        = {2025},
-  booktitle   = {Proc. EDM}
+  booktitle   = {Proc. EDM},
+  pages       = {473--481}
 }
 
 @misc{chondhekar2025denoising,
@@ -142,14 +171,16 @@
   author      = {Haoyang Li and Changsong Liu and Wei Rao and Hao Shi and Sakriani Sakti and Eng Siong Chng},
   title       = {{Training-Free Intelligibility-Guided Observation Addition for Noisy ASR}},
   year        = {2026},
-  booktitle   = {Proc. Interspeech}
+  booktitle   = {Proc. Interspeech},
+  pages       = {3138--3143}
 }
 
-@misc{deoliveira2026toogood,
+@inproceedings{deoliveira2026toogood,
   author      = {Danilo de Oliveira and Tal Peer and Timo Gerkmann},
-  title       = {{Too Good to Be True: A Study on Modern Automatic Speech Recognition for the Evaluation of Speech Enhancement}},
+  title       = {{Too Good to Be True: A Study on Modern Automatic Speech Recognition Systems for the Evaluation of Speech Enhancement}},
   year        = {2026},
-  howpublished= {arXiv:2605.12107}
+  booktitle   = {Proc. Interspeech},
+  pages       = {2567--2572}
 }
 
 @inproceedings{baranski2025hallucinations,
@@ -220,7 +251,6 @@
   author    = {Maximilian Bisani and Hermann Ney},
   title     = {Bootstrap Estimates for Confidence Intervals in {ASR} Performance Evaluation},
   booktitle = {Proc. ICASSP},
-  volume    = {1},
   pages     = {I-409--I-412},
   year      = {2004}
 }
@@ -237,7 +267,6 @@
   author    = {Antony W. Rix and John G. Beerends and Michael P. Hollier and Andries P. Hekstra},
   title     = {Perceptual Evaluation of Speech Quality ({PESQ}) -- A New Method for Speech Quality Assessment of Telephone Networks and Codecs},
   booktitle = {Proc. ICASSP},
-  volume    = {2},
   pages     = {749--752},
   year      = {2001}
 }
@@ -259,11 +288,19 @@
 }
 % Published version of arXiv 2204.12092 ("Mask scalar prediction ..."), cited by its IEEE SLT 2022 title
 % (aminer / IEEE SLT 2022 listing; workshop held Jan 2023, proceedings 2023).
+@inproceedings{sun2018dihard,
+  author    = {Lei Sun and Jun Du and Chao Jiang and Xueyang Zhang and Shan He and Bing Yin and Chin-Hui Lee},
+  title     = {{Speaker Diarization with Enhancing Speech for the First DIHARD Challenge}},
+  booktitle = {Proc. Interspeech},
+  year      = {2018},
+  pages     = {2793--2797}
+}
 @inproceedings{narayanan2022maskscalar,
   author    = {Arun Narayanan and James Walker and Sankaran Panchapagesan and Nathan Howard and Yuma Koizumi},
-  title     = {Learning Mask Scalars for Improved Robust Automatic Speech Recognition},
+  title     = {{Learning Mask Scalars for Improved Robust Automatic Speech Recognition}},
   booktitle = {Proc. IEEE SLT},
-  year      = {2023}
+  year      = {2023},
+  pages     = {317--323}
 }
 % Software (no paper). Versions as used in the experiments (results/env/pip-*.txt).
 @misc{faster-whisper,

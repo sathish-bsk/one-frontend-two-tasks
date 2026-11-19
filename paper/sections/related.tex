@@ -4,28 +4,34 @@
 \input{tables/tab_der}
 \textbf{Enhancement and ASR.} Iwamoto et al.\ split enhancer errors into leftover noise
 and artefacts, using one enhancer and an older Kaldi ASR, and showed that artefacts hurt
-WER much more than leftover noise~\cite{iwamoto2022artifacts}. Huo et al.\ built a tool
-with two knobs, magnitude and phase, and showed that the best magnitude depends on the
-recogniser and the condition, while phase has inconsistent effects; Whisper preferred
-weak enhancement~\cite{huo2026where}. Enhancing doctor--patient recordings made every modern
-ASR worse~\cite{chondhekar2025denoising}. De Oliveira et al.\ asked whether evaluating
-enhancement by the WER of modern ASR is fair: modern ASR follows human trends best, but
-every enhancer made it worse, while older CTC models got better; they suggest this is
-because modern ASR is trained on noisy audio but not on enhancer
-artefacts~\cite{deoliveira2026toogood}.
+WER much more than leftover noise~\cite{iwamoto2022artifacts}. Huo et al.\ varied, separately,
+how strongly enhancement changes the magnitude and the phase, and showed
+that the best magnitude strength depends on the recogniser and the condition, while phase
+has inconsistent effects; Whisper preferred weak enhancement~\cite{huo2026where}. Chondhekar
+et al.\ found that enhancing medical speech recordings made every modern ASR system
+worse~\cite{chondhekar2025denoising}, and separating speech with SAM-Audio before Whisper
+raised its error rate on Bengali and English speech~\cite{islam2026samaudio}. De Oliveira
+et al.\ asked whether evaluating enhancement by the WER of modern ASR is fair: modern
+recognisers rank enhancers most like human listeners, but every enhancer made their WER
+worse, while older CTC models mostly got better; they suggest this is because modern ASR is
+trained on noisy audio but not on enhancer artefacts~\cite{deoliveira2026toogood}.
 
-\textbf{Remedies.} Mixing the noisy input back in (observation adding) raised SAR and
-lowered WER~\cite{iwamoto2022artifacts}. Sato et al.\ learned when to use the enhanced or
+\textbf{Remedies.} Iwamoto et al.\ also showed that mixing the noisy input back in
+(observation adding) raised SAR and lowered WER~\cite{iwamoto2022artifacts}, and later work
+trained small ``bridge'' models to choose how much of the noisy input to mix back
+in~\cite{wang2024bridge,cui2025bridge}. Sato et al.\ learned when to use the enhanced or
 the original signal for overlapping speech, and mixing the original back in helped
 further~\cite{sato2022enhance}. Li et al.\ mixed noisy and enhanced audio with a weight
 chosen for each recording from the ASR's own confidence, with no
-training~\cite{li2026observation}. Gentler enhancement rather than full enhancement helps when
-the enhancement strength is tuned with feedback from the ASR~\cite{narayanan2022maskscalar}.
+training~\cite{li2026observation}. Narayanan et al.\ showed that applying enhancement only
+partially helps ASR when the strength is tuned with feedback from the
+recogniser~\cite{narayanan2022maskscalar}.
 
-\textbf{Enhancement and diarization.} Khan et al.\ used NeMo diarization with noisereduce
+\textbf{Enhancement and diarization.} In the first DIHARD challenge, an LSTM denoising
+front-end improved diarization~\cite{sun2018dihard}. Khan et al.\ used NeMo diarization with noisereduce
 on noisy classroom audio: denoising cut missed speech but made speaker confusion worse in
 every case, and they stopped denoising at test time because it removed quiet student
-voices~\cite{khan2025classroom}.
+voices and raised speaker confusion~\cite{khan2025classroom}.
 
-Svarah is a benchmark for English ASR on Indian-accented speech, which found that ASR
+\textbf{Accented speech.} Svarah is a benchmark for English ASR on Indian-accented speech, whose authors found that ASR
 accuracy on Indian accents still leaves much room for improvement~\cite{javed2023svarah}.
