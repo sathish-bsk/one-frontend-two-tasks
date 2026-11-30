@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Create the three Python 3.11 venvs on a Linux GPU machine (Vast.ai RTX 4090, CUDA 12.x image).
+# Create the three Python 3.11 venvs on a Linux GPU machine (Vast.ai RTX 4080 / RTX 4080 SUPER, CUDA 12.x image).
 # Docker-in-docker is usually unavailable there, so the Makefile runs with MODE=native.
 #   bash scripts/setup_vast.sh && export HF_TOKEN=...   then   make MODE=native <step>
 set -euo pipefail

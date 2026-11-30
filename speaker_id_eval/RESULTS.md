@@ -1,5 +1,8 @@
 # Voice-match scoring test: results (15 Nov 2026)
 
+Memoir is my meeting-intelligence system (https://github.com/sathish-bsk/memoir-meeting-intelligence). Its speaker
+profiles match a new voice against stored samples; this side study tests the scoring change I made there.
+
 Data: AMI test set, 16 people in 4 meeting series. 1,060 segments of ≥5 s × 3 conditions = 3,180 ECAPA-TDNN embeddings.
 Profiles hold 10 stored samples per person from their other meetings; 50 repetitions; 95 % CIs = bootstrap over the
 16 people. Full tables: `out/results_k10.csv` (fixed 0.70 threshold), `out/fair_k10.csv` (equal false-accept rate).
@@ -47,3 +50,14 @@ Mean genuine scores: wavg 0.51–0.65, best 0.65–0.76. Mean impostor scores: w
 AMI is in-person meeting audio, not Memoir's online-meeting audio (codecs, laptop mics). Noise in "noisy" is
 synthetic. There are only 16 people. Queries are single segments, while Memoir used each speaker's longest segment. The
 one-to-one assignment step is not modelled. Results describe ECAPA-TDNN (speechbrain/spkrec-ecapa-voxceleb) only.
+
+## How to run
+
+Needs a Python environment with speechbrain 1.0.3, torch/torchaudio 2.2.2, numpy, pandas and soundfile, and the AMI audio in
+`data/raw/amicorpus` (downloaded by the main pipeline, see the top-level README).
+
+```bash
+python -m speaker_id_eval.extract     # step 1: ECAPA-TDNN embeddings for AMI test segments
+python -m speaker_id_eval.evaluate    # step 2: compare scoring methods at the 0.70 threshold
+python -m speaker_id_eval.fair        # step 3: compare methods at an equal false-accept rate
+```
